@@ -1,23 +1,7 @@
 {
- "updated_utc": "2026-11-29T11:24:21.284683+00:00",
+ "updated_utc": "2026-11-29T19:28:18.976241+00:00",
  "today_et": "2026-11-29",
  "players": [
-  {
-   "name": "Michael Ajayi",
-   "nba_team": "CHA",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Lower Leg",
-   "return_date": "2026-11-28",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Charlotte transferred Ajayi to the G League on Tuesday.",
-   "note_date": "2026-11-28",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
   {
    "name": "Anthony Black",
    "nba_team": "ORL",
@@ -28,7 +12,7 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+   "note": "Black (back soreness) is questionable to play Sunday's game against the Pistons.",
    "note_date": "2026-11-29",
    "fantasy_team": "Al-Shaida",
    "on_ir": false,
@@ -37,22 +21,6 @@
     "REB": 4.3,
     "AST": 4.3
    }
-  },
-  {
-   "name": "Bennedict Mathurin",
-   "nba_team": "NO",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Foot",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Mathurin (foot) is questionable for Sunday's game against Portland.",
-   "note_date": "2026-11-29",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Bradley Beal",
@@ -66,22 +34,6 @@
    "timeframe": "Days",
    "note": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
    "note_date": "2026-10-15",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Chris Youngblood",
-   "nba_team": "POR",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Heel",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Youngblood (heel) is out for Friday's game against the Warriors.",
-   "note_date": "2026-11-27",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -104,66 +56,6 @@
     "PTS": 9.4,
     "REB": 5.2,
     "AST": 1.8
-   }
-  },
-  {
-   "name": "Dejounte Murray",
-   "nba_team": "NO",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Ankle",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Murray (ankle) is out for Friday's game against Memphis.",
-   "note_date": "2026-11-13",
-   "fantasy_team": "Popoviched",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 17.2,
-    "REB": 5.1,
-    "AST": 5.7
-   }
-  },
-  {
-   "name": "Duncan Robinson",
-   "nba_team": "DET",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Quadriceps",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Robinson (quadriceps) is listed as doubtful for Sunday's game against Orlando.",
-   "note_date": "2026-11-29",
-   "fantasy_team": "mr charloooooo",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 14.2,
-    "REB": 2.2,
-    "AST": 2.1
-   }
-  },
-  {
-   "name": "Evan Mobley",
-   "nba_team": "CLE",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Left Toe",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
-   "note_date": "2026-11-16",
-   "fantasy_team": "Popoviched",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 18.0,
-    "REB": 8.7,
-    "AST": 3.6
    }
   },
   {
@@ -219,22 +111,6 @@
    "per_game": null
   },
   {
-   "name": "Izaiyah Nelson",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Ankle",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports.",
-   "note_date": "2026-11-18",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Ja Morant",
    "nba_team": "POR",
    "pos": "G",
@@ -275,38 +151,6 @@
    }
   },
   {
-   "name": "Jaylen Clark",
-   "nba_team": "MIN",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Hamstring",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Clark (hamstring) has been ruled out for the next two weeks.",
-   "note_date": "2026-11-15",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Jonathan Isaac",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Knee",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Isaac (knee) is out for Sunday's game against the Wizards.",
-   "note_date": "2026-11-21",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Jordan Clarkson",
    "nba_team": "NY",
    "pos": "G",
@@ -316,8 +160,8 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Clarkson (foot) is questionable for Sunday's game versus Atlanta.",
-   "note_date": "2026-11-28",
+   "note": "Clarkson (foot) is probable to play Sunday's game against the Hawks.",
+   "note_date": "2026-11-29",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -354,33 +198,9 @@
    "timeframe": "Days",
    "note": "Johnson (knee) is questionable to play in Sunday's game against the Celtics.",
    "note_date": "2026-11-28",
-   "fantasy_team": "The Real OG",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 10.6,
-    "REB": 5.5,
-    "AST": 2.1
-   }
-  },
-  {
-   "name": "Kevin Porter Jr.",
-   "nba_team": "ORL",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
-   "note_date": "2026-11-29",
-   "fantasy_team": "mr charloooooo",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 14.1,
-    "REB": 4.3,
-    "AST": 5.7
-   }
+   "per_game": null
   },
   {
    "name": "Miles McBride",
@@ -392,8 +212,8 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "McBride (groin) is questionable for Sunday's game against the Hawks.",
-   "note_date": "2026-11-28",
+   "note": "McBride (groin) has been upgraded to probable for Sunday's game against the Hawks.",
+   "note_date": "2026-11-29",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -435,22 +255,6 @@
    }
   },
   {
-   "name": "Noah Penda",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Hamstring",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Penda (hamstring) is making progress but remains without a timetable to return to game action, Jason Beede of the Orlando Sentinel reports.",
-   "note_date": "2026-11-14",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "OG Anunoby",
    "nba_team": "NY",
    "pos": "F",
@@ -460,34 +264,14 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain.",
-   "note_date": "2026-11-27",
+   "note": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.",
+   "note_date": "2026-11-29",
    "fantasy_team": "HE IS HIM ( G.O.A.T)",
    "on_ir": true,
    "per_game": {
     "PTS": 16.6,
     "REB": 5.3,
     "AST": 2.1
-   }
-  },
-  {
-   "name": "Paolo Banchero",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Ankle",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
-   "note_date": "2026-10-24",
-   "fantasy_team": "The Real OG",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 23.5,
-    "REB": 7.7,
-    "AST": 5.5
    }
   },
   {
@@ -541,26 +325,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Zach Edey",
-   "nba_team": "MEM",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "injury": "Left Ankle",
-   "return_date": "2026-11-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.",
-   "note_date": "2026-11-28",
-   "fantasy_team": "Giddey up Horsey",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 10.6,
-    "REB": 8.8,
-    "AST": 1.0
-   }
   },
   {
    "name": "Zach LaVine",
@@ -623,6 +387,22 @@
    }
   },
   {
+   "name": "Bennedict Mathurin",
+   "nba_team": "NO",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Foot",
+   "return_date": "2026-11-30",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Mathurin (foot) has been ruled out for Sunday's game against Portland.",
+   "note_date": "2026-11-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Cade Cunningham",
    "nba_team": "DET",
    "pos": "G",
@@ -652,8 +432,8 @@
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Martin didn't return for the second half of Friday's win over the Suns due to a left ankle sprain, Grant Afseth of DallasHoopsJournal.com reports.",
-   "note_date": "2026-11-28",
+   "note": "Head coach Dusty May said Martin (ankle) is day-to-day, leaving his status for Monday's game against the Celtics up in the air, Brad Townsend of The Dallas Morning News of The Dallas Morning News reports.",
+   "note_date": "2026-11-29",
    "fantasy_team": "The Real OG",
    "on_ir": false,
    "per_game": {
@@ -680,6 +460,26 @@
     "PTS": 8.8,
     "REB": 7.2,
     "AST": 1.6
+   }
+  },
+  {
+   "name": "Duncan Robinson",
+   "nba_team": "DET",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Quadriceps",
+   "return_date": "2026-11-30",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic.",
+   "note_date": "2026-11-29",
+   "fantasy_team": "mr charloooooo",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 14.2,
+    "REB": 2.2,
+    "AST": 2.1
    }
   },
   {
@@ -712,8 +512,8 @@
    "days_out": 1,
    "games_missed": 1,
    "timeframe": "Days",
-   "note": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Wednesday.",
-   "note_date": "2026-11-26",
+   "note": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
+   "note_date": "2026-11-29",
    "fantasy_team": "Gets On Base",
    "on_ir": true,
    "per_game": {
@@ -766,26 +566,22 @@
    "timeframe": "Days",
    "note": "Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness.",
    "note_date": "2026-11-29",
-   "fantasy_team": "Torta Pounders",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 12.7,
-    "REB": 4.8,
-    "AST": 2.5
-   }
+   "per_game": null
   },
   {
    "name": "Kyrie Irving",
    "nba_team": "DAL",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Left Knee",
    "return_date": "2026-11-30",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
-   "note_date": "2026-11-28",
+   "note": "Head coach Dusty May said he expects Irving (knee) to play in Monday's game against the Celtics, Brad Townsend of The Dallas Morning News reports.",
+   "note_date": "2026-11-29",
    "fantasy_team": "Stairway to Devin",
    "on_ir": true,
    "per_game": {
@@ -798,14 +594,14 @@
    "name": "Moritz Wagner",
    "nba_team": "BKN",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Left Knee",
    "return_date": "2026-11-30",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
-   "note_date": "2026-11-28",
+   "note_date": "2026-11-29",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -986,12 +782,28 @@
    "timeframe": "Days",
    "note": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
    "note_date": "2026-11-29",
-   "fantasy_team": "Al-Shaida",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Evan Mobley",
+   "nba_team": "CLE",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Left Toe",
+   "return_date": "2026-12-01",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
+   "note_date": "2026-11-16",
+   "fantasy_team": "Popoviched",
    "on_ir": false,
    "per_game": {
-    "PTS": 8.1,
-    "REB": 4.9,
-    "AST": 1.1
+    "PTS": 18.0,
+    "REB": 8.7,
+    "AST": 3.6
    }
   },
   {
@@ -1211,6 +1023,46 @@
    "per_game": null
   },
   {
+   "name": "Zach Edey",
+   "nba_team": "MEM",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-01",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
+   "note_date": "2026-11-29",
+   "fantasy_team": "Giddey up Horsey",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 10.6,
+    "REB": 8.8,
+    "AST": 1.0
+   }
+  },
+  {
+   "name": "Kevin Porter Jr.",
+   "nba_team": "ORL",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Not Injury Related",
+   "return_date": "2026-12-02",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
+   "note_date": "2026-11-29",
+   "fantasy_team": "mr charloooooo",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 14.1,
+    "REB": 4.3,
+    "AST": 5.7
+   }
+  },
+  {
    "name": "Maxime Raynaud",
    "nba_team": "SAC",
    "pos": "C",
@@ -1299,6 +1151,22 @@
    }
   },
   {
+   "name": "Rocco Zikarsky",
+   "nba_team": "MIN",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-04",
+   "days_out": 5,
+   "games_missed": 3,
+   "timeframe": "1 week",
+   "note": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.",
+   "note_date": "2026-11-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Tarik Biberovic",
    "nba_team": "DAL",
    "pos": "F",
@@ -1310,6 +1178,126 @@
    "timeframe": "1 week",
    "note": "Biberovic (heel) is out for Friday's game against the Suns.",
    "note_date": "2026-11-26",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Chris Youngblood",
+   "nba_team": "POR",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Heel",
+   "return_date": "2026-12-05",
+   "days_out": 6,
+   "games_missed": 3,
+   "timeframe": "1 week",
+   "note": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
+   "note_date": "2026-11-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Izaiyah Nelson",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-06",
+   "days_out": 7,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
+   "note_date": "2026-11-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Jonathan Isaac",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2026-12-06",
+   "days_out": 7,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
+   "note_date": "2026-11-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Noah Penda",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Hamstring",
+   "return_date": "2026-12-06",
+   "days_out": 7,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
+   "note_date": "2026-11-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Paolo Banchero",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Ankle",
+   "return_date": "2026-12-06",
+   "days_out": 7,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
+   "note_date": "2026-11-29",
+   "fantasy_team": "The Real OG",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 23.5,
+    "REB": 7.7,
+    "AST": 5.5
+   }
+  },
+  {
+   "name": "Dejounte Murray",
+   "nba_team": "NO",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Ankle",
+   "return_date": "2026-12-07",
+   "days_out": 8,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Murray (ankle) is out for Friday's game against Memphis.",
+   "note_date": "2026-11-13",
+   "fantasy_team": "Popoviched",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 17.2,
+    "REB": 5.1,
+    "AST": 5.7
+   }
+  },
+  {
+   "name": "Jaylen Clark",
+   "nba_team": "MIN",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Hamstring",
+   "return_date": "2026-12-10",
+   "days_out": 11,
+   "games_missed": 4,
+   "timeframe": "1-2 weeks",
+   "note": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
+   "note_date": "2026-11-29",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null

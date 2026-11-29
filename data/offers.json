@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-28T21:29:10.638145+00:00",
+ "updated_utc": "2026-11-29T02:31:16.772822+00:00",
  "offers": [
   {
    "id": "445d3dea-0e64-42ed-8e0d-7f669eb130b3",
@@ -6568,5 +6568,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 115
+ "lost_before_logging": 116
 }

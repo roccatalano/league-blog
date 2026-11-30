@@ -6188,6 +6188,33 @@
    ],
    "espn_status": "CANCELED",
    "live_now": false
+  },
+  "8da7b39d-4022-4bdd-8d25-af7cf49fdf2e": {
+   "proposed": "2026-11-30T22:17:19.043000+00:00",
+   "proposed_by": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Jrue Holiday",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Ausar Thompson",
+     "from": "Giddey up Horsey",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": 0.07,
+    "Giddey up Horsey": -0.064
+   },
+   "rated_on": "2026-11-30"
   }
  },
  "outcomes": {
@@ -6885,6 +6912,36 @@
    "outcome": "declined",
    "by": "The Serbian Empire",
    "date": "2026-11-30T04:21:08.837000+00:00"
+  },
+  "917d08a9-5365-4357-9922-f3f5b266c9b9": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-11-30T12:22:00.383000+00:00"
+  },
+  "cf02d046-e7d1-428f-8f98-d2bd7541b2e7": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-11-30T16:30:53.932000+00:00"
+  },
+  "35080c62-6ea4-4575-ad2b-63f6d03356c0": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-11-30T22:15:53.359000+00:00"
+  },
+  "7c455607-2501-4839-be10-705397722b49": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-11-30T11:32:35.398000+00:00"
+  },
+  "4da4fada-8924-40d8-aeb4-feda8fd38555": {
+   "outcome": "declined",
+   "by": "OnlyFranz",
+   "date": "2026-11-30T12:02:50.992000+00:00"
+  },
+  "419633ea-3a5d-4837-9000-866504fcdb4f": {
+   "outcome": "declined",
+   "by": "OnlyFranz",
+   "date": "2026-11-30T11:59:40.224000+00:00"
   }
  },
  "synced_periods": [
@@ -6932,5 +6989,5 @@
   41,
   42
  ],
- "last_sync": "2026-11-30T10:56:14.358272+00:00"
+ "last_sync": "2026-11-30T23:54:55.757199+00:00"
 }

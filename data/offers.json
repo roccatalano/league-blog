@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-11-30T10:56:14.989626+00:00",
+ "updated_utc": "2026-11-30T23:54:56.188768+00:00",
  "offers": [
+  {
+   "id": "8da7b39d-4022-4bdd-8d25-af7cf49fdf2e",
+   "proposed": "2026-11-30T22:17:19.043000+00:00",
+   "sender": "Derrick White Girl Wasted",
+   "receiver": "Giddey up Horsey",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Giddey up Horsey"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jrue Holiday",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Ausar Thompson",
+     "from": "Giddey up Horsey",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "sender_gain": 0.07,
+   "receiver_gain": -0.064
+  },
   {
    "id": "8e7d4e08-8d76-4f0a-99f9-15444a603504",
    "proposed": "2026-11-30T02:34:41.275000+00:00",
@@ -6165,13 +6190,13 @@
   },
   {
    "team": "Derrick White Girl Wasted",
-   "sent": 34,
+   "sent": 35,
    "received": 6,
-   "rated_sent": 28,
+   "rated_sent": 29,
    "sent_accepted": 4,
    "sent_declined": 0,
-   "generosity": -0.032,
-   "self_gain": 0.042,
+   "generosity": -0.033,
+   "self_gain": 0.043,
    "best_sent": {
     "id": "81d2c045-e0d8-46be-90c2-6c945778fedf",
     "receiver": "Giddey up Horsey",
@@ -6599,7 +6624,7 @@
   {
    "team": "Giddey up Horsey",
    "sent": 0,
-   "received": 13,
+   "received": 14,
    "rated_sent": 0,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -6633,5 +6658,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 118
+ "lost_before_logging": 124
 }

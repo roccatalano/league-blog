@@ -1,6 +1,36 @@
 {
- "updated_utc": "2026-11-29T19:28:10.499513+00:00",
+ "updated_utc": "2026-11-30T01:31:42.889282+00:00",
  "offers": [
+  {
+   "id": "eb74ff2c-d2b8-4266-a788-e3b960d9011e",
+   "proposed": "2026-11-29T20:11:34.393000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Mo Bamba",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Nikola Vucevic",
+     "from": "Viva La Raza!",
+     "to": null
+    }
+   ],
+   "sender_gain": 0.704,
+   "receiver_gain": -0.829
+  },
   {
    "id": "445d3dea-0e64-42ed-8e0d-7f669eb130b3",
    "proposed": "2026-11-26T11:59:39.672000+00:00",
@@ -6174,7 +6204,7 @@
   {
    "team": "Gets On Base",
    "sent": 37,
-   "received": 63,
+   "received": 64,
    "rated_sent": 27,
    "sent_accepted": 1,
    "sent_declined": 7,
@@ -6341,64 +6371,6 @@
    }
   },
   {
-   "team": "Viva La Raza!",
-   "sent": 60,
-   "received": 15,
-   "rated_sent": 42,
-   "sent_accepted": 1,
-   "sent_declined": 0,
-   "generosity": -0.164,
-   "self_gain": 0.175,
-   "best_sent": {
-    "id": "bd9f9a3b-2512-41bb-a03b-b39d038694be",
-    "receiver": "Giddey up Horsey",
-    "receiver_gain": 0.08,
-    "sender_gain": -0.095,
-    "moves": [
-     {
-      "player": "Bam Adebayo",
-      "from": "Viva La Raza!",
-      "to": "Giddey up Horsey"
-     },
-     {
-      "player": "Alex Caruso",
-      "from": "Viva La Raza!",
-      "to": "Giddey up Horsey"
-     },
-     {
-      "player": "Josh Giddey",
-      "from": "Giddey up Horsey",
-      "to": "Viva La Raza!"
-     },
-     {
-      "player": "Ivica Zubac",
-      "from": "Giddey up Horsey",
-      "to": "Viva La Raza!"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "0bf09e67-0309-4318-b268-eda2ad0477a0",
-    "receiver": "The Serbian Empire",
-    "receiver_gain": -0.446,
-    "sender_gain": 0.458,
-    "moves": [
-     {
-      "player": "Darius Garland",
-      "from": "Viva La Raza!",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Ty Jerome",
-      "from": "The Serbian Empire",
-      "to": "Viva La Raza!"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
    "team": "Stairway to Devin",
    "sent": 7,
    "received": 5,
@@ -6449,6 +6421,69 @@
      }
     ],
     "outcome": "cancelled/expired"
+   }
+  },
+  {
+   "team": "Viva La Raza!",
+   "sent": 61,
+   "received": 15,
+   "rated_sent": 43,
+   "sent_accepted": 1,
+   "sent_declined": 0,
+   "generosity": -0.18,
+   "self_gain": 0.187,
+   "best_sent": {
+    "id": "bd9f9a3b-2512-41bb-a03b-b39d038694be",
+    "receiver": "Giddey up Horsey",
+    "receiver_gain": 0.08,
+    "sender_gain": -0.095,
+    "moves": [
+     {
+      "player": "Bam Adebayo",
+      "from": "Viva La Raza!",
+      "to": "Giddey up Horsey"
+     },
+     {
+      "player": "Alex Caruso",
+      "from": "Viva La Raza!",
+      "to": "Giddey up Horsey"
+     },
+     {
+      "player": "Josh Giddey",
+      "from": "Giddey up Horsey",
+      "to": "Viva La Raza!"
+     },
+     {
+      "player": "Ivica Zubac",
+      "from": "Giddey up Horsey",
+      "to": "Viva La Raza!"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "eb74ff2c-d2b8-4266-a788-e3b960d9011e",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.829,
+    "sender_gain": 0.704,
+    "moves": [
+     {
+      "player": "Mo Bamba",
+      "from": "Viva La Raza!",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Giannis Antetokounmpo",
+      "from": "Gets On Base",
+      "to": "Viva La Raza!"
+     },
+     {
+      "player": "Nikola Vucevic",
+      "from": "Viva La Raza!",
+      "to": null
+     }
+    ],
+    "outcome": "pending"
    }
   },
   {
@@ -6568,5 +6603,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 116
+ "lost_before_logging": 117
 }

@@ -6155,12 +6155,39 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.829,
     "Viva La Raza!": 0.704
    },
    "rated_on": "2026-11-30"
+  },
+  "8e7d4e08-8d76-4f0a-99f9-15444a603504": {
+   "proposed": "2026-11-30T02:34:41.275000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Mo Bamba",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Nikola Vucevic",
+     "from": "Viva La Raza!",
+     "to": null
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
   }
  },
  "outcomes": {
@@ -6853,6 +6880,11 @@
    "outcome": "declined",
    "by": "mr charloooooo",
    "date": "2026-11-29T20:10:54.151000+00:00"
+  },
+  "f2a132de-aa0c-4e5c-b39e-db770c707633": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-11-30T04:21:08.837000+00:00"
   }
  },
  "synced_periods": [
@@ -6897,7 +6929,8 @@
   38,
   39,
   40,
-  41
+  41,
+  42
  ],
- "last_sync": "2026-11-30T01:31:42.217507+00:00"
+ "last_sync": "2026-11-30T10:56:14.358272+00:00"
 }

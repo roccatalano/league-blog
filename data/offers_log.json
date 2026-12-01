@@ -6215,6 +6215,33 @@
     "Giddey up Horsey": -0.064
    },
    "rated_on": "2026-11-30"
+  },
+  "9ef89c8c-95d5-4c08-a95b-e1e5781ed669": {
+   "proposed": "2026-12-01T08:49:56.371000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Stairway to Devin",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Stairway to Devin": -0.037,
+    "Viva La Raza!": 0.061
+   },
+   "rated_on": "2026-12-01"
   }
  },
  "outcomes": {
@@ -6942,6 +6969,106 @@
    "outcome": "declined",
    "by": "OnlyFranz",
    "date": "2026-11-30T11:59:40.224000+00:00"
+  },
+  "77318d9f-6eab-46d7-9b64-46cfad504399": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T05:46:46.555000+00:00"
+  },
+  "4bd850e3-8b80-46d9-8610-4d77d78e4707": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T05:46:32.824000+00:00"
+  },
+  "e18f6a50-fa81-4164-b1cb-6251ffe6c3d6": {
+   "outcome": "declined",
+   "by": "Viva La Raza!",
+   "date": "2026-12-01T01:23:37.636000+00:00"
+  },
+  "4b11d2e4-96ff-48c2-8950-4043b4b86e6f": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T05:46:16.955000+00:00"
+  },
+  "1aa02154-0804-4cae-b670-41c0da4f4fcc": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-01T02:49:31.249000+00:00"
+  },
+  "81ff363f-d0fc-45d9-b477-07670a025371": {
+   "outcome": "accepted",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T02:13:25.091000+00:00"
+  },
+  "d3a962cc-d386-49c0-8719-b120a57b66f0": {
+   "outcome": "accepted",
+   "by": "The haliban",
+   "date": "2026-12-01T06:22:06.077000+00:00"
+  },
+  "6d107489-fe7a-4396-aeaf-ef00d9aeb6ff": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T01:33:44.961000+00:00"
+  },
+  "7c7954f3-93a7-4fff-9d39-1c9335590ec6": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T07:55:31.789000+00:00"
+  },
+  "0ed67add-6e33-460d-97ba-cf7135610985": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T05:41:12.107000+00:00"
+  },
+  "0ffde375-3513-4c64-9674-f9a41d371922": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T05:40:36.930000+00:00"
+  },
+  "018de01c-c6bb-4a94-8400-4a200ea34dc7": {
+   "outcome": "accepted",
+   "by": "Viva La Raza!",
+   "date": "2026-12-01T04:12:57.025000+00:00"
+  },
+  "3eeae2be-dd7e-4097-bfab-cb2776de94ea": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T01:32:20.391000+00:00"
+  },
+  "fe26c864-a788-476e-ab98-6435f8579200": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T01:35:24.820000+00:00"
+  },
+  "59cb470d-bf38-47f6-b1f5-3eeea0e359b8": {
+   "outcome": "declined",
+   "by": "The Real OG",
+   "date": "2026-12-01T05:41:04.374000+00:00"
+  },
+  "1145e7a4-7826-48c8-bb68-2b5459c2ee30": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T01:34:09.169000+00:00"
+  },
+  "6d3e9568-a518-471d-a88e-590337065df5": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T05:40:52.932000+00:00"
+  },
+  "25db3eb8-a7b3-4d16-86c5-a031da66175a": {
+   "outcome": "declined",
+   "by": "The Serbian Empire",
+   "date": "2026-12-01T01:25:11.021000+00:00"
+  },
+  "514d16a0-7186-4675-96b1-a3b404ead0ef": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-01T09:03:11.210000+00:00"
+  },
+  "3330ac8b-3038-4a53-a86f-82424997b793": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-01T08:09:38.210000+00:00"
   }
  },
  "synced_periods": [
@@ -6987,7 +7114,8 @@
   39,
   40,
   41,
-  42
+  42,
+  43
  ],
- "last_sync": "2026-11-30T23:54:55.757199+00:00"
+ "last_sync": "2026-12-01T13:49:57.682153+00:00"
 }

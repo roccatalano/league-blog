@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-11-30T23:54:56.188768+00:00",
+ "updated_utc": "2026-12-01T13:49:58.076178+00:00",
  "offers": [
+  {
+   "id": "9ef89c8c-95d5-4c08-a95b-e1e5781ed669",
+   "proposed": "2026-12-01T08:49:56.371000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Stairway to Devin",
+   "teams": [
+    "Stairway to Devin",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.061,
+   "receiver_gain": -0.037
+  },
   {
    "id": "8da7b39d-4022-4bdd-8d25-af7cf49fdf2e",
    "proposed": "2026-11-30T22:17:19.043000+00:00",
@@ -6428,7 +6453,7 @@
   {
    "team": "Stairway to Devin",
    "sent": 7,
-   "received": 5,
+   "received": 6,
    "rated_sent": 7,
    "sent_accepted": 1,
    "sent_declined": 0,
@@ -6480,13 +6505,13 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 62,
+   "sent": 63,
    "received": 15,
-   "rated_sent": 43,
+   "rated_sent": 44,
    "sent_accepted": 1,
    "sent_declined": 0,
-   "generosity": -0.18,
-   "self_gain": 0.187,
+   "generosity": -0.176,
+   "self_gain": 0.184,
    "best_sent": {
     "id": "bd9f9a3b-2512-41bb-a03b-b39d038694be",
     "receiver": "Giddey up Horsey",
@@ -6658,5 +6683,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 124
+ "lost_before_logging": 144
 }

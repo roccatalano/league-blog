@@ -1,6 +1,267 @@
 {
- "updated_utc": "2026-12-01T13:49:58.076178+00:00",
+ "updated_utc": "2026-12-02T12:12:41.667587+00:00",
  "offers": [
+  {
+   "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
+   "proposed": "2026-12-02T10:57:54.306000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "accepted",
+   "moves": [
+    {
+     "player": "Tristan da Silva",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": -0.637,
+   "receiver_gain": 0.1,
+   "decided": "2026-12-02T10:58:44.285000+00:00"
+  },
+  {
+   "id": "941b7c09-e795-4fbd-891a-3a65caa30984",
+   "proposed": "2026-12-02T08:35:39.963000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Torta Pounders",
+   "teams": [
+    "Torta Pounders",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "Torta Pounders"
+    },
+    {
+     "player": "Donovan Mitchell",
+     "from": "Torta Pounders",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Kevin Durant",
+     "from": "Torta Pounders",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.572,
+   "receiver_gain": -0.368
+  },
+  {
+   "id": "aa67ad86-42e4-46c3-a01c-48156cd992fb",
+   "proposed": "2026-12-02T04:21:23.826000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Stairway to Devin",
+   "teams": [
+    "Stairway to Devin",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.442,
+   "receiver_gain": -0.144
+  },
+  {
+   "id": "8b69cd50-8be8-4ef9-bccf-53b33ae2566c",
+   "proposed": "2026-12-02T04:20:01.777000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "The Real OG",
+   "teams": [
+    "The Real OG",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Cedric Coward",
+     "from": "The Real OG",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.185,
+   "receiver_gain": 0.065
+  },
+  {
+   "id": "eb648e19-8238-44e7-89b4-7a5d2837efc0",
+   "proposed": "2026-12-02T04:04:29.145000+00:00",
+   "sender": "Popoviched",
+   "receiver": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "Popoviched"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Evan Mobley",
+     "from": "Popoviched",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": -0.068,
+   "receiver_gain": 0.046
+  },
+  {
+   "id": "0511f96d-4abe-4c19-9b65-8fc5d6f4e405",
+   "proposed": "2026-12-01T22:15:01.107000+00:00",
+   "sender": "Stairway to Devin",
+   "receiver": "mr charloooooo",
+   "teams": [
+    "Stairway to Devin",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Stephen Curry",
+     "from": "mr charloooooo",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "sender_gain": 0.1,
+   "receiver_gain": -0.151
+  },
+  {
+   "id": "9c5b3d72-c214-4496-9d0e-f289a7e34037",
+   "proposed": "2026-12-01T21:46:48.210000+00:00",
+   "sender": "Popoviched",
+   "receiver": "The haliban",
+   "teams": [
+    "Popoviched",
+    "The haliban"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Payton Pritchard",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Walker Kessler",
+     "from": "The haliban",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": 0.304,
+   "receiver_gain": -0.249
+  },
+  {
+   "id": "2bf3d301-45e6-4fad-ae76-e4eb4a9f9add",
+   "proposed": "2026-12-01T21:44:30.237000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Oso Ighodaro",
+     "from": "Viva La Raza!",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Evan Mobley",
+     "from": "Popoviched",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Amen Thompson",
+     "from": "Viva La Raza!",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": -0.38,
+   "receiver_gain": -0.151
+  },
+  {
+   "id": "1f5d2aa3-16e8-4f8c-8b98-4af251015849",
+   "proposed": "2026-12-01T20:22:22.430000+00:00",
+   "sender": "Stairway to Devin",
+   "receiver": "The haliban",
+   "teams": [
+    "Stairway to Devin",
+    "The haliban"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Nic Claxton",
+     "from": "Stairway to Devin",
+     "to": "The haliban"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "The haliban"
+    },
+    {
+     "player": "Anthony Edwards",
+     "from": "The haliban",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "sender_gain": 0.142,
+   "receiver_gain": -0.108
+  },
   {
    "id": "9ef89c8c-95d5-4c08-a95b-e1e5781ed669",
    "proposed": "2026-12-01T08:49:56.371000+00:00",
@@ -90,7 +351,7 @@
     "Gets On Base",
     "Viva La Raza!"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Mo Bamba",
@@ -6062,7 +6323,7 @@
   {
    "team": "Torta Pounders",
    "sent": 4,
-   "received": 16,
+   "received": 17,
    "rated_sent": 4,
    "sent_accepted": 1,
    "sent_declined": 0,
@@ -6115,7 +6376,7 @@
   {
    "team": "mr charloooooo",
    "sent": 14,
-   "received": 5,
+   "received": 6,
    "rated_sent": 12,
    "sent_accepted": 2,
    "sent_declined": 0,
@@ -6162,13 +6423,13 @@
   },
   {
    "team": "Popoviched",
-   "sent": 21,
-   "received": 7,
-   "rated_sent": 14,
+   "sent": 23,
+   "received": 8,
+   "rated_sent": 16,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": 0.006,
-   "self_gain": 0.061,
+   "generosity": -0.008,
+   "self_gain": 0.068,
    "best_sent": {
     "id": "acf5e2d6-17fb-4037-976a-edcb893102a6",
     "receiver": "Derrick White Girl Wasted",
@@ -6284,7 +6545,7 @@
   {
    "team": "Gets On Base",
    "sent": 37,
-   "received": 65,
+   "received": 66,
    "rated_sent": 27,
    "sent_accepted": 1,
    "sent_declined": 7,
@@ -6393,9 +6654,62 @@
    }
   },
   {
+   "team": "Stairway to Devin",
+   "sent": 9,
+   "received": 7,
+   "rated_sent": 9,
+   "sent_accepted": 1,
+   "sent_declined": 0,
+   "generosity": -0.159,
+   "self_gain": 0.165,
+   "best_sent": {
+    "id": "38277c0e-4a7c-428b-bb15-93c20a862848",
+    "receiver": "Popoviched",
+    "receiver_gain": 0.115,
+    "sender_gain": -0.065,
+    "moves": [
+     {
+      "player": "Derik Queen",
+      "from": "Stairway to Devin",
+      "to": "Popoviched"
+     },
+     {
+      "player": "Duncan Robinson",
+      "from": "Popoviched",
+      "to": "Stairway to Devin"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "23fbefd5-1f0c-4f84-a390-da8394449569",
+    "receiver": "mr charloooooo",
+    "receiver_gain": -0.425,
+    "sender_gain": 0.414,
+    "moves": [
+     {
+      "player": "Coby White",
+      "from": "Stairway to Devin",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Nic Claxton",
+      "from": "Stairway to Devin",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Evan Mobley",
+      "from": "mr charloooooo",
+      "to": "Stairway to Devin"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
    "team": "OnlyFranz",
    "sent": 2,
-   "received": 3,
+   "received": 4,
    "rated_sent": 2,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -6451,95 +6765,37 @@
    }
   },
   {
-   "team": "Stairway to Devin",
-   "sent": 7,
-   "received": 6,
-   "rated_sent": 7,
-   "sent_accepted": 1,
+   "team": "Viva La Raza!",
+   "sent": 68,
+   "received": 15,
+   "rated_sent": 49,
+   "sent_accepted": 2,
    "sent_declined": 0,
    "generosity": -0.168,
-   "self_gain": 0.177,
+   "self_gain": 0.169,
    "best_sent": {
-    "id": "38277c0e-4a7c-428b-bb15-93c20a862848",
-    "receiver": "Popoviched",
-    "receiver_gain": 0.115,
-    "sender_gain": -0.065,
+    "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
+    "receiver": "Gets On Base",
+    "receiver_gain": 0.1,
+    "sender_gain": -0.637,
     "moves": [
      {
-      "player": "Derik Queen",
-      "from": "Stairway to Devin",
-      "to": "Popoviched"
-     },
-     {
-      "player": "Duncan Robinson",
-      "from": "Popoviched",
-      "to": "Stairway to Devin"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "23fbefd5-1f0c-4f84-a390-da8394449569",
-    "receiver": "mr charloooooo",
-    "receiver_gain": -0.425,
-    "sender_gain": 0.414,
-    "moves": [
-     {
-      "player": "Coby White",
-      "from": "Stairway to Devin",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "Nic Claxton",
-      "from": "Stairway to Devin",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "Evan Mobley",
-      "from": "mr charloooooo",
-      "to": "Stairway to Devin"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
-   "team": "Viva La Raza!",
-   "sent": 63,
-   "received": 15,
-   "rated_sent": 44,
-   "sent_accepted": 1,
-   "sent_declined": 0,
-   "generosity": -0.176,
-   "self_gain": 0.184,
-   "best_sent": {
-    "id": "bd9f9a3b-2512-41bb-a03b-b39d038694be",
-    "receiver": "Giddey up Horsey",
-    "receiver_gain": 0.08,
-    "sender_gain": -0.095,
-    "moves": [
-     {
-      "player": "Bam Adebayo",
+      "player": "Tristan da Silva",
       "from": "Viva La Raza!",
-      "to": "Giddey up Horsey"
+      "to": "Gets On Base"
      },
      {
-      "player": "Alex Caruso",
+      "player": "Jamal Murray",
       "from": "Viva La Raza!",
-      "to": "Giddey up Horsey"
+      "to": "Gets On Base"
      },
      {
-      "player": "Josh Giddey",
-      "from": "Giddey up Horsey",
-      "to": "Viva La Raza!"
-     },
-     {
-      "player": "Ivica Zubac",
-      "from": "Giddey up Horsey",
+      "player": "Giannis Antetokounmpo",
+      "from": "Gets On Base",
       "to": "Viva La Raza!"
      }
     ],
-    "outcome": "cancelled/expired"
+    "outcome": "accepted"
    },
    "worst_sent": {
     "id": "eb74ff2c-d2b8-4266-a788-e3b960d9011e",
@@ -6563,13 +6819,13 @@
       "to": null
      }
     ],
-    "outcome": "pending"
+    "outcome": "expired"
    }
   },
   {
    "team": "The Real OG",
    "sent": 1,
-   "received": 6,
+   "received": 7,
    "rated_sent": 1,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -6673,7 +6929,7 @@
   {
    "team": "The haliban",
    "sent": 0,
-   "received": 10,
+   "received": 12,
    "rated_sent": 0,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -6683,5 +6939,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 144
+ "lost_before_logging": 151
 }

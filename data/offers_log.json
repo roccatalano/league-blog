@@ -6242,6 +6242,284 @@
     "Viva La Raza!": 0.061
    },
    "rated_on": "2026-12-01"
+  },
+  "eb648e19-8238-44e7-89b4-7a5d2837efc0": {
+   "proposed": "2026-12-02T04:04:29.145000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "OnlyFranz",
+    "Popoviched"
+   ],
+   "moves": [
+    {
+     "player": "Evan Mobley",
+     "from": "Popoviched",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": 0.046,
+    "Popoviched": -0.068
+   },
+   "rated_on": "2026-12-02"
+  },
+  "0511f96d-4abe-4c19-9b65-8fc5d6f4e405": {
+   "proposed": "2026-12-01T22:15:01.107000+00:00",
+   "proposed_by": "Stairway to Devin",
+   "teams": [
+    "Stairway to Devin",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Stephen Curry",
+     "from": "mr charloooooo",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Stairway to Devin": 0.1,
+    "mr charloooooo": -0.151
+   },
+   "rated_on": "2026-12-02"
+  },
+  "1f5d2aa3-16e8-4f8c-8b98-4af251015849": {
+   "proposed": "2026-12-01T20:22:22.430000+00:00",
+   "proposed_by": "Stairway to Devin",
+   "teams": [
+    "Stairway to Devin",
+    "The haliban"
+   ],
+   "moves": [
+    {
+     "player": "Nic Claxton",
+     "from": "Stairway to Devin",
+     "to": "The haliban"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "The haliban"
+    },
+    {
+     "player": "Anthony Edwards",
+     "from": "The haliban",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Stairway to Devin": 0.142,
+    "The haliban": -0.108
+   },
+   "rated_on": "2026-12-02"
+  },
+  "8b69cd50-8be8-4ef9-bccf-53b33ae2566c": {
+   "proposed": "2026-12-02T04:20:01.777000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "The Real OG",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Cedric Coward",
+     "from": "The Real OG",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "The Real OG": 0.065,
+    "Viva La Raza!": 0.185
+   },
+   "rated_on": "2026-12-02"
+  },
+  "aa67ad86-42e4-46c3-a01c-48156cd992fb": {
+   "proposed": "2026-12-02T04:21:23.826000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Stairway to Devin",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Stairway to Devin": -0.144,
+    "Viva La Raza!": 0.442
+   },
+   "rated_on": "2026-12-02"
+  },
+  "9c5b3d72-c214-4496-9d0e-f289a7e34037": {
+   "proposed": "2026-12-01T21:46:48.210000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "The haliban"
+   ],
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Payton Pritchard",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Walker Kessler",
+     "from": "The haliban",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": 0.304,
+    "The haliban": -0.249
+   },
+   "rated_on": "2026-12-02"
+  },
+  "2bf3d301-45e6-4fad-ae76-e4eb4a9f9add": {
+   "proposed": "2026-12-01T21:44:30.237000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Popoviched",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Oso Ighodaro",
+     "from": "Viva La Raza!",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Evan Mobley",
+     "from": "Popoviched",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Amen Thompson",
+     "from": "Viva La Raza!",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": -0.151,
+    "Viva La Raza!": -0.38
+   },
+   "rated_on": "2026-12-02"
+  },
+  "cd5a3d3a-0375-4ce0-b1d6-d937920606be": {
+   "proposed": "2026-12-02T10:57:54.306000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Tristan da Silva",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": 0.1,
+    "Viva La Raza!": -0.637
+   },
+   "rated_on": "2026-12-02"
+  },
+  "941b7c09-e795-4fbd-891a-3a65caa30984": {
+   "proposed": "2026-12-02T08:35:39.963000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Torta Pounders",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Viva La Raza!",
+     "to": "Torta Pounders"
+    },
+    {
+     "player": "Donovan Mitchell",
+     "from": "Torta Pounders",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Kevin Durant",
+     "from": "Torta Pounders",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Torta Pounders": -0.368,
+    "Viva La Raza!": 0.572
+   },
+   "rated_on": "2026-12-02"
   }
  },
  "outcomes": {
@@ -7069,6 +7347,46 @@
    "outcome": "declined",
    "by": "mr charloooooo",
    "date": "2026-12-01T08:09:38.210000+00:00"
+  },
+  "8547c2fc-fb2b-46bd-a2ad-40c58c8d4c3d": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-02T06:59:23.558000+00:00"
+  },
+  "8ca06717-0a31-4685-a03c-0788a7ce43de": {
+   "outcome": "declined",
+   "by": "Al-Shaida",
+   "date": "2026-12-01T20:30:18.634000+00:00"
+  },
+  "e4b688e2-44d6-4366-beb6-2cbd2151771d": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-02T06:59:36.045000+00:00"
+  },
+  "13a5b5c4-0ed9-42fb-9018-8f6622a4cd2b": {
+   "outcome": "accepted",
+   "by": "Viva La Raza!",
+   "date": "2026-12-01T19:38:48.322000+00:00"
+  },
+  "ee08614c-2946-4a52-934b-05d7589e274e": {
+   "outcome": "declined",
+   "by": "Viva La Raza!",
+   "date": "2026-12-01T21:45:38.339000+00:00"
+  },
+  "1f9fbba5-9bfb-4291-9afa-c250339a8825": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-02T06:59:47.665000+00:00"
+  },
+  "98d7bb95-f98b-467b-b132-be4627ddaafe": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-02T08:37:26.863000+00:00"
+  },
+  "cd5a3d3a-0375-4ce0-b1d6-d937920606be": {
+   "outcome": "accepted",
+   "by": "Gets On Base",
+   "date": "2026-12-02T10:58:44.285000+00:00"
   }
  },
  "synced_periods": [
@@ -7115,7 +7433,8 @@
   40,
   41,
   42,
-  43
+  43,
+  44
  ],
- "last_sync": "2026-12-01T13:49:57.682153+00:00"
+ "last_sync": "2026-12-02T12:12:41.029273+00:00"
 }

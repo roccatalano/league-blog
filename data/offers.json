@@ -1,6 +1,36 @@
 {
- "updated_utc": "2026-12-02T12:12:41.667587+00:00",
+ "updated_utc": "2026-12-03T15:12:52.541691+00:00",
  "offers": [
+  {
+   "id": "e281b616-b4e6-4241-9973-9e1614f51fee",
+   "proposed": "2026-12-03T12:43:56.850000+00:00",
+   "sender": "Popoviched",
+   "receiver": "The haliban",
+   "teams": [
+    "Popoviched",
+    "The haliban"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Ajay Mitchell",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Walker Kessler",
+     "from": "The haliban",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": 0.246,
+   "receiver_gain": -0.15
+  },
   {
    "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
    "proposed": "2026-12-02T10:57:54.306000+00:00",
@@ -30,7 +60,7 @@
    ],
    "sender_gain": -0.637,
    "receiver_gain": 0.1,
-   "decided": "2026-12-02T10:58:44.285000+00:00"
+   "decided": "2026-12-03T10:58:00.850000+00:00"
   },
   {
    "id": "941b7c09-e795-4fbd-891a-3a65caa30984",
@@ -6423,13 +6453,13 @@
   },
   {
    "team": "Popoviched",
-   "sent": 23,
+   "sent": 24,
    "received": 8,
-   "rated_sent": 16,
+   "rated_sent": 17,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.008,
-   "self_gain": 0.068,
+   "generosity": -0.016,
+   "self_gain": 0.079,
    "best_sent": {
     "id": "acf5e2d6-17fb-4037-976a-edcb893102a6",
     "receiver": "Derrick White Girl Wasted",
@@ -6929,7 +6959,7 @@
   {
    "team": "The haliban",
    "sent": 0,
-   "received": 12,
+   "received": 13,
    "rated_sent": 0,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -6939,5 +6969,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 151
+ "lost_before_logging": 152
 }

@@ -6187,7 +6187,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "8da7b39d-4022-4bdd-8d25-af7cf49fdf2e": {
    "proposed": "2026-11-30T22:17:19.043000+00:00",
@@ -6482,7 +6483,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": 0.1,
     "Viva La Raza!": -0.637
@@ -6520,6 +6521,38 @@
     "Viva La Raza!": 0.572
    },
    "rated_on": "2026-12-02"
+  },
+  "e281b616-b4e6-4241-9973-9e1614f51fee": {
+   "proposed": "2026-12-03T12:43:56.850000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "The haliban"
+   ],
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Ajay Mitchell",
+     "from": "Popoviched",
+     "to": "The haliban"
+    },
+    {
+     "player": "Walker Kessler",
+     "from": "The haliban",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": 0.246,
+    "The haliban": -0.15
+   },
+   "rated_on": "2026-12-03"
   }
  },
  "outcomes": {
@@ -7385,8 +7418,13 @@
   },
   "cd5a3d3a-0375-4ce0-b1d6-d937920606be": {
    "outcome": "accepted",
-   "by": "Gets On Base",
-   "date": "2026-12-02T10:58:44.285000+00:00"
+   "by": "Viva La Raza!",
+   "date": "2026-12-03T10:58:00.850000+00:00"
+  },
+  "d2fdf5a4-2a47-4210-88e5-a7f41ee02874": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-02T13:31:47.692000+00:00"
   }
  },
  "synced_periods": [
@@ -7434,7 +7472,8 @@
   41,
   42,
   43,
-  44
+  44,
+  45
  ],
- "last_sync": "2026-12-02T12:12:41.029273+00:00"
+ "last_sync": "2026-12-03T15:12:52.167468+00:00"
 }

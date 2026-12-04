@@ -6701,6 +6701,65 @@
     "The Real OG": 0.049
    },
    "rated_on": "2026-12-04"
+  },
+  "4ab325fc-7ef7-4d93-b763-8696421db773": {
+   "proposed": "2026-12-04T09:11:15.623000+00:00",
+   "proposed_by": "Giddey up Horsey",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Zach Edey",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.307,
+    "Giddey up Horsey": 0.44
+   },
+   "rated_on": "2026-12-04"
+  },
+  "86df2bf7-be32-4504-abde-35eaf07b8b68": {
+   "proposed": "2026-12-04T10:43:02.736000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Giddey up Horsey",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Giddey up Horsey": 0.022,
+    "Viva La Raza!": 0.082
+   },
+   "rated_on": "2026-12-04"
   }
  },
  "outcomes": {
@@ -7634,5 +7693,5 @@
   45,
   46
  ],
- "last_sync": "2026-12-04T08:45:45.348762+00:00"
+ "last_sync": "2026-12-04T17:40:16.957408+00:00"
 }

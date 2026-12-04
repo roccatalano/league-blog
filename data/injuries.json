@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T08:45:52.225358+00:00",
+ "updated_utc": "2026-12-04T17:40:25.866407+00:00",
  "today_et": "2026-12-04",
  "players": [
   {
@@ -188,8 +188,8 @@
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
-   "note_date": "2026-12-02",
+   "note": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+   "note_date": "2026-12-04",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -463,26 +463,6 @@
    "per_game": null
   },
   {
-   "name": "Paolo Banchero",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Ankle",
-   "return_date": "2026-12-06",
-   "days_out": 2,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
-   "note_date": "2026-11-29",
-   "fantasy_team": "The Real OG",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 23.5,
-    "REB": 7.7,
-    "AST": 5.5
-   }
-  },
-  {
    "name": "Rudy Gobert",
    "nba_team": "MIN",
    "pos": "C",
@@ -678,22 +658,6 @@
    "timeframe": "1 week",
    "note": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
    "note_date": "2026-11-30",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Moses Moody",
-   "nba_team": "GS",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Knee",
-   "return_date": "2026-12-07",
-   "days_out": 3,
-   "games_missed": 0,
-   "timeframe": "1 week",
-   "note": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-   "note_date": "2026-10-16",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -1156,8 +1120,8 @@
    "days_out": 9,
    "games_missed": 1,
    "timeframe": "1-2 weeks",
-   "note": "Harris (calf) is out for Friday's game against the Mavericks.",
-   "note_date": "2026-12-03",
+   "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "note_date": "2026-12-04",
    "fantasy_team": "The haliban",
    "on_ir": false,
    "per_game": {
@@ -1204,6 +1168,26 @@
     "PTS": 20.7,
     "REB": 5.5,
     "AST": 2.1
+   }
+  },
+  {
+   "name": "Paolo Banchero",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Ankle",
+   "return_date": "2026-12-14",
+   "days_out": 10,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+   "note_date": "2026-12-04",
+   "fantasy_team": "The Real OG",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 23.5,
+    "REB": 7.7,
+    "AST": 5.5
    }
   },
   {
@@ -1378,6 +1362,22 @@
    "timeframe": "2-4 weeks",
    "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "note_date": "2026-11-24",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Moses Moody",
+   "nba_team": "GS",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2026-12-30",
+   "days_out": 26,
+   "games_missed": 12,
+   "timeframe": "2-4 weeks",
+   "note": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
+   "note_date": "2026-10-16",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null

@@ -1,6 +1,146 @@
 {
- "updated_utc": "2026-12-03T15:12:52.541691+00:00",
+ "updated_utc": "2026-12-04T08:45:45.741788+00:00",
  "offers": [
+  {
+   "id": "b82be36f-f9e1-4fcb-bebf-dfdb3c7cd08e",
+   "proposed": "2026-12-04T04:51:29.057000+00:00",
+   "sender": "The Serbian Empire",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Pascal Siakam",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.418,
+   "receiver_gain": -0.402
+  },
+  {
+   "id": "90dcef07-f9a1-4f31-b921-b4a44e4a48da",
+   "proposed": "2026-12-04T04:36:49.114000+00:00",
+   "sender": "The Serbian Empire",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Brandon Miller",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.381,
+   "receiver_gain": -0.403
+  },
+  {
+   "id": "bb70c9d5-ca45-44a7-8bbd-a5b2018b8efc",
+   "proposed": "2026-12-04T03:51:45.883000+00:00",
+   "sender": "The Real OG",
+   "receiver": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Bam Adebayo",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Trae Young",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Jalen Brunson",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Saddiq Bey",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Tyler Herro",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": 0.049,
+   "receiver_gain": -0.138
+  },
+  {
+   "id": "9f605894-0120-433b-8acf-f20d52e4e050",
+   "proposed": "2026-12-03T19:24:57.278000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "The haliban",
+   "teams": [
+    "OnlyFranz",
+    "The haliban"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Robert Williams III",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Derrick Jones Jr.",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Rui Hachimura",
+     "from": "The haliban",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Andrew Nembhard",
+     "from": "The haliban",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.175,
+   "receiver_gain": -0.221
+  },
   {
    "id": "e281b616-b4e6-4241-9973-9e1614f51fee",
    "proposed": "2026-12-03T12:43:56.850000+00:00",
@@ -6454,7 +6594,7 @@
   {
    "team": "Popoviched",
    "sent": 24,
-   "received": 8,
+   "received": 9,
    "rated_sent": 17,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -6575,7 +6715,7 @@
   {
    "team": "Gets On Base",
    "sent": 37,
-   "received": 66,
+   "received": 68,
    "rated_sent": 27,
    "sent_accepted": 1,
    "sent_declined": 7,
@@ -6737,64 +6877,6 @@
    }
   },
   {
-   "team": "OnlyFranz",
-   "sent": 2,
-   "received": 4,
-   "rated_sent": 2,
-   "sent_accepted": 0,
-   "sent_declined": 0,
-   "generosity": -0.163,
-   "self_gain": 0.342,
-   "best_sent": {
-    "id": "2b8abfc2-c7db-49ca-a9c2-cd2a7a8c2b14",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.122,
-    "sender_gain": 0.358,
-    "moves": [
-     {
-      "player": "Brook Lopez",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Devin Vassell",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Donovan Clingan",
-      "from": "Gets On Base",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "expired"
-   },
-   "worst_sent": {
-    "id": "7c62e6da-5c82-43e6-8e5b-016a4a1b4273",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.203,
-    "sender_gain": 0.326,
-    "moves": [
-     {
-      "player": "Brook Lopez",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Devin Vassell",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Donovan Clingan",
-      "from": "Gets On Base",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
    "team": "Viva La Raza!",
    "sent": 68,
    "received": 15,
@@ -6853,39 +6935,112 @@
    }
   },
   {
-   "team": "The Real OG",
-   "sent": 1,
-   "received": 7,
-   "rated_sent": 1,
+   "team": "OnlyFranz",
+   "sent": 3,
+   "received": 4,
+   "rated_sent": 3,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.55,
-   "self_gain": 0.711,
+   "generosity": -0.182,
+   "self_gain": 0.286,
    "best_sent": {
-    "id": "d2bb6466-f745-4f72-aba7-4765f65a1bc5",
-    "receiver": "The Serbian Empire",
-    "receiver_gain": -0.55,
-    "sender_gain": 0.711,
+    "id": "2b8abfc2-c7db-49ca-a9c2-cd2a7a8c2b14",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.122,
+    "sender_gain": 0.358,
     "moves": [
      {
-      "player": "Jalen Green",
-      "from": "The Real OG",
-      "to": "The Serbian Empire"
+      "player": "Brook Lopez",
+      "from": "OnlyFranz",
+      "to": "Gets On Base"
      },
      {
-      "player": "Kon Knueppel",
-      "from": "The Real OG",
-      "to": "The Serbian Empire"
+      "player": "Devin Vassell",
+      "from": "OnlyFranz",
+      "to": "Gets On Base"
      },
      {
-      "player": "Paolo Banchero",
-      "from": "The Real OG",
-      "to": "The Serbian Empire"
+      "player": "Donovan Clingan",
+      "from": "Gets On Base",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "expired"
+   },
+   "worst_sent": {
+    "id": "9f605894-0120-433b-8acf-f20d52e4e050",
+    "receiver": "The haliban",
+    "receiver_gain": -0.221,
+    "sender_gain": 0.175,
+    "moves": [
+     {
+      "player": "Robert Williams III",
+      "from": "OnlyFranz",
+      "to": "The haliban"
      },
      {
-      "player": "Nikola Jokic",
-      "from": "The Serbian Empire",
+      "player": "Brayden Burries",
+      "from": "OnlyFranz",
+      "to": "The haliban"
+     },
+     {
+      "player": "Derrick Jones Jr.",
+      "from": "OnlyFranz",
+      "to": "The haliban"
+     },
+     {
+      "player": "Rui Hachimura",
+      "from": "The haliban",
+      "to": "OnlyFranz"
+     },
+     {
+      "player": "Andrew Nembhard",
+      "from": "The haliban",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
+   "team": "The Real OG",
+   "sent": 2,
+   "received": 7,
+   "rated_sent": 2,
+   "sent_accepted": 0,
+   "sent_declined": 0,
+   "generosity": -0.344,
+   "self_gain": 0.38,
+   "best_sent": {
+    "id": "bb70c9d5-ca45-44a7-8bbd-a5b2018b8efc",
+    "receiver": "Popoviched",
+    "receiver_gain": -0.138,
+    "sender_gain": 0.049,
+    "moves": [
+     {
+      "player": "Bam Adebayo",
+      "from": "Popoviched",
       "to": "The Real OG"
+     },
+     {
+      "player": "Trae Young",
+      "from": "Popoviched",
+      "to": "The Real OG"
+     },
+     {
+      "player": "Jalen Brunson",
+      "from": "The Real OG",
+      "to": "Popoviched"
+     },
+     {
+      "player": "Saddiq Bey",
+      "from": "The Real OG",
+      "to": "Popoviched"
+     },
+     {
+      "player": "Tyler Herro",
+      "from": "The Real OG",
+      "to": "Popoviched"
      }
     ],
     "outcome": "cancelled/expired"
@@ -6922,15 +7077,61 @@
   },
   {
    "team": "The Serbian Empire",
-   "sent": 0,
+   "sent": 2,
    "received": 14,
-   "rated_sent": 0,
+   "rated_sent": 2,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": null,
-   "self_gain": null,
-   "best_sent": null,
-   "worst_sent": null
+   "generosity": -0.403,
+   "self_gain": 0.399,
+   "best_sent": {
+    "id": "b82be36f-f9e1-4fcb-bebf-dfdb3c7cd08e",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.402,
+    "sender_gain": 0.418,
+    "moves": [
+     {
+      "player": "Jamal Murray",
+      "from": "Gets On Base",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Pascal Siakam",
+      "from": "The Serbian Empire",
+      "to": "Gets On Base"
+     }
+    ],
+    "outcome": "pending"
+   },
+   "worst_sent": {
+    "id": "90dcef07-f9a1-4f31-b921-b4a44e4a48da",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.403,
+    "sender_gain": 0.381,
+    "moves": [
+     {
+      "player": "Ayo Dosunmu",
+      "from": "Gets On Base",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Jamal Murray",
+      "from": "Gets On Base",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Brandon Miller",
+      "from": "The Serbian Empire",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Jabari Smith Jr.",
+      "from": "The Serbian Empire",
+      "to": "Gets On Base"
+     }
+    ],
+    "outcome": "pending"
+   }
   },
   {
    "team": "Giddey up Horsey",
@@ -6959,7 +7160,7 @@
   {
    "team": "The haliban",
    "sent": 0,
-   "received": 13,
+   "received": 14,
    "rated_sent": 0,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -6969,5 +7170,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 152
+ "lost_before_logging": 154
 }

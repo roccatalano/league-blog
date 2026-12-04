@@ -6553,6 +6553,154 @@
     "The haliban": -0.15
    },
    "rated_on": "2026-12-03"
+  },
+  "90dcef07-f9a1-4f31-b921-b4a44e4a48da": {
+   "proposed": "2026-12-04T04:36:49.114000+00:00",
+   "proposed_by": "The Serbian Empire",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "moves": [
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Brandon Miller",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.403,
+    "The Serbian Empire": 0.381
+   },
+   "rated_on": "2026-12-04"
+  },
+  "b82be36f-f9e1-4fcb-bebf-dfdb3c7cd08e": {
+   "proposed": "2026-12-04T04:51:29.057000+00:00",
+   "proposed_by": "The Serbian Empire",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Pascal Siakam",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.402,
+    "The Serbian Empire": 0.418
+   },
+   "rated_on": "2026-12-04"
+  },
+  "9f605894-0120-433b-8acf-f20d52e4e050": {
+   "proposed": "2026-12-03T19:24:57.278000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "The haliban"
+   ],
+   "moves": [
+    {
+     "player": "Robert Williams III",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Derrick Jones Jr.",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Rui Hachimura",
+     "from": "The haliban",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Andrew Nembhard",
+     "from": "The haliban",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": 0.175,
+    "The haliban": -0.221
+   },
+   "rated_on": "2026-12-04"
+  },
+  "bb70c9d5-ca45-44a7-8bbd-a5b2018b8efc": {
+   "proposed": "2026-12-04T03:51:45.883000+00:00",
+   "proposed_by": "The Real OG",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Bam Adebayo",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Trae Young",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Jalen Brunson",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Saddiq Bey",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Tyler Herro",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": -0.138,
+    "The Real OG": 0.049
+   },
+   "rated_on": "2026-12-04"
   }
  },
  "outcomes": {
@@ -7425,6 +7573,16 @@
    "outcome": "declined",
    "by": "Popoviched",
    "date": "2026-12-02T13:31:47.692000+00:00"
+  },
+  "019e31d9-16cc-42d1-92ca-7f0038f0aa5e": {
+   "outcome": "accepted",
+   "by": "OnlyFranz",
+   "date": "2026-12-03T19:53:20.853000+00:00"
+  },
+  "cecd1988-c70b-4df8-9d36-a0decf1f8678": {
+   "outcome": "declined",
+   "by": "Stairway to Devin",
+   "date": "2026-12-04T02:07:59.052000+00:00"
   }
  },
  "synced_periods": [
@@ -7473,7 +7631,8 @@
   42,
   43,
   44,
-  45
+  45,
+  46
  ],
- "last_sync": "2026-12-03T15:12:52.167468+00:00"
+ "last_sync": "2026-12-04T08:45:45.348762+00:00"
 }

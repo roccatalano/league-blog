@@ -6584,7 +6584,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.403,
     "The Serbian Empire": 0.381
@@ -6611,7 +6611,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.402,
     "The Serbian Empire": 0.418
@@ -6760,6 +6760,122 @@
     "Viva La Raza!": 0.082
    },
    "rated_on": "2026-12-04"
+  },
+  "ee1bf726-b6e6-414f-ad17-76a5151dbe30": {
+   "proposed": "2026-12-05T13:28:56.752000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Alex Sarr",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Smith",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Tristan da Silva",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Norman Powell",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Kevin Porter Jr.",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": 0.569,
+    "mr charloooooo": -0.525
+   },
+   "rated_on": "2026-12-05"
+  },
+  "a79dd8bb-30a5-426c-93a4-f6882a3b7d36": {
+   "proposed": "2026-12-05T13:33:15.019000+00:00",
+   "proposed_by": "The Serbian Empire",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Pascal Siakam",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.402,
+    "The Serbian Empire": 0.419
+   },
+   "rated_on": "2026-12-05"
+  },
+  "bef6da2f-9b2a-4e92-b1c6-1355aa8fd27f": {
+   "proposed": "2026-12-05T13:33:15.019000+00:00",
+   "proposed_by": "The Serbian Empire",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "moves": [
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Brandon Miller",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.404,
+    "The Serbian Empire": 0.384
+   },
+   "rated_on": "2026-12-05"
   }
  },
  "outcomes": {
@@ -7652,6 +7768,11 @@
    "outcome": "declined",
    "by": "HE IS HIM ( G.O.A.T)",
    "date": "2026-12-05T06:26:56.608000+00:00"
+  },
+  "ee1bf726-b6e6-414f-ad17-76a5151dbe30": {
+   "outcome": "accepted",
+   "by": "Gets On Base",
+   "date": "2026-12-05T13:33:15.019000+00:00"
   }
  },
  "synced_periods": [
@@ -7704,5 +7825,5 @@
   46,
   47
  ],
- "last_sync": "2026-12-05T08:43:35.222027+00:00"
+ "last_sync": "2026-12-05T17:41:30.624383+00:00"
 }

@@ -1,6 +1,117 @@
 {
- "updated_utc": "2026-12-05T08:43:35.570622+00:00",
+ "updated_utc": "2026-12-05T17:41:31.036076+00:00",
  "offers": [
+  {
+   "id": "a79dd8bb-30a5-426c-93a4-f6882a3b7d36",
+   "proposed": "2026-12-05T13:33:15.019000+00:00",
+   "sender": "The Serbian Empire",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Pascal Siakam",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.419,
+   "receiver_gain": -0.402
+  },
+  {
+   "id": "bef6da2f-9b2a-4e92-b1c6-1355aa8fd27f",
+   "proposed": "2026-12-05T13:33:15.019000+00:00",
+   "sender": "The Serbian Empire",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Serbian Empire"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Brandon Miller",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "from": "The Serbian Empire",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.384,
+   "receiver_gain": -0.404
+  },
+  {
+   "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
+   "proposed": "2026-12-05T13:28:56.752000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "accepted",
+   "moves": [
+    {
+     "player": "Alex Sarr",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Smith",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Tristan da Silva",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Norman Powell",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Kevin Porter Jr.",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": -0.525,
+   "receiver_gain": 0.569,
+   "decided": "2026-12-05T13:33:15.019000+00:00"
+  },
   {
    "id": "86df2bf7-be32-4504-abde-35eaf07b8b68",
    "proposed": "2026-12-04T10:43:02.736000+00:00",
@@ -6600,28 +6711,53 @@
   },
   {
    "team": "mr charloooooo",
-   "sent": 14,
+   "sent": 15,
    "received": 6,
-   "rated_sent": 12,
-   "sent_accepted": 2,
+   "rated_sent": 13,
+   "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": 0.015,
-   "self_gain": -0.025,
+   "generosity": 0.058,
+   "self_gain": -0.064,
    "best_sent": {
-    "id": "5463c32e-90d7-42ec-8095-1b1ac6dd67d9",
-    "receiver": "Popoviched",
-    "receiver_gain": 0.408,
-    "sender_gain": -0.274,
+    "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
+    "receiver": "Gets On Base",
+    "receiver_gain": 0.569,
+    "sender_gain": -0.525,
     "moves": [
      {
-      "player": "Jrue Holiday",
+      "player": "Alex Sarr",
       "from": "mr charloooooo",
-      "to": "Popoviched"
+      "to": "Gets On Base"
      },
      {
-      "player": "Jaxson Hayes",
-      "from": "Popoviched",
+      "player": "Jalen Smith",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Tristan da Silva",
+      "from": "Gets On Base",
       "to": "mr charloooooo"
+     },
+     {
+      "player": "Norman Powell",
+      "from": "Gets On Base",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Jamal Murray",
+      "from": "Gets On Base",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Kevin Porter Jr.",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
      }
     ],
     "outcome": "accepted"
@@ -6770,7 +6906,7 @@
   {
    "team": "Gets On Base",
    "sent": 37,
-   "received": 69,
+   "received": 72,
    "rated_sent": 27,
    "sent_accepted": 1,
    "sent_declined": 7,
@@ -7190,18 +7326,18 @@
   },
   {
    "team": "The Serbian Empire",
-   "sent": 2,
+   "sent": 4,
    "received": 14,
-   "rated_sent": 2,
+   "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,
    "generosity": -0.403,
-   "self_gain": 0.399,
+   "self_gain": 0.4,
    "best_sent": {
-    "id": "b82be36f-f9e1-4fcb-bebf-dfdb3c7cd08e",
+    "id": "a79dd8bb-30a5-426c-93a4-f6882a3b7d36",
     "receiver": "Gets On Base",
     "receiver_gain": -0.402,
-    "sender_gain": 0.418,
+    "sender_gain": 0.419,
     "moves": [
      {
       "player": "Jamal Murray",
@@ -7214,13 +7350,13 @@
       "to": "Gets On Base"
      }
     ],
-    "outcome": "pending"
+    "outcome": "cancelled/expired"
    },
    "worst_sent": {
-    "id": "90dcef07-f9a1-4f31-b921-b4a44e4a48da",
+    "id": "bef6da2f-9b2a-4e92-b1c6-1355aa8fd27f",
     "receiver": "Gets On Base",
-    "receiver_gain": -0.403,
-    "sender_gain": 0.381,
+    "receiver_gain": -0.404,
+    "sender_gain": 0.384,
     "moves": [
      {
       "player": "Ayo Dosunmu",
@@ -7243,7 +7379,7 @@
       "to": "Gets On Base"
      }
     ],
-    "outcome": "pending"
+    "outcome": "cancelled/expired"
    }
   },
   {

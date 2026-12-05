@@ -1,23 +1,7 @@
 {
- "updated_utc": "2026-12-05T08:43:44.442518+00:00",
+ "updated_utc": "2026-12-05T17:41:39.935754+00:00",
  "today_et": "2026-12-05",
  "players": [
-  {
-   "name": "Julian Reese",
-   "nba_team": "NO",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Right Knee",
-   "return_date": "2026-12-04",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-   "note_date": "2026-11-25",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
   {
    "name": "Cormac Ryan",
    "nba_team": "MIL",
@@ -203,33 +187,17 @@
    }
   },
   {
-   "name": "Izaiyah Nelson",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Ankle",
+   "name": "Jaden Akins",
+   "nba_team": "NY",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Right Ankle",
    "return_date": "2026-12-06",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
-   "note_date": "2026-11-29",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Jonathan Isaac",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Knee",
-   "return_date": "2026-12-06",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
-   "note_date": "2026-11-29",
+   "note": null,
+   "note_date": "2026-12-05",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -262,6 +230,22 @@
    "timeframe": "Days",
    "note": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
    "note_date": "2026-12-04",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Julian Reese",
+   "nba_team": "NO",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Right Knee",
+   "return_date": "2026-12-06",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
+   "note_date": "2026-11-25",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -315,7 +299,7 @@
    "note": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
    "note_date": "2026-12-02",
    "fantasy_team": "Gets On Base",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "PTS": 20.2,
     "REB": 4.9,
@@ -341,22 +325,6 @@
     "REB": 2.3,
     "AST": 1.0
    }
-  },
-  {
-   "name": "Noah Penda",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Hamstring",
-   "return_date": "2026-12-06",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
-   "note_date": "2026-11-29",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Rudy Gobert",
@@ -635,43 +603,43 @@
    }
   },
   {
-   "name": "Dean Wade",
-   "nba_team": "PHI",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Hamstring",
-   "return_date": "2026-12-08",
-   "days_out": 3,
-   "games_missed": 0,
-   "timeframe": "1 week",
-   "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
-   "note_date": "2026-12-03",
-   "fantasy_team": "Gets On Base",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 5.1,
-    "REB": 4.3,
-    "AST": 1.4
-   }
-  },
-  {
-   "name": "Jaylen Brown",
-   "nba_team": "PHI",
+   "name": "Luguentz Dort",
+   "nba_team": "ATL",
    "pos": "G",
-   "status": "Out",
-   "injury": "Left Hamstring",
+   "status": "Day-To-Day",
+   "injury": "Left Shoulder",
    "return_date": "2026-12-08",
    "days_out": 3,
    "games_missed": 0,
    "timeframe": "1 week",
-   "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
-   "note_date": "2026-12-03",
+   "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "note_date": "2026-12-05",
    "fantasy_team": "Derrick White Girl Wasted",
    "on_ir": false,
    "per_game": {
-    "PTS": 22.6,
-    "REB": 6.0,
-    "AST": 3.9
+    "PTS": 9.7,
+    "REB": 3.4,
+    "AST": 1.3
+   }
+  },
+  {
+   "name": "Tobias Harris",
+   "nba_team": "SA",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Calf",
+   "return_date": "2026-12-08",
+   "days_out": 3,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "note_date": "2026-12-04",
+   "fantasy_team": "The haliban",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 14.5,
+    "REB": 5.7,
+    "AST": 2.6
    }
   },
   {
@@ -739,7 +707,7 @@
    "note": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
    "note_date": "2026-12-02",
    "fantasy_team": "Gets On Base",
-   "on_ir": true,
+   "on_ir": false,
    "per_game": {
     "PTS": 22.6,
     "REB": 3.4,
@@ -783,6 +751,26 @@
    }
   },
   {
+   "name": "Dean Wade",
+   "nba_team": "PHI",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Hamstring",
+   "return_date": "2026-12-12",
+   "days_out": 7,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+   "note_date": "2026-12-03",
+   "fantasy_team": "Gets On Base",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 5.1,
+    "REB": 4.3,
+    "AST": 1.4
+   }
+  },
+  {
    "name": "Dennis Schroder",
    "nba_team": "CHA",
    "pos": "G",
@@ -813,6 +801,26 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Jaylen Brown",
+   "nba_team": "PHI",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Hamstring",
+   "return_date": "2026-12-12",
+   "days_out": 7,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
+   "note_date": "2026-12-03",
+   "fantasy_team": "Derrick White Girl Wasted",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 22.6,
+    "REB": 6.0,
+    "AST": 3.9
+   }
   },
   {
    "name": "Jerami Grant",
@@ -849,42 +857,6 @@
     "REB": 5.4,
     "AST": 3.5
    }
-  },
-  {
-   "name": "Luguentz Dort",
-   "nba_team": "ATL",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Left Shoulder",
-   "return_date": "2026-12-12",
-   "days_out": 7,
-   "games_missed": 0,
-   "timeframe": "1 week",
-   "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "note_date": "2026-12-05",
-   "fantasy_team": "Derrick White Girl Wasted",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 9.7,
-    "REB": 3.4,
-    "AST": 1.3
-   }
-  },
-  {
-   "name": "Mouhamed Gueye",
-   "nba_team": "ATL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Foot",
-   "return_date": "2026-12-12",
-   "days_out": 7,
-   "games_missed": 0,
-   "timeframe": "1 week",
-   "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-   "note_date": "2026-11-13",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Scotty Pippen Jr.",
@@ -995,22 +967,6 @@
    "per_game": null
   },
   {
-   "name": "Johnny Furphy",
-   "nba_team": "IND",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Knee",
-   "return_date": "2026-12-13",
-   "days_out": 8,
-   "games_missed": 2,
-   "timeframe": "1-2 weeks",
-   "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-   "note_date": "2026-12-02",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Kawhi Leonard",
    "nba_team": "TOR",
    "pos": "F",
@@ -1051,26 +1007,6 @@
    }
   },
   {
-   "name": "Tobias Harris",
-   "nba_team": "SA",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Calf",
-   "return_date": "2026-12-13",
-   "days_out": 8,
-   "games_missed": 0,
-   "timeframe": "1-2 weeks",
-   "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
-   "note_date": "2026-12-04",
-   "fantasy_team": "The haliban",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 14.5,
-    "REB": 5.7,
-    "AST": 2.6
-   }
-  },
-  {
    "name": "Caleb Martin",
    "nba_team": "DAL",
    "pos": "F",
@@ -1107,6 +1043,22 @@
    }
   },
   {
+   "name": "Izaiyah Nelson",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-14",
+   "days_out": 9,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
+   "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Jaren Jackson Jr.",
    "nba_team": "UTAH",
    "pos": "F",
@@ -1127,6 +1079,22 @@
    }
   },
   {
+   "name": "Jonathan Isaac",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2026-12-14",
+   "days_out": 9,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+   "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Marcus Sasser",
    "nba_team": "DAL",
    "pos": "G",
@@ -1137,6 +1105,22 @@
    "games_missed": 0,
    "timeframe": "1-2 weeks",
    "note": "Sasser (leg) won't play Friday against the Spurs.",
+   "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Noah Penda",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Hamstring",
+   "return_date": "2026-12-14",
+   "days_out": 9,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
    "note_date": "2026-12-05",
    "fantasy_team": null,
    "on_ir": false,
@@ -1265,6 +1249,22 @@
     "REB": 3.2,
     "AST": 3.9
    }
+  },
+  {
+   "name": "Mouhamed Gueye",
+   "nba_team": "ATL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Foot",
+   "return_date": "2026-12-19",
+   "days_out": 14,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
+   "note_date": "2026-11-13",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Tarik Biberovic",

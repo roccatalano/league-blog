@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-12-05T17:41:31.036076+00:00",
+ "updated_utc": "2026-12-05T23:44:42.193950+00:00",
  "offers": [
+  {
+   "id": "3504445c-2f38-4af8-b977-c0653170e659",
+   "proposed": "2026-12-05T23:09:00.081000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "OnlyFranz"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.353,
+   "receiver_gain": -0.519
+  },
   {
    "id": "a79dd8bb-30a5-426c-93a4-f6882a3b7d36",
    "proposed": "2026-12-05T13:33:15.019000+00:00",
@@ -6906,7 +6931,7 @@
   {
    "team": "Gets On Base",
    "sent": 37,
-   "received": 72,
+   "received": 73,
    "rated_sent": 27,
    "sent_accepted": 1,
    "sent_declined": 7,
@@ -7127,13 +7152,13 @@
   },
   {
    "team": "OnlyFranz",
-   "sent": 3,
+   "sent": 4,
    "received": 4,
-   "rated_sent": 3,
+   "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.182,
-   "self_gain": 0.286,
+   "generosity": -0.266,
+   "self_gain": 0.303,
    "best_sent": {
     "id": "2b8abfc2-c7db-49ca-a9c2-cd2a7a8c2b14",
     "receiver": "Gets On Base",
@@ -7159,38 +7184,23 @@
     "outcome": "expired"
    },
    "worst_sent": {
-    "id": "9f605894-0120-433b-8acf-f20d52e4e050",
-    "receiver": "The haliban",
-    "receiver_gain": -0.221,
-    "sender_gain": 0.175,
+    "id": "3504445c-2f38-4af8-b977-c0653170e659",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.519,
+    "sender_gain": 0.353,
     "moves": [
-     {
-      "player": "Robert Williams III",
-      "from": "OnlyFranz",
-      "to": "The haliban"
-     },
      {
       "player": "Brayden Burries",
       "from": "OnlyFranz",
-      "to": "The haliban"
+      "to": "Gets On Base"
      },
      {
-      "player": "Derrick Jones Jr.",
-      "from": "OnlyFranz",
-      "to": "The haliban"
-     },
-     {
-      "player": "Rui Hachimura",
-      "from": "The haliban",
-      "to": "OnlyFranz"
-     },
-     {
-      "player": "Andrew Nembhard",
-      "from": "The haliban",
+      "player": "LaMelo Ball",
+      "from": "Gets On Base",
       "to": "OnlyFranz"
      }
     ],
-    "outcome": "cancelled/expired"
+    "outcome": "pending"
    }
   },
   {

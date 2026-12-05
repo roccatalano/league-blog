@@ -6876,6 +6876,33 @@
     "The Serbian Empire": 0.384
    },
    "rated_on": "2026-12-05"
+  },
+  "3504445c-2f38-4af8-b977-c0653170e659": {
+   "proposed": "2026-12-05T23:09:00.081000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "Gets On Base",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.519,
+    "OnlyFranz": 0.353
+   },
+   "rated_on": "2026-12-05"
   }
  },
  "outcomes": {
@@ -7825,5 +7852,5 @@
   46,
   47
  ],
- "last_sync": "2026-12-05T17:41:30.624383+00:00"
+ "last_sync": "2026-12-05T23:44:41.764623+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05T00:31:59.179382+00:00",
+ "updated_utc": "2026-12-05T08:43:42.506758+00:00",
  "overall": {
   "matchups": 38,
   "called": 24,
@@ -36,8 +36,8 @@
     "actual": 0.667
    }
   ],
-  "categories": 228,
-  "cat_called": 166.0,
+  "categories": 229,
+  "cat_called": 167.0,
   "cat_brier": 0.183,
   "cat_calibration": [
    {
@@ -48,9 +48,9 @@
    },
    {
     "bucket": "60-70%",
-    "n": 36,
+    "n": 37,
     "predicted": 0.642,
-    "actual": 0.639
+    "actual": 0.649
    },
    {
     "bucket": "70-80%",
@@ -110,9 +110,9 @@
    },
    {
     "cat": "TO",
-    "n": 25,
-    "called": 23.0,
-    "brier": 0.072
+    "n": 26,
+    "called": 24.0,
+    "brier": 0.075
    },
    {
     "cat": "FG%",
@@ -568,8 +568,8 @@
      "p_home": 0.17,
      "score": [
       3,
-      4,
-      2
+      5,
+      1
      ],
      "winner": "AWAY",
      "fav": "Popoviched",
@@ -640,12 +640,12 @@
       {
        "cat": "TO",
        "p_home": 0.38,
-       "won": 0.5,
+       "won": 0.0,
        "proj_home": 66.9,
        "proj_away": 63.8,
        "act_home": 73.0,
-       "act_away": 73.0,
-       "brier": 0.0144
+       "act_away": 72.0,
+       "brier": 0.1444
       },
       {
        "cat": "FG%",
@@ -887,9 +887,9 @@
    "called": 4,
    "n": 7,
    "brier": 0.118,
-   "cat_brier": 0.19,
-   "cat_called": 39,
-   "cat_n": 59
+   "cat_brier": 0.192,
+   "cat_called": 40,
+   "cat_n": 60
   },
   {
    "period": 5,

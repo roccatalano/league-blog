@@ -7642,6 +7642,11 @@
    "outcome": "declined",
    "by": "Stairway to Devin",
    "date": "2026-12-04T02:07:59.052000+00:00"
+  },
+  "be4e57a3-9240-4e7a-8d4c-3d59b8fc94a2": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-04T18:00:31.582000+00:00"
   }
  },
  "synced_periods": [
@@ -7693,5 +7698,5 @@
   45,
   46
  ],
- "last_sync": "2026-12-04T17:40:16.957408+00:00"
+ "last_sync": "2026-12-05T00:31:52.555910+00:00"
 }

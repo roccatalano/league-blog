@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T17:40:25.866407+00:00",
+ "updated_utc": "2026-12-05T00:32:02.490280+00:00",
  "today_et": "2026-12-04",
  "players": [
   {
@@ -67,26 +67,6 @@
    "per_game": null
   },
   {
-   "name": "Cade Cunningham",
-   "nba_team": "DET",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Knee",
-   "return_date": "2026-12-05",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-   "note_date": "2026-12-02",
-   "fantasy_team": "Giddey up Horsey",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 24.4,
-    "REB": 5.3,
-    "AST": 9.1
-   }
-  },
-  {
    "name": "Cormac Ryan",
    "nba_team": "MIL",
    "pos": "G",
@@ -121,6 +101,22 @@
     "REB": 3.5,
     "AST": 5.1
    }
+  },
+  {
+   "name": "Ebuka Okorie",
+   "nba_team": "DET",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Oblique",
+   "return_date": "2026-12-05",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+   "note_date": "2026-12-04",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Robert Williams III",
@@ -170,7 +166,7 @@
    "timeframe": "Days",
    "note": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
    "note_date": "2026-12-03",
-   "fantasy_team": "Popoviched",
+   "fantasy_team": "OnlyFranz",
    "on_ir": false,
    "per_game": {
     "PTS": 16.7,
@@ -269,42 +265,6 @@
     "REB": 5.1,
     "AST": 5.7
    }
-  },
-  {
-   "name": "Fred VanVleet",
-   "nba_team": "HOU",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Rest",
-   "return_date": "2026-12-06",
-   "days_out": 2,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "note_date": "2026-12-02",
-   "fantasy_team": "Al-Shaida",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 13.7,
-    "REB": 3.1,
-    "AST": 5.8
-   }
-  },
-  {
-   "name": "Isaiah Crawford",
-   "nba_team": "HOU",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Knee",
-   "return_date": "2026-12-06",
-   "days_out": 2,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "note_date": "2026-12-02",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Izaiyah Nelson",
@@ -519,22 +479,6 @@
    "per_game": null
   },
   {
-   "name": "Yanic Konan Niederhauser",
-   "nba_team": "LAC",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Right Toe",
-   "return_date": "2026-12-06",
-   "days_out": 2,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "note_date": "2026-12-02",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Bennedict Mathurin",
    "nba_team": "NO",
    "pos": "G",
@@ -627,26 +571,6 @@
    }
   },
   {
-   "name": "Kawhi Leonard",
-   "nba_team": "TOR",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Knee",
-   "return_date": "2026-12-07",
-   "days_out": 3,
-   "games_missed": 0,
-   "timeframe": "1 week",
-   "note": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "note_date": "2026-12-02",
-   "fantasy_team": "Derrick White Girl Wasted",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 24.4,
-    "REB": 6.3,
-    "AST": 3.3
-   }
-  },
-  {
    "name": "Moritz Wagner",
    "nba_team": "BKN",
    "pos": "C",
@@ -681,22 +605,6 @@
     "REB": 3.2,
     "AST": 3.4
    }
-  },
-  {
-   "name": "Quenton Jackson",
-   "nba_team": "IND",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Foot",
-   "return_date": "2026-12-07",
-   "days_out": 3,
-   "games_missed": 0,
-   "timeframe": "1 week",
-   "note": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-   "note_date": "2026-12-03",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Scottie Barnes",
@@ -903,6 +811,22 @@
    }
   },
   {
+   "name": "Yanic Konan Niederhauser",
+   "nba_team": "LAC",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Right Toe",
+   "return_date": "2026-12-10",
+   "days_out": 6,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "note_date": "2026-12-04",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Dennis Schroder",
    "nba_team": "CHA",
    "pos": "G",
@@ -1003,6 +927,26 @@
    "per_game": null
   },
   {
+   "name": "Cade Cunningham",
+   "nba_team": "DET",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Knee",
+   "return_date": "2026-12-13",
+   "days_out": 9,
+   "games_missed": 1,
+   "timeframe": "1-2 weeks",
+   "note": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "note_date": "2026-12-04",
+   "fantasy_team": "Giddey up Horsey",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 24.4,
+    "REB": 5.3,
+    "AST": 9.1
+   }
+  },
+  {
    "name": "Caleb Wilson",
    "nba_team": "CHI",
    "pos": "F",
@@ -1021,22 +965,6 @@
     "REB": 7.3,
     "AST": 1.9
    }
-  },
-  {
-   "name": "Ebuka Okorie",
-   "nba_team": "DET",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Oblique",
-   "return_date": "2026-12-13",
-   "days_out": 9,
-   "games_missed": 1,
-   "timeframe": "1-2 weeks",
-   "note": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-   "note_date": "2026-11-24",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Jalen Duren",
@@ -1089,6 +1017,26 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Kawhi Leonard",
+   "nba_team": "TOR",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2026-12-13",
+   "days_out": 9,
+   "games_missed": 2,
+   "timeframe": "1-2 weeks",
+   "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "note_date": "2026-12-04",
+   "fantasy_team": "Derrick White Girl Wasted",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 24.4,
+    "REB": 6.3,
+    "AST": 3.3
+   }
   },
   {
    "name": "RJ Barrett",
@@ -1634,6 +1582,22 @@
    "timeframe": "2+ months",
    "note": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
    "note_date": "2026-10-28",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Quenton Jackson",
+   "nba_team": "IND",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Foot",
+   "return_date": "2027-02-26",
+   "days_out": 84,
+   "games_missed": 37,
+   "timeframe": "2+ months",
+   "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+   "note_date": "2026-12-04",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null

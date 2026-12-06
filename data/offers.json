@@ -1,6 +1,181 @@
 {
- "updated_utc": "2026-12-06T05:26:56.598501+00:00",
+ "updated_utc": "2026-12-06T14:37:15.228501+00:00",
  "offers": [
+  {
+   "id": "13420b1a-1596-472d-9213-6b525bc29998",
+   "proposed": "2026-12-06T09:45:58.753000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "OnlyFranz"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.345,
+   "receiver_gain": -0.566
+  },
+  {
+   "id": "9a81450f-b3f2-4210-9924-48ca4e8bdf0f",
+   "proposed": "2026-12-06T09:45:56.081000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Giddey up Horsey",
+   "teams": [
+    "Giddey up Horsey",
+    "OnlyFranz"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "CJ McCollum",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": null
+    }
+   ],
+   "sender_gain": -0.028,
+   "receiver_gain": 0.068
+  },
+  {
+   "id": "d924a17b-1884-4447-947a-cc9afcb0a785",
+   "proposed": "2026-12-06T09:45:53.189000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Giddey up Horsey",
+   "teams": [
+    "Giddey up Horsey",
+    "OnlyFranz"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "CJ McCollum",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": -0.028,
+   "receiver_gain": 0.068
+  },
+  {
+   "id": "38202ad7-971f-4932-8dce-8ea8d96c563a",
+   "proposed": "2026-12-06T09:45:50.087000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Viva La Raza!",
+   "teams": [
+    "OnlyFranz",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Robert Williams III",
+     "from": "OnlyFranz",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "CJ McCollum",
+     "from": "OnlyFranz",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Donovan Clingan",
+     "from": "Viva La Raza!",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.22,
+   "receiver_gain": -0.057
+  },
+  {
+   "id": "cd1f55f1-2fab-4243-af2e-70434096a404",
+   "proposed": "2026-12-06T09:11:00.275000+00:00",
+   "sender": "Giddey up Horsey",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Zach Edey",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.444,
+   "receiver_gain": -0.317
+  },
   {
    "id": "3504445c-2f38-4af8-b977-c0653170e659",
    "proposed": "2026-12-05T23:09:00.081000+00:00",
@@ -135,7 +310,7 @@
    ],
    "sender_gain": -0.525,
    "receiver_gain": 0.569,
-   "decided": "2026-12-05T13:33:15.019000+00:00"
+   "decided": "2026-12-06T13:33:01.445000+00:00"
   },
   {
    "id": "86df2bf7-be32-4504-abde-35eaf07b8b68",
@@ -171,7 +346,7 @@
     "Gets On Base",
     "Giddey up Horsey"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Anthony Davis",
@@ -6931,7 +7106,7 @@
   {
    "team": "Gets On Base",
    "sent": 37,
-   "received": 73,
+   "received": 75,
    "rated_sent": 27,
    "sent_accepted": 1,
    "sent_declined": 7,
@@ -7095,7 +7270,7 @@
   {
    "team": "Viva La Raza!",
    "sent": 69,
-   "received": 15,
+   "received": 16,
    "rated_sent": 50,
    "sent_accepted": 2,
    "sent_declined": 0,
@@ -7152,42 +7327,52 @@
   },
   {
    "team": "OnlyFranz",
-   "sent": 4,
+   "sent": 8,
    "received": 4,
-   "rated_sent": 4,
+   "rated_sent": 8,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.266,
-   "self_gain": 0.303,
+   "generosity": -0.194,
+   "self_gain": 0.215,
    "best_sent": {
-    "id": "2b8abfc2-c7db-49ca-a9c2-cd2a7a8c2b14",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.122,
-    "sender_gain": 0.358,
+    "id": "9a81450f-b3f2-4210-9924-48ca4e8bdf0f",
+    "receiver": "Giddey up Horsey",
+    "receiver_gain": 0.068,
+    "sender_gain": -0.028,
     "moves": [
      {
-      "player": "Brook Lopez",
+      "player": "CJ McCollum",
       "from": "OnlyFranz",
-      "to": "Gets On Base"
+      "to": "Giddey up Horsey"
      },
      {
-      "player": "Devin Vassell",
+      "player": "Nickeil Alexander-Walker",
       "from": "OnlyFranz",
-      "to": "Gets On Base"
+      "to": "Giddey up Horsey"
      },
      {
-      "player": "Donovan Clingan",
-      "from": "Gets On Base",
+      "player": "Julius Randle",
+      "from": "Giddey up Horsey",
       "to": "OnlyFranz"
+     },
+     {
+      "player": "Josh Giddey",
+      "from": "Giddey up Horsey",
+      "to": "OnlyFranz"
+     },
+     {
+      "player": "Brayden Burries",
+      "from": "OnlyFranz",
+      "to": null
      }
     ],
-    "outcome": "expired"
+    "outcome": "cancelled/expired"
    },
    "worst_sent": {
-    "id": "3504445c-2f38-4af8-b977-c0653170e659",
+    "id": "13420b1a-1596-472d-9213-6b525bc29998",
     "receiver": "Gets On Base",
-    "receiver_gain": -0.519,
-    "sender_gain": 0.353,
+    "receiver_gain": -0.566,
+    "sender_gain": 0.345,
     "moves": [
      {
       "player": "Brayden Burries",
@@ -7200,18 +7385,18 @@
       "to": "OnlyFranz"
      }
     ],
-    "outcome": "pending"
+    "outcome": "cancelled/expired"
    }
   },
   {
    "team": "Giddey up Horsey",
-   "sent": 1,
-   "received": 15,
-   "rated_sent": 1,
+   "sent": 2,
+   "received": 17,
+   "rated_sent": 2,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.307,
-   "self_gain": 0.44,
+   "generosity": -0.312,
+   "self_gain": 0.442,
    "best_sent": {
     "id": "4ab325fc-7ef7-4d93-b763-8696421db773",
     "receiver": "Gets On Base",
@@ -7234,13 +7419,13 @@
       "to": "Gets On Base"
      }
     ],
-    "outcome": "pending"
+    "outcome": "expired"
    },
    "worst_sent": {
-    "id": "4ab325fc-7ef7-4d93-b763-8696421db773",
+    "id": "cd1f55f1-2fab-4243-af2e-70434096a404",
     "receiver": "Gets On Base",
-    "receiver_gain": -0.307,
-    "sender_gain": 0.44,
+    "receiver_gain": -0.317,
+    "sender_gain": 0.444,
     "moves": [
      {
       "player": "Anthony Davis",
@@ -7258,7 +7443,7 @@
       "to": "Gets On Base"
      }
     ],
-    "outcome": "pending"
+    "outcome": "cancelled/expired"
    }
   },
   {
@@ -7417,5 +7602,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 156
+ "lost_before_logging": 158
 }

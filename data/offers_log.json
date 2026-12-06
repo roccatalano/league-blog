@@ -6727,7 +6727,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.307,
     "Giddey up Horsey": 0.44
@@ -6806,7 +6806,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": 0.569,
     "mr charloooooo": -0.525
@@ -6897,12 +6897,197 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.519,
     "OnlyFranz": 0.353
    },
    "rated_on": "2026-12-05"
+  },
+  "cd1f55f1-2fab-4243-af2e-70434096a404": {
+   "proposed": "2026-12-06T09:11:00.275000+00:00",
+   "proposed_by": "Giddey up Horsey",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Zach Edey",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.317,
+    "Giddey up Horsey": 0.444
+   },
+   "rated_on": "2026-12-06"
+  },
+  "38202ad7-971f-4932-8dce-8ea8d96c563a": {
+   "proposed": "2026-12-06T09:45:50.087000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Robert Williams III",
+     "from": "OnlyFranz",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "CJ McCollum",
+     "from": "OnlyFranz",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Donovan Clingan",
+     "from": "Viva La Raza!",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": 0.22,
+    "Viva La Raza!": -0.057
+   },
+   "rated_on": "2026-12-06"
+  },
+  "d924a17b-1884-4447-947a-cc9afcb0a785": {
+   "proposed": "2026-12-06T09:45:53.189000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "Giddey up Horsey",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "CJ McCollum",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Giddey up Horsey": 0.068,
+    "OnlyFranz": -0.028
+   },
+   "rated_on": "2026-12-06"
+  },
+  "9a81450f-b3f2-4210-9924-48ca4e8bdf0f": {
+   "proposed": "2026-12-06T09:45:56.081000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "Giddey up Horsey",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "CJ McCollum",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": null
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Giddey up Horsey": 0.068,
+    "OnlyFranz": -0.028
+   },
+   "rated_on": "2026-12-06"
+  },
+  "13420b1a-1596-472d-9213-6b525bc29998": {
+   "proposed": "2026-12-06T09:45:58.753000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "Gets On Base",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.566,
+    "OnlyFranz": 0.345
+   },
+   "rated_on": "2026-12-06"
   }
  },
  "outcomes": {
@@ -7798,8 +7983,18 @@
   },
   "ee1bf726-b6e6-414f-ad17-76a5151dbe30": {
    "outcome": "accepted",
-   "by": "Gets On Base",
-   "date": "2026-12-05T13:33:15.019000+00:00"
+   "by": "mr charloooooo",
+   "date": "2026-12-06T13:33:01.445000+00:00"
+  },
+  "01222a44-c6c1-458f-b53d-0a363ade97ae": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-06T12:29:01.274000+00:00"
+  },
+  "80863f5b-1371-4231-be58-f4e705262e4e": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-06T12:28:51.639000+00:00"
   }
  },
  "synced_periods": [
@@ -7850,7 +8045,8 @@
   44,
   45,
   46,
-  47
+  47,
+  48
  ],
- "last_sync": "2026-12-06T05:26:56.000083+00:00"
+ "last_sync": "2026-12-06T14:37:14.764681+00:00"
 }

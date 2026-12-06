@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05T23:44:42.193950+00:00",
+ "updated_utc": "2026-12-06T05:26:56.598501+00:00",
  "offers": [
   {
    "id": "3504445c-2f38-4af8-b977-c0653170e659",
@@ -201,7 +201,7 @@
     "Gets On Base",
     "The Serbian Empire"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Jamal Murray",
@@ -226,7 +226,7 @@
     "Gets On Base",
     "The Serbian Empire"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Ayo Dosunmu",

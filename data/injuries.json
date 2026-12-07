@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T22:13:07.271654+00:00",
+ "updated_utc": "2026-12-07T03:42:02.296697+00:00",
  "today_et": "2026-12-06",
  "players": [
   {
@@ -17,26 +17,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Jaden McDaniels",
-   "nba_team": "MIN",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-06",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-   "note_date": "2026-12-06",
-   "fantasy_team": "Stairway to Devin",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 16.4,
-    "REB": 5.7,
-    "AST": 3.2
-   }
   },
   {
    "name": "Julian Reese",
@@ -69,6 +49,26 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Coby White",
+   "nba_team": "CHA",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Back",
+   "return_date": "2026-12-07",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "note_date": "2026-12-06",
+   "fantasy_team": "Stairway to Devin",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 18.8,
+    "REB": 3.4,
+    "AST": 4.4
+   }
   },
   {
    "name": "Egor Demin",
@@ -362,14 +362,14 @@
    "name": "Deandre Ayton",
    "nba_team": "WSH",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-10",
    "days_out": 4,
    "games_missed": 1,
    "timeframe": "1 week",
    "note": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-   "note_date": "2026-12-06",
+   "note_date": "2026-12-07",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -412,6 +412,26 @@
     "PTS": 18.0,
     "REB": 8.7,
     "AST": 3.6
+   }
+  },
+  {
+   "name": "Jaden McDaniels",
+   "nba_team": "MIN",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "note_date": "2026-12-07",
+   "fantasy_team": "Stairway to Devin",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 16.4,
+    "REB": 5.7,
+    "AST": 3.2
    }
   },
   {
@@ -503,6 +523,22 @@
    "per_game": null
   },
   {
+   "name": "Johnny Furphy",
+   "nba_team": "IND",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Knee",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+   "note_date": "2026-12-06",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Jordan Clarkson",
    "nba_team": "NY",
    "pos": "G",
@@ -578,14 +614,14 @@
    "name": "Meleek Thomas",
    "nba_team": "CLE",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-10",
    "days_out": 4,
    "games_missed": 1,
    "timeframe": "1 week",
-   "note": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-   "note_date": "2026-12-06",
+   "note": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "note_date": "2026-12-07",
    "fantasy_team": "mr charloooooo",
    "on_ir": false,
    "per_game": {
@@ -614,14 +650,14 @@
    "name": "OG Anunoby",
    "nba_team": "NY",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Right Hamstring",
    "return_date": "2026-12-10",
    "days_out": 4,
    "games_missed": 1,
    "timeframe": "1 week",
    "note": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-   "note_date": "2026-12-06",
+   "note_date": "2026-12-07",
    "fantasy_team": "HE IS HIM ( G.O.A.T)",
    "on_ir": false,
    "per_game": {
@@ -710,22 +746,6 @@
    "timeframe": "1 week",
    "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
    "note_date": "2026-12-04",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Dennis Schroder",
-   "nba_team": "CHA",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Hamstring",
-   "return_date": "2026-12-12",
-   "days_out": 6,
-   "games_missed": 2,
-   "timeframe": "1 week",
-   "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-   "note_date": "2026-11-24",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null

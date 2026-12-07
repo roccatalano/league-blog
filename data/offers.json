@@ -1,6 +1,36 @@
 {
- "updated_utc": "2026-12-07T03:41:50.361415+00:00",
+ "updated_utc": "2026-12-07T14:34:48.383906+00:00",
  "offers": [
+  {
+   "id": "06126cd9-e6ad-4315-ab3c-0eb42d3a6faf",
+   "proposed": "2026-12-07T07:36:56.007000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Meleek Thomas",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.285,
+   "receiver_gain": -0.263
+  },
   {
    "id": "13420b1a-1596-472d-9213-6b525bc29998",
    "proposed": "2026-12-06T09:45:58.753000+00:00",
@@ -6911,13 +6941,13 @@
   },
   {
    "team": "mr charloooooo",
-   "sent": 15,
+   "sent": 16,
    "received": 6,
-   "rated_sent": 13,
+   "rated_sent": 14,
    "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": 0.058,
-   "self_gain": -0.064,
+   "generosity": 0.035,
+   "self_gain": -0.039,
    "best_sent": {
     "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
     "receiver": "Gets On Base",
@@ -7106,7 +7136,7 @@
   {
    "team": "Gets On Base",
    "sent": 37,
-   "received": 75,
+   "received": 76,
    "rated_sent": 27,
    "sent_accepted": 1,
    "sent_declined": 7,
@@ -7602,5 +7632,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 161
+ "lost_before_logging": 165
 }

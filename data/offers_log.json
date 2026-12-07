@@ -7088,6 +7088,38 @@
     "OnlyFranz": 0.345
    },
    "rated_on": "2026-12-06"
+  },
+  "06126cd9-e6ad-4315-ab3c-0eb42d3a6faf": {
+   "proposed": "2026-12-07T07:36:56.007000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Meleek Thomas",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.263,
+    "mr charloooooo": 0.285
+   },
+   "rated_on": "2026-12-07"
   }
  },
  "outcomes": {
@@ -8010,6 +8042,26 @@
    "outcome": "declined",
    "by": "Stairway to Devin",
    "date": "2026-12-07T00:03:27.123000+00:00"
+  },
+  "7201a4f1-eeac-458d-bfeb-957e5d6dd8f9": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-07T04:02:02.775000+00:00"
+  },
+  "7018d02e-b0ae-4b26-a0e9-d9e10c093394": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-07T04:01:47.963000+00:00"
+  },
+  "46057763-c818-4fea-bd68-d2305d12cc7c": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-12-07T12:11:45.413000+00:00"
+  },
+  "d005c990-8307-4f14-8ade-0fcf338d8af6": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-07T09:57:33.235000+00:00"
   }
  },
  "synced_periods": [
@@ -8061,7 +8113,8 @@
   45,
   46,
   47,
-  48
+  48,
+  49
  ],
- "last_sync": "2026-12-07T03:41:49.717485+00:00"
+ "last_sync": "2026-12-07T14:34:47.726853+00:00"
 }

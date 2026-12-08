@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08T03:57:25.560699+00:00",
+ "updated_utc": "2026-12-08T15:13:01.724146+00:00",
  "overall": {
   "matchups": 45,
   "called": 30,
@@ -507,7 +507,7 @@
        "proj_home": 34.9,
        "proj_away": 32.6,
        "act_home": 52.0,
-       "act_away": 41.0,
+       "act_away": 42.0,
        "brier": 0.1444
       },
       {
@@ -593,7 +593,7 @@
        "won": 1.0,
        "proj_home": 188.5,
        "proj_away": 144.8,
-       "act_home": 203.0,
+       "act_home": 204.0,
        "act_away": 123.0,
        "brier": 0.0016
       },
@@ -643,7 +643,7 @@
        "won": 0.0,
        "proj_home": 58.8,
        "proj_away": 39.9,
-       "act_home": 62.0,
+       "act_home": 63.0,
        "act_away": 36.0,
        "brier": 0.0004
       },
@@ -807,7 +807,7 @@
        "won": 0.0,
        "proj_home": 121.3,
        "proj_away": 167.1,
-       "act_home": 106.0,
+       "act_home": 105.0,
        "act_away": 170.0,
        "brier": 0.0004
       },

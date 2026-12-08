@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-07T14:34:48.383906+00:00",
+ "updated_utc": "2026-12-08T03:57:19.420694+00:00",
  "offers": [
   {
    "id": "06126cd9-e6ad-4315-ab3c-0eb42d3a6faf",
@@ -215,7 +215,7 @@
     "Gets On Base",
     "OnlyFranz"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Brayden Burries",

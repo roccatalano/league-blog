@@ -7120,6 +7120,75 @@
     "mr charloooooo": 0.285
    },
    "rated_on": "2026-12-07"
+  },
+  "88e61abc-680d-478f-814b-55f8aa9ab8d0": {
+   "proposed": "2026-12-09T12:09:34.843000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Al-Shaida",
+    "Gets On Base"
+   ],
+   "moves": [
+    {
+     "player": "Darius Garland",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Luka Doncic",
+     "from": "Al-Shaida",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Al-Shaida": -0.097,
+    "Gets On Base": -0.146
+   },
+   "rated_on": "2026-12-09"
+  },
+  "06313a38-c545-4ca1-aa36-1c70811ed23b": {
+   "proposed": "2026-12-09T07:36:00.557000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Meleek Thomas",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.268,
+    "mr charloooooo": 0.28
+   },
+   "rated_on": "2026-12-09"
   }
  },
  "outcomes": {
@@ -8120,7 +8189,8 @@
   47,
   48,
   49,
-  50
+  50,
+  51
  ],
- "last_sync": "2026-12-09T01:22:52.779094+00:00"
+ "last_sync": "2026-12-09T13:09:56.704216+00:00"
 }

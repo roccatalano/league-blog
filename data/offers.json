@@ -1,6 +1,71 @@
 {
- "updated_utc": "2026-12-09T01:22:53.165191+00:00",
+ "updated_utc": "2026-12-09T13:09:57.109464+00:00",
  "offers": [
+  {
+   "id": "88e61abc-680d-478f-814b-55f8aa9ab8d0",
+   "proposed": "2026-12-09T12:09:34.843000+00:00",
+   "sender": "Gets On Base",
+   "receiver": "Al-Shaida",
+   "teams": [
+    "Al-Shaida",
+    "Gets On Base"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Darius Garland",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Luka Doncic",
+     "from": "Al-Shaida",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    }
+   ],
+   "sender_gain": -0.146,
+   "receiver_gain": -0.097
+  },
+  {
+   "id": "06313a38-c545-4ca1-aa36-1c70811ed23b",
+   "proposed": "2026-12-09T07:36:00.557000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Meleek Thomas",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.28,
+   "receiver_gain": -0.268
+  },
   {
    "id": "06126cd9-e6ad-4315-ab3c-0eb42d3a6faf",
    "proposed": "2026-12-07T07:36:56.007000+00:00",
@@ -6941,13 +7006,13 @@
   },
   {
    "team": "mr charloooooo",
-   "sent": 16,
+   "sent": 17,
    "received": 6,
-   "rated_sent": 14,
+   "rated_sent": 15,
    "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": 0.035,
-   "self_gain": -0.039,
+   "generosity": 0.014,
+   "self_gain": -0.017,
    "best_sent": {
     "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
     "receiver": "Gets On Base",
@@ -7135,13 +7200,13 @@
   },
   {
    "team": "Gets On Base",
-   "sent": 37,
-   "received": 76,
-   "rated_sent": 27,
+   "sent": 38,
+   "received": 77,
+   "rated_sent": 28,
    "sent_accepted": 1,
    "sent_declined": 7,
    "generosity": -0.086,
-   "self_gain": 0.141,
+   "self_gain": 0.131,
    "best_sent": {
     "id": "661b860b-96fa-4963-afd7-093e9f948d6e",
     "receiver": "The Real OG",
@@ -7194,7 +7259,7 @@
   {
    "team": "Al-Shaida",
    "sent": 7,
-   "received": 12,
+   "received": 13,
    "rated_sent": 5,
    "sent_accepted": 1,
    "sent_declined": 1,

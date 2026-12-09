@@ -8062,6 +8062,11 @@
    "outcome": "declined",
    "by": "Derrick White Girl Wasted",
    "date": "2026-12-07T09:57:33.235000+00:00"
+  },
+  "2f8275a5-3738-4291-a7a3-962ebec06c8c": {
+   "outcome": "declined",
+   "by": "Stairway to Devin",
+   "date": "2026-12-08T20:42:14.999000+00:00"
   }
  },
  "synced_periods": [
@@ -8117,5 +8122,5 @@
   49,
   50
  ],
- "last_sync": "2026-12-08T15:12:54.643353+00:00"
+ "last_sync": "2026-12-09T01:22:52.779094+00:00"
 }

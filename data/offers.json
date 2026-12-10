@@ -1,6 +1,36 @@
 {
- "updated_utc": "2026-12-10T04:23:40.559636+00:00",
+ "updated_utc": "2026-12-10T19:58:51.680261+00:00",
  "offers": [
+  {
+   "id": "5fb70eac-41af-4b15-b9f6-ec120b60ee19",
+   "proposed": "2026-12-10T19:46:05.685000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "The Serbian Empire",
+   "teams": [
+    "The Serbian Empire",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "from": "The Serbian Empire",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Ty Jerome",
+     "from": "The Serbian Empire",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.416,
+   "receiver_gain": -0.292
+  },
   {
    "id": "88e61abc-680d-478f-814b-55f8aa9ab8d0",
    "proposed": "2026-12-09T12:09:34.843000+00:00",
@@ -7364,13 +7394,13 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 69,
+   "sent": 70,
    "received": 16,
-   "rated_sent": 50,
+   "rated_sent": 51,
    "sent_accepted": 2,
    "sent_declined": 0,
-   "generosity": -0.165,
-   "self_gain": 0.167,
+   "generosity": -0.167,
+   "self_gain": 0.172,
    "best_sent": {
     "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
     "receiver": "Gets On Base",
@@ -7617,7 +7647,7 @@
   {
    "team": "The Serbian Empire",
    "sent": 4,
-   "received": 14,
+   "received": 15,
    "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,

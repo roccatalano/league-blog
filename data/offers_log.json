@@ -7189,6 +7189,38 @@
     "mr charloooooo": 0.28
    },
    "rated_on": "2026-12-09"
+  },
+  "5fb70eac-41af-4b15-b9f6-ec120b60ee19": {
+   "proposed": "2026-12-10T19:46:05.685000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "The Serbian Empire",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "from": "The Serbian Empire",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Ty Jerome",
+     "from": "The Serbian Empire",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "The Serbian Empire": -0.292,
+    "Viva La Raza!": 0.416
+   },
+   "rated_on": "2026-12-10"
   }
  },
  "outcomes": {
@@ -8195,7 +8227,8 @@
   48,
   49,
   50,
-  51
+  51,
+  52
  ],
- "last_sync": "2026-12-10T04:23:40.057813+00:00"
+ "last_sync": "2026-12-10T19:58:51.212957+00:00"
 }

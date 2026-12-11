@@ -1,6 +1,71 @@
 {
- "updated_utc": "2026-12-10T19:58:51.680261+00:00",
+ "updated_utc": "2026-12-11T10:01:58.758722+00:00",
  "offers": [
+  {
+   "id": "5042f442-1f76-47cf-a0c9-bb20bef9ff7c",
+   "proposed": "2026-12-11T07:45:59.641000+00:00",
+   "sender": "Derrick White Girl Wasted",
+   "receiver": "Stairway to Devin",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Stairway to Devin"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jaylen Brown",
+     "from": "Derrick White Girl Wasted",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jalen Suggs",
+     "from": "Stairway to Devin",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "LeBron James",
+     "from": "Stairway to Devin",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "sender_gain": 0.003,
+   "receiver_gain": -0.004
+  },
+  {
+   "id": "63db7d73-8f14-498c-88af-c3a4b76959d5",
+   "proposed": "2026-12-11T03:46:30.982000+00:00",
+   "sender": "Stairway to Devin",
+   "receiver": "Giddey up Horsey",
+   "teams": [
+    "Giddey up Horsey",
+    "Stairway to Devin"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Cade Cunningham",
+     "from": "Giddey up Horsey",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Paul George",
+     "from": "Stairway to Devin",
+     "to": "Giddey up Horsey"
+    }
+   ],
+   "sender_gain": -0.435,
+   "receiver_gain": 0.318
+  },
   {
    "id": "5fb70eac-41af-4b15-b9f6-ec120b60ee19",
    "proposed": "2026-12-10T19:46:05.685000+00:00",
@@ -7162,13 +7227,13 @@
   },
   {
    "team": "Derrick White Girl Wasted",
-   "sent": 35,
+   "sent": 36,
    "received": 6,
-   "rated_sent": 29,
+   "rated_sent": 30,
    "sent_accepted": 4,
    "sent_declined": 0,
-   "generosity": -0.033,
-   "self_gain": 0.043,
+   "generosity": -0.032,
+   "self_gain": 0.041,
    "best_sent": {
     "id": "81d2c045-e0d8-46be-90c2-6c945778fedf",
     "receiver": "Giddey up Horsey",
@@ -7287,6 +7352,64 @@
    }
   },
   {
+   "team": "Stairway to Devin",
+   "sent": 10,
+   "received": 8,
+   "rated_sent": 10,
+   "sent_accepted": 1,
+   "sent_declined": 0,
+   "generosity": -0.112,
+   "self_gain": 0.105,
+   "best_sent": {
+    "id": "63db7d73-8f14-498c-88af-c3a4b76959d5",
+    "receiver": "Giddey up Horsey",
+    "receiver_gain": 0.318,
+    "sender_gain": -0.435,
+    "moves": [
+     {
+      "player": "Cade Cunningham",
+      "from": "Giddey up Horsey",
+      "to": "Stairway to Devin"
+     },
+     {
+      "player": "Kyrie Irving",
+      "from": "Stairway to Devin",
+      "to": "Giddey up Horsey"
+     },
+     {
+      "player": "Paul George",
+      "from": "Stairway to Devin",
+      "to": "Giddey up Horsey"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "23fbefd5-1f0c-4f84-a390-da8394449569",
+    "receiver": "mr charloooooo",
+    "receiver_gain": -0.425,
+    "sender_gain": 0.414,
+    "moves": [
+     {
+      "player": "Coby White",
+      "from": "Stairway to Devin",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Nic Claxton",
+      "from": "Stairway to Devin",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Evan Mobley",
+      "from": "mr charloooooo",
+      "to": "Stairway to Devin"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
    "team": "Al-Shaida",
    "sent": 7,
    "received": 13,
@@ -7337,59 +7460,6 @@
      }
     ],
     "outcome": "expired"
-   }
-  },
-  {
-   "team": "Stairway to Devin",
-   "sent": 9,
-   "received": 7,
-   "rated_sent": 9,
-   "sent_accepted": 1,
-   "sent_declined": 0,
-   "generosity": -0.159,
-   "self_gain": 0.165,
-   "best_sent": {
-    "id": "38277c0e-4a7c-428b-bb15-93c20a862848",
-    "receiver": "Popoviched",
-    "receiver_gain": 0.115,
-    "sender_gain": -0.065,
-    "moves": [
-     {
-      "player": "Derik Queen",
-      "from": "Stairway to Devin",
-      "to": "Popoviched"
-     },
-     {
-      "player": "Duncan Robinson",
-      "from": "Popoviched",
-      "to": "Stairway to Devin"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "23fbefd5-1f0c-4f84-a390-da8394449569",
-    "receiver": "mr charloooooo",
-    "receiver_gain": -0.425,
-    "sender_gain": 0.414,
-    "moves": [
-     {
-      "player": "Coby White",
-      "from": "Stairway to Devin",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "Nic Claxton",
-      "from": "Stairway to Devin",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "Evan Mobley",
-      "from": "mr charloooooo",
-      "to": "Stairway to Devin"
-     }
-    ],
-    "outcome": "cancelled/expired"
    }
   },
   {
@@ -7516,7 +7586,7 @@
   {
    "team": "Giddey up Horsey",
    "sent": 2,
-   "received": 17,
+   "received": 18,
    "rated_sent": 2,
    "sent_accepted": 0,
    "sent_declined": 0,

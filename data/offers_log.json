@@ -7221,6 +7221,75 @@
     "Viva La Raza!": 0.416
    },
    "rated_on": "2026-12-10"
+  },
+  "63db7d73-8f14-498c-88af-c3a4b76959d5": {
+   "proposed": "2026-12-11T03:46:30.982000+00:00",
+   "proposed_by": "Stairway to Devin",
+   "teams": [
+    "Giddey up Horsey",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Cade Cunningham",
+     "from": "Giddey up Horsey",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Paul George",
+     "from": "Stairway to Devin",
+     "to": "Giddey up Horsey"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Giddey up Horsey": 0.318,
+    "Stairway to Devin": -0.435
+   },
+   "rated_on": "2026-12-11"
+  },
+  "5042f442-1f76-47cf-a0c9-bb20bef9ff7c": {
+   "proposed": "2026-12-11T07:45:59.641000+00:00",
+   "proposed_by": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jaylen Brown",
+     "from": "Derrick White Girl Wasted",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jalen Suggs",
+     "from": "Stairway to Devin",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "LeBron James",
+     "from": "Stairway to Devin",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": 0.003,
+    "Stairway to Devin": -0.004
+   },
+   "rated_on": "2026-12-11"
   }
  },
  "outcomes": {
@@ -8228,7 +8297,8 @@
   49,
   50,
   51,
-  52
+  52,
+  53
  ],
- "last_sync": "2026-12-10T19:58:51.212957+00:00"
+ "last_sync": "2026-12-11T10:01:58.382284+00:00"
 }

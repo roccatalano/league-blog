@@ -7151,7 +7151,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Al-Shaida": -0.097,
     "Gets On Base": -0.146
@@ -7290,6 +7290,43 @@
     "Stairway to Devin": -0.004
    },
    "rated_on": "2026-12-11"
+  },
+  "a54236aa-935e-42d1-907a-16217b6c49c2": {
+   "proposed": "2026-12-11T12:09:02.340000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Al-Shaida",
+    "Gets On Base"
+   ],
+   "moves": [
+    {
+     "player": "Darius Garland",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Luka Doncic",
+     "from": "Al-Shaida",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Al-Shaida": -0.155,
+    "Gets On Base": -0.141
+   },
+   "rated_on": "2026-12-12"
   }
  },
  "outcomes": {
@@ -8242,6 +8279,11 @@
    "outcome": "declined",
    "by": "The Real OG",
    "date": "2026-12-10T00:37:33.234000+00:00"
+  },
+  "f4aa0d88-e209-4ff2-beef-d8ab3926fc24": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-12T00:48:28.434000+00:00"
   }
  },
  "synced_periods": [
@@ -8300,5 +8342,5 @@
   52,
   53
  ],
- "last_sync": "2026-12-11T10:01:58.382284+00:00"
+ "last_sync": "2026-12-12T03:34:11.785138+00:00"
 }

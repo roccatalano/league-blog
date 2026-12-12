@@ -1,6 +1,41 @@
 {
- "updated_utc": "2026-12-11T10:01:58.758722+00:00",
+ "updated_utc": "2026-12-12T03:34:12.248398+00:00",
  "offers": [
+  {
+   "id": "a54236aa-935e-42d1-907a-16217b6c49c2",
+   "proposed": "2026-12-11T12:09:02.340000+00:00",
+   "sender": "Gets On Base",
+   "receiver": "Al-Shaida",
+   "teams": [
+    "Al-Shaida",
+    "Gets On Base"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Darius Garland",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Luka Doncic",
+     "from": "Al-Shaida",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    }
+   ],
+   "sender_gain": -0.141,
+   "receiver_gain": -0.155
+  },
   {
    "id": "5042f442-1f76-47cf-a0c9-bb20bef9ff7c",
    "proposed": "2026-12-11T07:45:59.641000+00:00",
@@ -105,7 +140,7 @@
     "Al-Shaida",
     "Gets On Base"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Darius Garland",
@@ -7295,13 +7330,13 @@
   },
   {
    "team": "Gets On Base",
-   "sent": 38,
+   "sent": 39,
    "received": 77,
-   "rated_sent": 28,
+   "rated_sent": 29,
    "sent_accepted": 1,
    "sent_declined": 7,
-   "generosity": -0.086,
-   "self_gain": 0.131,
+   "generosity": -0.088,
+   "self_gain": 0.121,
    "best_sent": {
     "id": "661b860b-96fa-4963-afd7-093e9f948d6e",
     "receiver": "The Real OG",
@@ -7412,7 +7447,7 @@
   {
    "team": "Al-Shaida",
    "sent": 7,
-   "received": 13,
+   "received": 14,
    "rated_sent": 5,
    "sent_accepted": 1,
    "sent_declined": 1,
@@ -7797,5 +7832,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 167
+ "lost_before_logging": 168
 }

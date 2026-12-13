@@ -7327,6 +7327,408 @@
     "Gets On Base": -0.141
    },
    "rated_on": "2026-12-12"
+  },
+  "4c18d6f0-26aa-4b3e-a902-628f3dd62903": {
+   "proposed": "2026-12-13T01:56:31.862000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.653,
+    "Viva La Raza!": 0.614
+   },
+   "rated_on": "2026-12-13"
+  },
+  "7c46f96c-2717-400f-a743-8cfb3ec01b49": {
+   "proposed": "2026-12-13T01:38:20.014000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "HE IS HIM ( G.O.A.T)"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Devin Booker",
+     "from": "HE IS HIM ( G.O.A.T)",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.538,
+    "HE IS HIM ( G.O.A.T)": 0.456
+   },
+   "rated_on": "2026-12-13"
+  },
+  "b1006d4c-7f9d-499f-8c14-9377cac89fc0": {
+   "proposed": "2026-12-13T01:37:31.579000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.36,
+    "Viva La Raza!": 0.262
+   },
+   "rated_on": "2026-12-13"
+  },
+  "b9ff4279-dc96-4386-b9c0-24d900489a62": {
+   "proposed": "2026-12-13T01:36:31.353000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Jalen Brunson",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.522,
+    "The Real OG": 0.417
+   },
+   "rated_on": "2026-12-13"
+  },
+  "61f51457-d236-4bd6-858a-aad37137de20": {
+   "proposed": "2026-12-13T01:35:04.277000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jayson Tatum",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.261,
+    "Stairway to Devin": 0.132
+   },
+   "rated_on": "2026-12-13"
+  },
+  "a1ccd2fc-84ca-45d9-a194-c3cd96986b73": {
+   "proposed": "2026-12-13T01:37:16.281000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.287,
+    "Popoviched": 0.118
+   },
+   "rated_on": "2026-12-13"
+  },
+  "0c59d3cd-033f-4738-bcf5-d2070c4cb589": {
+   "proposed": "2026-12-13T01:38:34.182000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Tyrese Maxey",
+     "from": "OnlyFranz",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.339,
+    "OnlyFranz": 0.179
+   },
+   "rated_on": "2026-12-13"
+  },
+  "be152e37-5fc7-4436-bca0-e3085d25264b": {
+   "proposed": "2026-12-13T01:35:22.167000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Stephen Curry",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": null
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.232,
+    "mr charloooooo": 0.195
+   },
+   "rated_on": "2026-12-13"
+  },
+  "03d58a3b-4449-45ad-9dca-1dea55bed8f7": {
+   "proposed": "2026-12-13T04:58:13.803000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Stephen Curry",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.232,
+    "mr charloooooo": 0.195
+   },
+   "rated_on": "2026-12-13"
+  },
+  "02369075-cc4b-4727-b477-d9ababf40c1b": {
+   "proposed": "2026-12-13T01:34:10.813000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Stephen Curry",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": null
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.232,
+    "mr charloooooo": 0.195
+   },
+   "rated_on": "2026-12-13"
+  },
+  "b66a23c3-987d-4f38-89c6-81a6f1fa307e": {
+   "proposed": "2026-12-13T01:35:40.111000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Stephen Curry",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.232,
+    "mr charloooooo": 0.195
+   },
+   "rated_on": "2026-12-13"
   }
  },
  "outcomes": {
@@ -8284,6 +8686,11 @@
    "outcome": "declined",
    "by": "Derrick White Girl Wasted",
    "date": "2026-12-12T00:48:28.434000+00:00"
+  },
+  "b66a23c3-987d-4f38-89c6-81a6f1fa307e": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-13T04:58:13.803000+00:00"
   }
  },
  "synced_periods": [
@@ -8341,7 +8748,8 @@
   51,
   52,
   53,
-  54
+  54,
+  55
  ],
- "last_sync": "2026-12-12T19:12:24.648654+00:00"
+ "last_sync": "2026-12-13T08:03:55.393112+00:00"
 }

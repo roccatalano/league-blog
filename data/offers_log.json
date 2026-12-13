@@ -7353,7 +7353,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.653,
     "Viva La Raza!": 0.614
@@ -7727,6 +7727,38 @@
    "rating": {
     "Gets On Base": -0.232,
     "mr charloooooo": 0.195
+   },
+   "rated_on": "2026-12-13"
+  },
+  "83f7c8e5-2d1e-483e-80f7-e5c28ad55a70": {
+   "proposed": "2026-12-13T08:15:43.729000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.636,
+    "Viva La Raza!": 0.612
    },
    "rated_on": "2026-12-13"
   }
@@ -8691,6 +8723,11 @@
    "outcome": "declined",
    "by": "mr charloooooo",
    "date": "2026-12-13T04:58:13.803000+00:00"
+  },
+  "02b032ed-2230-415f-8fbb-a66196b647cb": {
+   "outcome": "declined",
+   "by": "Al-Shaida",
+   "date": "2026-12-13T10:53:16.362000+00:00"
   }
  },
  "synced_periods": [
@@ -8751,5 +8788,5 @@
   54,
   55
  ],
- "last_sync": "2026-12-13T08:03:55.393112+00:00"
+ "last_sync": "2026-12-13T23:58:37.212632+00:00"
 }

@@ -1,27 +1,27 @@
 {
- "updated_utc": "2026-12-13T23:58:43.676655+00:00",
+ "updated_utc": "2026-12-14T13:09:08.679384+00:00",
  "overall": {
-  "matchups": 45,
-  "called": 30,
-  "brier": 0.206,
+  "matchups": 52,
+  "called": 35,
+  "brier": 0.2,
   "calibration": [
    {
     "bucket": "50-60%",
-    "n": 8,
-    "predicted": 0.545,
-    "actual": 0.438
+    "n": 10,
+    "predicted": 0.547,
+    "actual": 0.45
    },
    {
     "bucket": "60-70%",
-    "n": 5,
-    "predicted": 0.656,
+    "n": 7,
+    "predicted": 0.65,
     "actual": 0.5
    },
    {
     "bucket": "70-80%",
-    "n": 9,
-    "predicted": 0.741,
-    "actual": 0.889
+    "n": 11,
+    "predicted": 0.746,
+    "actual": 0.909
    },
    {
     "bucket": "80-90%",
@@ -31,104 +31,866 @@
    },
    {
     "bucket": "90-100%",
-    "n": 14,
-    "predicted": 0.956,
-    "actual": 0.714
+    "n": 15,
+    "predicted": 0.954,
+    "actual": 0.733
    }
   ],
-  "categories": 289,
-  "cat_called": 208.0,
-  "cat_brier": 0.18,
+  "categories": 351,
+  "cat_called": 250.0,
+  "cat_brier": 0.186,
   "cat_calibration": [
    {
     "bucket": "50-60%",
-    "n": 66,
-    "predicted": 0.548,
-    "actual": 0.515
+    "n": 86,
+    "predicted": 0.547,
+    "actual": 0.535
    },
    {
     "bucket": "60-70%",
-    "n": 45,
-    "predicted": 0.643,
+    "n": 59,
+    "predicted": 0.646,
     "actual": 0.644
    },
    {
     "bucket": "70-80%",
-    "n": 43,
+    "n": 50,
     "predicted": 0.752,
-    "actual": 0.721
+    "actual": 0.68
    },
    {
     "bucket": "80-90%",
-    "n": 34,
-    "predicted": 0.84,
-    "actual": 0.588
+    "n": 42,
+    "predicted": 0.843,
+    "actual": 0.643
    },
    {
     "bucket": "90-100%",
-    "n": 101,
-    "predicted": 0.966,
-    "actual": 0.931
+    "n": 114,
+    "predicted": 0.967,
+    "actual": 0.921
    }
   ],
   "by_category": [
    {
     "cat": "PTS",
-    "n": 33,
-    "called": 25.0,
-    "brier": 0.143
+    "n": 40,
+    "called": 29.0,
+    "brier": 0.174
    },
    {
     "cat": "REB",
-    "n": 32,
-    "called": 23.0,
-    "brier": 0.184
+    "n": 39,
+    "called": 29.0,
+    "brier": 0.165
    },
    {
     "cat": "AST",
-    "n": 33,
-    "called": 28.0,
-    "brier": 0.137
+    "n": 40,
+    "called": 34.0,
+    "brier": 0.131
    },
    {
     "cat": "STL",
-    "n": 32,
-    "called": 21.0,
-    "brier": 0.199
+    "n": 38,
+    "called": 26.0,
+    "brier": 0.198
    },
    {
     "cat": "BLK",
-    "n": 28,
-    "called": 17.0,
-    "brier": 0.259
+    "n": 35,
+    "called": 20.0,
+    "brier": 0.28
    },
    {
     "cat": "3PM",
-    "n": 32,
-    "called": 26.0,
-    "brier": 0.168
+    "n": 39,
+    "called": 31.0,
+    "brier": 0.171
    },
    {
     "cat": "TO",
-    "n": 33,
-    "called": 30.0,
-    "brier": 0.078
+    "n": 40,
+    "called": 35.0,
+    "brier": 0.103
    },
    {
     "cat": "FG%",
-    "n": 33,
-    "called": 18.0,
+    "n": 40,
+    "called": 22.0,
     "brier": 0.241
    },
    {
     "cat": "FT%",
-    "n": 33,
-    "called": 20.0,
-    "brier": 0.221
+    "n": 40,
+    "called": 24.0,
+    "brier": 0.219
    }
   ]
  },
  "weeks": [
+  {
+   "period": 8,
+   "source": "live",
+   "started": false,
+   "matchups": [
+    {
+     "home": "Al-Shaida",
+     "away": "Viva La Raza!",
+     "p_home": 0.47,
+     "score": [
+      5,
+      4,
+      0
+     ],
+     "winner": "HOME",
+     "fav": "Viva La Raza!",
+     "fav_p": 0.53,
+     "called": false,
+     "brier": 0.2809,
+     "cats": [
+      {
+       "cat": "PTS",
+       "p_home": 0.31,
+       "won": 0.0,
+       "proj_home": 342.9,
+       "proj_away": 368.4,
+       "act_home": 327.0,
+       "act_away": 410.0,
+       "brier": 0.0961
+      },
+      {
+       "cat": "REB",
+       "p_home": 0.01,
+       "won": 0.0,
+       "proj_home": 112.4,
+       "proj_away": 174.4,
+       "act_home": 133.0,
+       "act_away": 188.0,
+       "brier": 0.0001
+      },
+      {
+       "cat": "AST",
+       "p_home": 0.96,
+       "won": 1.0,
+       "proj_home": 99.9,
+       "proj_away": 71.5,
+       "act_home": 98.0,
+       "act_away": 84.0,
+       "brier": 0.0016
+      },
+      {
+       "cat": "STL",
+       "p_home": 0.72,
+       "won": 1.0,
+       "proj_home": 25.8,
+       "proj_away": 22.3,
+       "act_home": 34.0,
+       "act_away": 18.0,
+       "brier": 0.0784
+      },
+      {
+       "cat": "BLK",
+       "p_home": 0.28,
+       "won": 1.0,
+       "proj_home": 18.5,
+       "proj_away": 21.6,
+       "act_home": 22.0,
+       "act_away": 16.0,
+       "brier": 0.5184
+      },
+      {
+       "cat": "3PM",
+       "p_home": 0.52,
+       "won": 0.0,
+       "proj_home": 33.8,
+       "proj_away": 33.2,
+       "act_home": 23.0,
+       "act_away": 46.0,
+       "brier": 0.2704
+      },
+      {
+       "cat": "TO",
+       "p_home": 0.56,
+       "won": 1.0,
+       "proj_home": 44.4,
+       "proj_away": 46.3,
+       "act_home": 41.0,
+       "act_away": 58.0,
+       "brier": 0.1936
+      },
+      {
+       "cat": "FG%",
+       "p_home": 0.34,
+       "won": 0.0,
+       "proj_home": 0.478,
+       "proj_away": 0.505,
+       "act_home": 0.46792453,
+       "act_away": 0.47909968,
+       "brier": 0.1156
+      },
+      {
+       "cat": "FT%",
+       "p_home": 0.69,
+       "won": 1.0,
+       "proj_home": 0.815,
+       "proj_away": 0.734,
+       "act_home": 0.8115942,
+       "act_away": 0.70212766,
+       "brier": 0.0961
+      }
+     ]
+    },
+    {
+     "home": "Giddey up Horsey",
+     "away": "Gets On Base",
+     "p_home": 0.58,
+     "score": [
+      8,
+      1,
+      0
+     ],
+     "winner": "HOME",
+     "fav": "Giddey up Horsey",
+     "fav_p": 0.58,
+     "called": true,
+     "brier": 0.1764,
+     "cats": [
+      {
+       "cat": "PTS",
+       "p_home": 0.57,
+       "won": 1.0,
+       "proj_home": 397.9,
+       "proj_away": 390.4,
+       "act_home": 485.0,
+       "act_away": 374.0,
+       "brier": 0.1849
+      },
+      {
+       "cat": "REB",
+       "p_home": 0.99,
+       "won": 1.0,
+       "proj_home": 175.3,
+       "proj_away": 121.8,
+       "act_home": 217.0,
+       "act_away": 138.0,
+       "brier": 0.0001
+      },
+      {
+       "cat": "AST",
+       "p_home": 0.98,
+       "won": 1.0,
+       "proj_home": 115.2,
+       "proj_away": 80.8,
+       "act_home": 103.0,
+       "act_away": 83.0,
+       "brier": 0.0004
+      },
+      {
+       "cat": "STL",
+       "p_home": 0.51,
+       "won": 1.0,
+       "proj_home": 25.8,
+       "proj_away": 25.4,
+       "act_home": 31.0,
+       "act_away": 26.0,
+       "brier": 0.2401
+      },
+      {
+       "cat": "BLK",
+       "p_home": 0.55,
+       "won": 1.0,
+       "proj_home": 18.2,
+       "proj_away": 17.6,
+       "act_home": 23.0,
+       "act_away": 21.0,
+       "brier": 0.2025
+      },
+      {
+       "cat": "3PM",
+       "p_home": 0.16,
+       "won": 1.0,
+       "proj_home": 36.8,
+       "proj_away": 46.0,
+       "act_home": 43.0,
+       "act_away": 42.0,
+       "brier": 0.7056
+      },
+      {
+       "cat": "TO",
+       "p_home": 0.01,
+       "won": 0.0,
+       "proj_home": 65.0,
+       "proj_away": 41.1,
+       "act_home": 73.0,
+       "act_away": 46.0,
+       "brier": 0.0001
+      },
+      {
+       "cat": "FG%",
+       "p_home": 0.49,
+       "won": 1.0,
+       "proj_home": 0.478,
+       "proj_away": 0.479,
+       "act_home": 0.50877193,
+       "act_away": 0.48056537,
+       "brier": 0.2601
+      },
+      {
+       "cat": "FT%",
+       "p_home": 0.42,
+       "won": 1.0,
+       "proj_home": 0.779,
+       "proj_away": 0.822,
+       "act_home": 0.8034188,
+       "act_away": 0.8,
+       "brier": 0.3364
+      }
+     ]
+    },
+    {
+     "home": "Stairway to Devin",
+     "away": "Popoviched",
+     "p_home": 0.62,
+     "score": [
+      5,
+      4,
+      0
+     ],
+     "winner": "HOME",
+     "fav": "Stairway to Devin",
+     "fav_p": 0.62,
+     "called": true,
+     "brier": 0.1444,
+     "cats": [
+      {
+       "cat": "PTS",
+       "p_home": 0.64,
+       "won": 0.0,
+       "proj_home": 404.8,
+       "proj_away": 384.4,
+       "act_home": 426.0,
+       "act_away": 435.0,
+       "brier": 0.4096
+      },
+      {
+       "cat": "REB",
+       "p_home": 0.47,
+       "won": 1.0,
+       "proj_home": 133.3,
+       "proj_away": 134.8,
+       "act_home": 172.0,
+       "act_away": 169.0,
+       "brier": 0.2809
+      },
+      {
+       "cat": "AST",
+       "p_home": 0.82,
+       "won": 1.0,
+       "proj_home": 107.1,
+       "proj_away": 91.4,
+       "act_home": 152.0,
+       "act_away": 88.0,
+       "brier": 0.0324
+      },
+      {
+       "cat": "STL",
+       "p_home": 0.65,
+       "won": 1.0,
+       "proj_home": 27.8,
+       "proj_away": 25.4,
+       "act_home": 27.0,
+       "act_away": 25.0,
+       "brier": 0.1225
+      },
+      {
+       "cat": "BLK",
+       "p_home": 0.64,
+       "won": 0.0,
+       "proj_home": 15.3,
+       "proj_away": 13.7,
+       "act_home": 13.0,
+       "act_away": 18.0,
+       "brier": 0.4096
+      },
+      {
+       "cat": "3PM",
+       "p_home": 0.59,
+       "won": 1.0,
+       "proj_home": 45.0,
+       "proj_away": 43.0,
+       "act_home": 50.0,
+       "act_away": 46.0,
+       "brier": 0.1681
+      },
+      {
+       "cat": "TO",
+       "p_home": 0.21,
+       "won": 0.0,
+       "proj_home": 53.5,
+       "proj_away": 44.6,
+       "act_home": 77.0,
+       "act_away": 47.0,
+       "brier": 0.0441
+      },
+      {
+       "cat": "FG%",
+       "p_home": 0.42,
+       "won": 0.0,
+       "proj_home": 0.458,
+       "proj_away": 0.471,
+       "act_home": 0.41712707,
+       "act_away": 0.47021944,
+       "brier": 0.1764
+      },
+      {
+       "cat": "FT%",
+       "p_home": 0.49,
+       "won": 1.0,
+       "proj_home": 0.81,
+       "proj_away": 0.816,
+       "act_home": 0.84090909,
+       "act_away": 0.78761062,
+       "brier": 0.2601
+      }
+     ]
+    },
+    {
+     "home": "The Real OG",
+     "away": "Torta Pounders",
+     "p_home": 0.65,
+     "score": [
+      3,
+      5,
+      1
+     ],
+     "winner": "AWAY",
+     "fav": "The Real OG",
+     "fav_p": 0.65,
+     "called": false,
+     "brier": 0.4225,
+     "cats": [
+      {
+       "cat": "PTS",
+       "p_home": 0.79,
+       "won": 0.0,
+       "proj_home": 408.7,
+       "proj_away": 369.1,
+       "act_home": 442.0,
+       "act_away": 463.0,
+       "brier": 0.6241
+      },
+      {
+       "cat": "REB",
+       "p_home": 0.93,
+       "won": 1.0,
+       "proj_home": 135.5,
+       "proj_away": 107.1,
+       "act_home": 135.0,
+       "act_away": 130.0,
+       "brier": 0.0049
+      },
+      {
+       "cat": "AST",
+       "p_home": 0.56,
+       "won": 1.0,
+       "proj_home": 81.6,
+       "proj_away": 79.2,
+       "act_home": 97.0,
+       "act_away": 78.0,
+       "brier": 0.1936
+      },
+      {
+       "cat": "STL",
+       "p_home": 0.61,
+       "won": 0.5,
+       "proj_home": 24.9,
+       "proj_away": 23.3,
+       "act_home": 27.0,
+       "act_away": 27.0,
+       "brier": 0.0121
+      },
+      {
+       "cat": "BLK",
+       "p_home": 0.51,
+       "won": 1.0,
+       "proj_home": 15.6,
+       "proj_away": 15.3,
+       "act_home": 14.0,
+       "act_away": 11.0,
+       "brier": 0.2401
+      },
+      {
+       "cat": "3PM",
+       "p_home": 0.05,
+       "won": 0.0,
+       "proj_home": 36.6,
+       "proj_away": 52.7,
+       "act_home": 50.0,
+       "act_away": 69.0,
+       "brier": 0.0025
+      },
+      {
+       "cat": "TO",
+       "p_home": 0.55,
+       "won": 0.0,
+       "proj_home": 45.0,
+       "proj_away": 46.6,
+       "act_home": 59.0,
+       "act_away": 45.0,
+       "brier": 0.3025
+      },
+      {
+       "cat": "FG%",
+       "p_home": 0.63,
+       "won": 0.0,
+       "proj_home": 0.474,
+       "proj_away": 0.457,
+       "act_home": 0.45294118,
+       "act_away": 0.46218487,
+       "brier": 0.3969
+      },
+      {
+       "cat": "FT%",
+       "p_home": 0.4,
+       "won": 0.0,
+       "proj_home": 0.78,
+       "proj_away": 0.824,
+       "act_home": 0.78504673,
+       "act_away": 0.8,
+       "brier": 0.16
+      }
+     ]
+    },
+    {
+     "home": "OnlyFranz",
+     "away": "HE IS HIM ( G.O.A.T)",
+     "p_home": 0.25,
+     "score": [
+      4,
+      5,
+      0
+     ],
+     "winner": "AWAY",
+     "fav": "HE IS HIM ( G.O.A.T)",
+     "fav_p": 0.75,
+     "called": true,
+     "brier": 0.0625,
+     "cats": [
+      {
+       "cat": "PTS",
+       "p_home": 0.17,
+       "won": 0.0,
+       "proj_home": 335.5,
+       "proj_away": 384.9,
+       "act_home": 364.0,
+       "act_away": 447.0,
+       "brier": 0.0289
+      },
+      {
+       "cat": "REB",
+       "p_home": 0.34,
+       "won": 0.0,
+       "proj_home": 115.4,
+       "proj_away": 123.6,
+       "act_home": 114.0,
+       "act_away": 127.0,
+       "brier": 0.1156
+      },
+      {
+       "cat": "AST",
+       "p_home": 0.11,
+       "won": 0.0,
+       "proj_home": 73.3,
+       "proj_away": 90.6,
+       "act_home": 68.0,
+       "act_away": 107.0,
+       "brier": 0.0121
+      },
+      {
+       "cat": "STL",
+       "p_home": 0.53,
+       "won": 1.0,
+       "proj_home": 26.7,
+       "proj_away": 26.2,
+       "act_home": 41.0,
+       "act_away": 26.0,
+       "brier": 0.2209
+      },
+      {
+       "cat": "BLK",
+       "p_home": 0.26,
+       "won": 1.0,
+       "proj_home": 15.7,
+       "proj_away": 19.0,
+       "act_home": 19.0,
+       "act_away": 16.0,
+       "brier": 0.5476
+      },
+      {
+       "cat": "3PM",
+       "p_home": 0.17,
+       "won": 0.0,
+       "proj_home": 33.9,
+       "proj_away": 42.1,
+       "act_home": 29.0,
+       "act_away": 54.0,
+       "brier": 0.0289
+      },
+      {
+       "cat": "TO",
+       "p_home": 0.89,
+       "won": 1.0,
+       "proj_home": 35.0,
+       "proj_away": 46.3,
+       "act_home": 45.0,
+       "act_away": 62.0,
+       "brier": 0.0121
+      },
+      {
+       "cat": "FG%",
+       "p_home": 0.47,
+       "won": 1.0,
+       "proj_home": 0.481,
+       "proj_away": 0.482,
+       "act_home": 0.47014925,
+       "act_away": 0.4619883,
+       "brier": 0.2809
+      },
+      {
+       "cat": "FT%",
+       "p_home": 0.55,
+       "won": 0.0,
+       "proj_home": 0.832,
+       "proj_away": 0.808,
+       "act_home": 0.83,
+       "act_away": 0.83695652,
+       "brier": 0.3025
+      }
+     ]
+    },
+    {
+     "home": "The Serbian Empire",
+     "away": "Derrick White Girl Wasted",
+     "p_home": 0.79,
+     "score": [
+      6,
+      3,
+      0
+     ],
+     "winner": "HOME",
+     "fav": "The Serbian Empire",
+     "fav_p": 0.79,
+     "called": true,
+     "brier": 0.0441,
+     "cats": [
+      {
+       "cat": "PTS",
+       "p_home": 1.0,
+       "won": 1.0,
+       "proj_home": 419.5,
+       "proj_away": 280.7,
+       "act_home": 366.0,
+       "act_away": 229.0,
+       "brier": 0.0
+      },
+      {
+       "cat": "REB",
+       "p_home": 0.6,
+       "won": 1.0,
+       "proj_home": 148.8,
+       "proj_away": 143.1,
+       "act_home": 118.0,
+       "act_away": 111.0,
+       "brier": 0.16
+      },
+      {
+       "cat": "AST",
+       "p_home": 0.69,
+       "won": 0.0,
+       "proj_home": 100.2,
+       "proj_away": 91.6,
+       "act_home": 72.0,
+       "act_away": 74.0,
+       "brier": 0.4761
+      },
+      {
+       "cat": "STL",
+       "p_home": 0.69,
+       "won": 0.0,
+       "proj_home": 27.8,
+       "proj_away": 24.8,
+       "act_home": 20.0,
+       "act_away": 22.0,
+       "brier": 0.4761
+      },
+      {
+       "cat": "BLK",
+       "p_home": 0.23,
+       "won": 1.0,
+       "proj_home": 13.9,
+       "proj_away": 17.2,
+       "act_home": 18.0,
+       "act_away": 14.0,
+       "brier": 0.5929
+      },
+      {
+       "cat": "3PM",
+       "p_home": 0.97,
+       "won": 1.0,
+       "proj_home": 44.6,
+       "proj_away": 28.5,
+       "act_home": 49.0,
+       "act_away": 17.0,
+       "brier": 0.0009
+      },
+      {
+       "cat": "TO",
+       "p_home": 0.23,
+       "won": 0.0,
+       "proj_home": 49.6,
+       "proj_away": 42.4,
+       "act_home": 48.0,
+       "act_away": 36.0,
+       "brier": 0.0529
+      },
+      {
+       "cat": "FG%",
+       "p_home": 0.5,
+       "won": 1.0,
+       "proj_home": 0.481,
+       "proj_away": 0.483,
+       "act_home": 0.475,
+       "act_away": 0.42346939,
+       "brier": 0.25
+      },
+      {
+       "cat": "FT%",
+       "p_home": 0.67,
+       "won": 1.0,
+       "proj_home": 0.817,
+       "proj_away": 0.746,
+       "act_home": 0.91071429,
+       "act_away": 0.68656716,
+       "brier": 0.1089
+      }
+     ]
+    },
+    {
+     "home": "The haliban",
+     "away": "mr charloooooo",
+     "p_home": 0.92,
+     "score": [
+      5,
+      4,
+      0
+     ],
+     "winner": "HOME",
+     "fav": "The haliban",
+     "fav_p": 0.92,
+     "called": true,
+     "brier": 0.0064,
+     "cats": [
+      {
+       "cat": "PTS",
+       "p_home": 0.95,
+       "won": 0.0,
+       "proj_home": 281.1,
+       "proj_away": 219.6,
+       "act_home": 222.0,
+       "act_away": 391.0,
+       "brier": 0.9025
+      },
+      {
+       "cat": "REB",
+       "p_home": 1.0,
+       "won": 1.0,
+       "proj_home": 105.1,
+       "proj_away": 63.0,
+       "act_home": 102.0,
+       "act_away": 85.0,
+       "brier": 0.0
+      },
+      {
+       "cat": "AST",
+       "p_home": 0.99,
+       "won": 1.0,
+       "proj_home": 70.5,
+       "proj_away": 40.8,
+       "act_home": 75.0,
+       "act_away": 74.0,
+       "brier": 0.0001
+      },
+      {
+       "cat": "STL",
+       "p_home": 0.88,
+       "won": 1.0,
+       "proj_home": 20.8,
+       "proj_away": 15.0,
+       "act_home": 22.0,
+       "act_away": 21.0,
+       "brier": 0.0144
+      },
+      {
+       "cat": "BLK",
+       "p_home": 0.87,
+       "won": 1.0,
+       "proj_home": 13.6,
+       "proj_away": 9.2,
+       "act_home": 13.0,
+       "act_away": 10.0,
+       "brier": 0.0169
+      },
+      {
+       "cat": "3PM",
+       "p_home": 0.34,
+       "won": 0.0,
+       "proj_home": 26.8,
+       "proj_away": 29.6,
+       "act_home": 22.0,
+       "act_away": 57.0,
+       "brier": 0.1156
+      },
+      {
+       "cat": "TO",
+       "p_home": 0.04,
+       "won": 1.0,
+       "proj_home": 35.9,
+       "proj_away": 22.6,
+       "act_home": 26.0,
+       "act_away": 40.0,
+       "brier": 0.9216
+      },
+      {
+       "cat": "FG%",
+       "p_home": 0.44,
+       "won": 0.0,
+       "proj_home": 0.473,
+       "proj_away": 0.485,
+       "act_home": 0.46987952,
+       "act_away": 0.47482014,
+       "brier": 0.1936
+      },
+      {
+       "cat": "FT%",
+       "p_home": 0.46,
+       "won": 0.0,
+       "proj_home": 0.817,
+       "proj_away": 0.844,
+       "act_home": 0.72131148,
+       "act_away": 0.85365854,
+       "brier": 0.2116
+      }
+     ]
+    }
+   ],
+   "called": 5,
+   "n": 7,
+   "brier": 0.162,
+   "cat_brier": 0.209,
+   "cat_called": 42,
+   "cat_n": 62
+  },
   {
    "period": 7,
    "source": "live",

@@ -7538,7 +7538,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.287,
     "Popoviched": 0.118
@@ -7761,6 +7761,117 @@
     "Viva La Raza!": 0.612
    },
    "rated_on": "2026-12-13"
+  },
+  "f916c297-489a-4e67-befd-efd63bae09b7": {
+   "proposed": "2026-12-14T07:16:29.171000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Al-Shaida",
+    "Gets On Base"
+   ],
+   "moves": [
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Scottie Barnes",
+     "from": "Al-Shaida",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Al-Shaida": 0.16,
+    "Gets On Base": -0.3
+   },
+   "rated_on": "2026-12-14"
+  },
+  "eb203307-61b6-401c-8698-dd057d505b42": {
+   "proposed": "2026-12-14T07:14:42.365000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Matisse Thybulle",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.617,
+    "mr charloooooo": 0.53
+   },
+   "rated_on": "2026-12-14"
+  },
+  "8d0bd8b9-3ac3-4c4d-a8dc-dd35b1c5d84e": {
+   "proposed": "2026-12-14T09:10:46.293000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.255,
+    "Popoviched": 0.108
+   },
+   "rated_on": "2026-12-14"
   }
  },
  "outcomes": {
@@ -8728,6 +8839,16 @@
    "outcome": "declined",
    "by": "Al-Shaida",
    "date": "2026-12-13T10:53:16.362000+00:00"
+  },
+  "8864ed1f-6167-4c89-bfdf-71b6b7116394": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-14T09:11:00.807000+00:00"
+  },
+  "a1ccd2fc-84ca-45d9-a194-c3cd96986b73": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-14T09:10:46.293000+00:00"
   }
  },
  "synced_periods": [
@@ -8786,7 +8907,8 @@
   52,
   53,
   54,
-  55
+  55,
+  56
  ],
- "last_sync": "2026-12-13T23:58:37.212632+00:00"
+ "last_sync": "2026-12-14T13:09:01.832775+00:00"
 }

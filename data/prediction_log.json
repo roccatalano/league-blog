@@ -2374,5 +2374,383 @@
     }
    }
   ]
+ },
+ "9": {
+  "source": "live",
+  "captured_utc": "2026-12-14T13:08:50+00:00",
+  "started": false,
+  "matchups": [
+   {
+    "home": "Popoviched",
+    "away": "Giddey up Horsey",
+    "p_home": 0.61,
+    "p_tie": 0.0,
+    "cats": {
+     "PTS": {
+      "p_home": 0.93,
+      "proj_home": 681.3,
+      "proj_away": 580.3
+     },
+     "REB": {
+      "p_home": 0.19,
+      "proj_home": 244.0,
+      "proj_away": 271.7
+     },
+     "AST": {
+      "p_home": 0.31,
+      "proj_home": 158.9,
+      "proj_away": 170.4
+     },
+     "STL": {
+      "p_home": 0.56,
+      "proj_home": 40.5,
+      "proj_away": 39.4
+     },
+     "BLK": {
+      "p_home": 0.19,
+      "proj_home": 25.5,
+      "proj_away": 30.7
+     },
+     "3PM": {
+      "p_home": 0.98,
+      "proj_home": 71.9,
+      "proj_away": 48.9
+     },
+     "TO": {
+      "p_home": 0.85,
+      "proj_home": 81.5,
+      "proj_away": 95.8
+     },
+     "FG%": {
+      "p_home": 0.41,
+      "proj_home": 0.475,
+      "proj_away": 0.489
+     },
+     "FT%": {
+      "p_home": 0.54,
+      "proj_home": 0.785,
+      "proj_away": 0.767
+     }
+    }
+   },
+   {
+    "home": "Torta Pounders",
+    "away": "Stairway to Devin",
+    "p_home": 0.67,
+    "p_tie": 0.0,
+    "cats": {
+     "PTS": {
+      "p_home": 0.69,
+      "proj_home": 633.4,
+      "proj_away": 603.5
+     },
+     "REB": {
+      "p_home": 0.41,
+      "proj_home": 170.5,
+      "proj_away": 175.4
+     },
+     "AST": {
+      "p_home": 0.0,
+      "proj_home": 105.9,
+      "proj_away": 162.7
+     },
+     "STL": {
+      "p_home": 0.39,
+      "proj_home": 33.7,
+      "proj_away": 35.7
+     },
+     "BLK": {
+      "p_home": 0.75,
+      "proj_home": 22.5,
+      "proj_away": 19.1
+     },
+     "3PM": {
+      "p_home": 0.92,
+      "proj_home": 87.5,
+      "proj_away": 69.0
+     },
+     "TO": {
+      "p_home": 0.81,
+      "proj_home": 68.0,
+      "proj_away": 79.1
+     },
+     "FG%": {
+      "p_home": 0.61,
+      "proj_home": 0.461,
+      "proj_away": 0.447
+     },
+     "FT%": {
+      "p_home": 0.51,
+      "proj_home": 0.842,
+      "proj_away": 0.836
+     }
+    }
+   },
+   {
+    "home": "The haliban",
+    "away": "The Real OG",
+    "p_home": 0.29,
+    "p_tie": 0.0,
+    "cats": {
+     "PTS": {
+      "p_home": 0.0,
+      "proj_home": 515.9,
+      "proj_away": 686.2
+     },
+     "REB": {
+      "p_home": 0.51,
+      "proj_home": 220.6,
+      "proj_away": 218.7
+     },
+     "AST": {
+      "p_home": 0.1,
+      "proj_home": 114.4,
+      "proj_away": 138.7
+     },
+     "STL": {
+      "p_home": 0.33,
+      "proj_home": 39.7,
+      "proj_away": 43.3
+     },
+     "BLK": {
+      "p_home": 0.85,
+      "proj_home": 30.9,
+      "proj_away": 24.4
+     },
+     "3PM": {
+      "p_home": 0.05,
+      "proj_home": 46.1,
+      "proj_away": 64.0
+     },
+     "TO": {
+      "p_home": 0.9,
+      "proj_home": 62.4,
+      "proj_away": 77.9
+     },
+     "FG%": {
+      "p_home": 0.62,
+      "proj_home": 0.486,
+      "proj_away": 0.471
+     },
+     "FT%": {
+      "p_home": 0.48,
+      "proj_home": 0.791,
+      "proj_away": 0.791
+     }
+    }
+   },
+   {
+    "home": "HE IS HIM ( G.O.A.T)",
+    "away": "Viva La Raza!",
+    "p_home": 0.75,
+    "p_tie": 0.0,
+    "cats": {
+     "PTS": {
+      "p_home": 0.82,
+      "proj_home": 708.1,
+      "proj_away": 645.4
+     },
+     "REB": {
+      "p_home": 0.02,
+      "proj_home": 232.9,
+      "proj_away": 294.0
+     },
+     "AST": {
+      "p_home": 0.86,
+      "proj_home": 157.4,
+      "proj_away": 135.1
+     },
+     "STL": {
+      "p_home": 0.58,
+      "proj_home": 46.4,
+      "proj_away": 44.3
+     },
+     "BLK": {
+      "p_home": 0.51,
+      "proj_home": 36.5,
+      "proj_away": 36.6
+     },
+     "3PM": {
+      "p_home": 0.91,
+      "proj_home": 75.3,
+      "proj_away": 60.1
+     },
+     "TO": {
+      "p_home": 0.51,
+      "proj_home": 85.1,
+      "proj_away": 85.7
+     },
+     "FG%": {
+      "p_home": 0.37,
+      "proj_home": 0.48,
+      "proj_away": 0.499
+     },
+     "FT%": {
+      "p_home": 0.78,
+      "proj_home": 0.814,
+      "proj_away": 0.718
+     }
+    }
+   },
+   {
+    "home": "mr charloooooo",
+    "away": "The Serbian Empire",
+    "p_home": 0.79,
+    "p_tie": 0.0,
+    "cats": {
+     "PTS": {
+      "p_home": 0.9,
+      "proj_home": 613.2,
+      "proj_away": 537.6
+     },
+     "REB": {
+      "p_home": 0.08,
+      "proj_home": 158.5,
+      "proj_away": 191.0
+     },
+     "AST": {
+      "p_home": 0.19,
+      "proj_home": 106.2,
+      "proj_away": 121.3
+     },
+     "STL": {
+      "p_home": 0.85,
+      "proj_home": 43.5,
+      "proj_away": 35.8
+     },
+     "BLK": {
+      "p_home": 0.68,
+      "proj_home": 22.9,
+      "proj_away": 20.4
+     },
+     "3PM": {
+      "p_home": 0.97,
+      "proj_home": 93.2,
+      "proj_away": 67.4
+     },
+     "TO": {
+      "p_home": 0.54,
+      "proj_home": 63.1,
+      "proj_away": 64.9
+     },
+     "FG%": {
+      "p_home": 0.61,
+      "proj_home": 0.483,
+      "proj_away": 0.469
+     },
+     "FT%": {
+      "p_home": 0.62,
+      "proj_home": 0.859,
+      "proj_away": 0.813
+     }
+    }
+   },
+   {
+    "home": "Derrick White Girl Wasted",
+    "away": "OnlyFranz",
+    "p_home": 0.17,
+    "p_tie": 0.0,
+    "cats": {
+     "PTS": {
+      "p_home": 0.01,
+      "proj_home": 388.1,
+      "proj_away": 490.2
+     },
+     "REB": {
+      "p_home": 0.72,
+      "proj_home": 195.4,
+      "proj_away": 180.8
+     },
+     "AST": {
+      "p_home": 0.97,
+      "proj_home": 140.2,
+      "proj_away": 103.7
+     },
+     "STL": {
+      "p_home": 0.06,
+      "proj_home": 32.0,
+      "proj_away": 43.6
+     },
+     "BLK": {
+      "p_home": 0.59,
+      "proj_home": 26.4,
+      "proj_away": 24.7
+     },
+     "3PM": {
+      "p_home": 0.05,
+      "proj_home": 39.2,
+      "proj_away": 53.7
+     },
+     "TO": {
+      "p_home": 0.22,
+      "proj_home": 58.8,
+      "proj_away": 51.0
+     },
+     "FG%": {
+      "p_home": 0.57,
+      "proj_home": 0.488,
+      "proj_away": 0.476
+     },
+     "FT%": {
+      "p_home": 0.28,
+      "proj_home": 0.733,
+      "proj_away": 0.82
+     }
+    }
+   },
+   {
+    "home": "Gets On Base",
+    "away": "Al-Shaida",
+    "p_home": 0.95,
+    "p_tie": 0.0,
+    "cats": {
+     "PTS": {
+      "p_home": 0.99,
+      "proj_home": 606.3,
+      "proj_away": 464.5
+     },
+     "REB": {
+      "p_home": 0.97,
+      "proj_home": 200.5,
+      "proj_away": 153.6
+     },
+     "AST": {
+      "p_home": 0.37,
+      "proj_home": 126.9,
+      "proj_away": 133.1
+     },
+     "STL": {
+      "p_home": 0.67,
+      "proj_home": 41.7,
+      "proj_away": 37.8
+     },
+     "BLK": {
+      "p_home": 0.85,
+      "proj_home": 30.0,
+      "proj_away": 23.4
+     },
+     "3PM": {
+      "p_home": 0.98,
+      "proj_home": 67.1,
+      "proj_away": 45.1
+     },
+     "TO": {
+      "p_home": 0.43,
+      "proj_home": 65.5,
+      "proj_away": 63.1
+     },
+     "FG%": {
+      "p_home": 0.57,
+      "proj_home": 0.482,
+      "proj_away": 0.476
+     },
+     "FT%": {
+      "p_home": 0.52,
+      "proj_home": 0.81,
+      "proj_away": 0.804
+     }
+    }
+   }
+  ]
  }
 }

@@ -7792,7 +7792,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Al-Shaida": 0.16,
     "Gets On Base": -0.3
@@ -7829,7 +7829,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.617,
     "mr charloooooo": 0.53
@@ -7872,6 +7872,363 @@
     "Popoviched": 0.108
    },
    "rated_on": "2026-12-14"
+  },
+  "7707f0e3-1601-4369-be2b-d381a740eb8c": {
+   "proposed": "2026-12-15T08:30:23.647000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.419,
+    "mr charloooooo": 0.582
+   },
+   "rated_on": "2026-12-15"
+  },
+  "859d5b20-b743-471a-bafc-f157cc91ed32": {
+   "proposed": "2026-12-15T04:49:49.366000+00:00",
+   "proposed_by": "The Real OG",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Brandin Podziemski",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Saddiq Bey",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.109,
+    "The Real OG": 0.12
+   },
+   "rated_on": "2026-12-15"
+  },
+  "8df80060-f84a-4666-8665-d5a814fba41d": {
+   "proposed": "2026-12-15T01:33:25.691000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "HE IS HIM ( G.O.A.T)"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Devin Booker",
+     "from": "HE IS HIM ( G.O.A.T)",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
+  },
+  "322b8234-5244-4233-943e-6f87119bc8cb": {
+   "proposed": "2026-12-15T01:33:29.451000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
+  },
+  "cd5729fb-7fcb-4ba3-8d91-481f14dbb95c": {
+   "proposed": "2026-12-15T01:33:21.630000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Tyrese Maxey",
+     "from": "OnlyFranz",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
+  },
+  "17fcce5b-bde0-49de-978c-66b68d8609d5": {
+   "proposed": "2026-12-14T20:39:02.064000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Matisse Thybulle",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.671,
+    "mr charloooooo": 0.539
+   },
+   "rated_on": "2026-12-15"
+  },
+  "e683e38c-add6-4e0c-aeda-112f143bd9c2": {
+   "proposed": "2026-12-15T01:33:18.112000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Al-Shaida",
+    "Gets On Base"
+   ],
+   "moves": [
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Scottie Barnes",
+     "from": "Al-Shaida",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
+  },
+  "25e269f9-e3ef-4691-96e4-4164318df082": {
+   "proposed": "2026-12-14T22:15:27.710000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jayson Tatum",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
+  },
+  "a2885ce8-ee83-4ecd-aeb5-c455f5291efe": {
+   "proposed": "2026-12-15T05:53:28.283000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Tre Jones",
+     "from": "Popoviched",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Payton Pritchard",
+     "from": "Popoviched",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jamal Murray",
+     "from": "mr charloooooo",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": 0.335,
+    "mr charloooooo": -0.358
+   },
+   "rated_on": "2026-12-15"
+  },
+  "5baf8708-f51e-4705-9aee-72269b72be7d": {
+   "proposed": "2026-12-15T07:50:10.869000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Viva La Raza!",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Moussa Diabate",
+     "from": "Viva La Raza!",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Tristan da Silva",
+     "from": "mr charloooooo",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Viva La Raza!": -0.086,
+    "mr charloooooo": 0.264
+   },
+   "rated_on": "2026-12-15"
+  },
+  "45421ea4-37c4-4c81-a1e8-02b69c66eb12": {
+   "proposed": "2026-12-14T20:40:04.478000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Ja'Kobe Walter",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Jalen Brunson",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
   }
  },
  "outcomes": {
@@ -8849,6 +9206,71 @@
    "outcome": "declined",
    "by": "Popoviched",
    "date": "2026-12-14T09:10:46.293000+00:00"
+  },
+  "61f51457-d236-4bd6-858a-aad37137de20": {
+   "outcome": "declined",
+   "by": "Stairway to Devin",
+   "date": "2026-12-14T22:15:27.710000+00:00"
+  },
+  "ef40123e-7f4e-4648-a503-cf8dba7c301e": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-15T03:26:32.876000+00:00"
+  },
+  "8c938510-927e-4570-a7e4-d727ed41d546": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-12-14T20:38:34.759000+00:00"
+  },
+  "2e37e19d-616f-4895-bc9d-7c6f92c5db77": {
+   "outcome": "accepted",
+   "by": "OnlyFranz",
+   "date": "2026-12-14T20:39:02.064000+00:00"
+  },
+  "b9ff4279-dc96-4386-b9c0-24d900489a62": {
+   "outcome": "declined",
+   "by": "The Real OG",
+   "date": "2026-12-14T20:40:04.478000+00:00"
+  },
+  "7a68427f-58da-49bb-83f5-3c66c049b04c": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-15T03:22:17.803000+00:00"
+  },
+  "1c7e568e-4696-4ab6-931b-a666659c9f97": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-15T07:44:17.467000+00:00"
+  },
+  "7b4a91e7-5e5d-47e0-945e-aee0cc5b36d6": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-15T05:51:19.006000+00:00"
+  },
+  "ee8e1428-b00d-463c-afc7-dd5979d568d4": {
+   "outcome": "declined",
+   "by": "Al-Shaida",
+   "date": "2026-12-15T08:32:00.620000+00:00"
+  },
+  "8c68e686-0aae-4e42-984a-a97eed6e0510": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-15T09:08:48.147000+00:00"
+  },
+  "3e2adc5c-468f-4440-a8e2-8c039f2f0329": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-15T09:08:58.639000+00:00"
+  },
+  "a6371aaa-2ee8-45a8-a5d2-cf6db4dfe88a": {
+   "outcome": "declined",
+   "by": "Al-Shaida",
+   "date": "2026-12-15T08:31:47.348000+00:00"
+  },
+  "a7365fa1-2a77-42d2-8df4-be5586779201": {
+   "outcome": "declined",
+   "by": "Al-Shaida",
+   "date": "2026-12-15T08:31:54.897000+00:00"
   }
  },
  "synced_periods": [
@@ -8908,7 +9330,8 @@
   53,
   54,
   55,
-  56
+  56,
+  57
  ],
- "last_sync": "2026-12-14T13:09:01.832775+00:00"
+ "last_sync": "2026-12-15T10:55:48.847672+00:00"
 }

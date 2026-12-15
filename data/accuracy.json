@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-15T05:08:32.943182+00:00",
+ "updated_utc": "2026-12-15T10:55:55.615281+00:00",
  "overall": {
   "matchups": 52,
   "called": 35,
@@ -487,7 +487,7 @@
        "proj_home": 135.5,
        "proj_away": 107.1,
        "act_home": 135.0,
-       "act_away": 130.0,
+       "act_away": 131.0,
        "brier": 0.0049
       },
       {
@@ -761,7 +761,7 @@
        "proj_home": 0.481,
        "proj_away": 0.483,
        "act_home": 0.475,
-       "act_away": 0.42346939,
+       "act_away": 0.42564103,
        "brier": 0.25
       },
       {

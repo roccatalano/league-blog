@@ -1,6 +1,61 @@
 {
- "updated_utc": "2026-12-15T10:55:49.308912+00:00",
+ "updated_utc": "2026-12-16T15:45:14.030650+00:00",
  "offers": [
+  {
+   "id": "e5d92749-bcf1-4b5e-b2f4-3fabb50f7adc",
+   "proposed": "2026-12-16T01:00:35.222000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Moussa Diabate",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.233,
+   "receiver_gain": -0.226
+  },
+  {
+   "id": "346131c8-c065-4f35-9de9-d09eb7b59a06",
+   "proposed": "2026-12-15T15:35:20.440000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.563,
+   "receiver_gain": -0.419
+  },
   {
    "id": "7707f0e3-1601-4369-be2b-d381a740eb8c",
    "proposed": "2026-12-15T08:30:23.647000+00:00",
@@ -410,7 +465,7 @@
     "Al-Shaida",
     "Gets On Base"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Ja'Kobe Walter",
@@ -445,7 +500,7 @@
     "Gets On Base",
     "mr charloooooo"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Zach LaVine",
@@ -8021,7 +8076,7 @@
   {
    "team": "Gets On Base",
    "sent": 57,
-   "received": 83,
+   "received": 85,
    "rated_sent": 41,
    "sent_accepted": 1,
    "sent_declined": 11,
@@ -8214,13 +8269,13 @@
   },
   {
    "team": "mr charloooooo",
-   "sent": 21,
+   "sent": 22,
    "received": 11,
-   "rated_sent": 19,
+   "rated_sent": 20,
    "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": -0.083,
-   "self_gain": 0.087,
+   "generosity": -0.1,
+   "self_gain": 0.111,
    "best_sent": {
     "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
     "receiver": "Gets On Base",
@@ -8408,13 +8463,13 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 72,
+   "sent": 73,
    "received": 19,
-   "rated_sent": 53,
+   "rated_sent": 54,
    "sent_accepted": 2,
    "sent_declined": 0,
-   "generosity": -0.185,
-   "self_gain": 0.189,
+   "generosity": -0.186,
+   "self_gain": 0.19,
    "best_sent": {
     "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
     "receiver": "Gets On Base",
@@ -8726,5 +8781,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 181
+ "lost_before_logging": 186
 }

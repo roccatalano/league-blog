@@ -1,6 +1,106 @@
 {
- "updated_utc": "2026-12-17T09:20:57.646953+00:00",
+ "updated_utc": "2026-12-17T15:56:53.153538+00:00",
  "offers": [
+  {
+   "id": "f9f6aa23-b741-4e4e-b39f-772ddff37df3",
+   "proposed": "2026-12-17T14:50:33.174000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.38,
+   "receiver_gain": -0.408
+  },
+  {
+   "id": "5384b6df-8903-45da-90dd-d12db4617c26",
+   "proposed": "2026-12-17T12:50:58.154000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Ace Bailey",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Tristan da Silva",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Caleb Wilson",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.473,
+   "receiver_gain": -0.534
+  },
+  {
+   "id": "efa63621-f32c-4ae8-b404-c26d5aa6ac86",
+   "proposed": "2026-12-17T11:00:16.617000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Stairway to Devin",
+   "teams": [
+    "Stairway to Devin",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.142,
+   "receiver_gain": -0.074
+  },
   {
    "id": "05bde545-79f5-4bb8-9091-557327a26bf8",
    "proposed": "2026-12-17T09:18:12.487000+00:00",
@@ -8126,7 +8226,7 @@
   {
    "team": "Gets On Base",
    "sent": 57,
-   "received": 87,
+   "received": 88,
    "rated_sent": 41,
    "sent_accepted": 1,
    "sent_declined": 11,
@@ -8318,92 +8418,9 @@
    }
   },
   {
-   "team": "mr charloooooo",
-   "sent": 22,
-   "received": 11,
-   "rated_sent": 20,
-   "sent_accepted": 3,
-   "sent_declined": 0,
-   "generosity": -0.1,
-   "self_gain": 0.111,
-   "best_sent": {
-    "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
-    "receiver": "Gets On Base",
-    "receiver_gain": 0.569,
-    "sender_gain": -0.525,
-    "moves": [
-     {
-      "player": "Alex Sarr",
-      "from": "mr charloooooo",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Jalen Smith",
-      "from": "mr charloooooo",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Shai Gilgeous-Alexander",
-      "from": "mr charloooooo",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Tristan da Silva",
-      "from": "Gets On Base",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "Norman Powell",
-      "from": "Gets On Base",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "Jamal Murray",
-      "from": "Gets On Base",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "Kevin Porter Jr.",
-      "from": "mr charloooooo",
-      "to": "Gets On Base"
-     }
-    ],
-    "outcome": "accepted"
-   },
-   "worst_sent": {
-    "id": "17fcce5b-bde0-49de-978c-66b68d8609d5",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.671,
-    "sender_gain": 0.539,
-    "moves": [
-     {
-      "player": "Zach LaVine",
-      "from": "mr charloooooo",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Matisse Thybulle",
-      "from": "mr charloooooo",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Jalen Duren",
-      "from": "Gets On Base",
-      "to": "mr charloooooo"
-     },
-     {
-      "player": "LaMelo Ball",
-      "from": "Gets On Base",
-      "to": "mr charloooooo"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
    "team": "Stairway to Devin",
    "sent": 10,
-   "received": 10,
+   "received": 11,
    "rated_sent": 10,
    "sent_accepted": 1,
    "sent_declined": 0,
@@ -8512,14 +8529,97 @@
    }
   },
   {
+   "team": "mr charloooooo",
+   "sent": 24,
+   "received": 11,
+   "rated_sent": 22,
+   "sent_accepted": 3,
+   "sent_declined": 0,
+   "generosity": -0.134,
+   "self_gain": 0.139,
+   "best_sent": {
+    "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
+    "receiver": "Gets On Base",
+    "receiver_gain": 0.569,
+    "sender_gain": -0.525,
+    "moves": [
+     {
+      "player": "Alex Sarr",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Jalen Smith",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Tristan da Silva",
+      "from": "Gets On Base",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Norman Powell",
+      "from": "Gets On Base",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Jamal Murray",
+      "from": "Gets On Base",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "Kevin Porter Jr.",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     }
+    ],
+    "outcome": "accepted"
+   },
+   "worst_sent": {
+    "id": "17fcce5b-bde0-49de-978c-66b68d8609d5",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.671,
+    "sender_gain": 0.539,
+    "moves": [
+     {
+      "player": "Zach LaVine",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Matisse Thybulle",
+      "from": "mr charloooooo",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Jalen Duren",
+      "from": "Gets On Base",
+      "to": "mr charloooooo"
+     },
+     {
+      "player": "LaMelo Ball",
+      "from": "Gets On Base",
+      "to": "mr charloooooo"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
    "team": "Viva La Raza!",
-   "sent": 74,
+   "sent": 75,
    "received": 19,
-   "rated_sent": 55,
+   "rated_sent": 56,
    "sent_accepted": 2,
    "sent_declined": 0,
-   "generosity": -0.185,
-   "self_gain": 0.19,
+   "generosity": -0.183,
+   "self_gain": 0.189,
    "best_sent": {
     "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
     "receiver": "Gets On Base",
@@ -8572,7 +8672,7 @@
   {
    "team": "OnlyFranz",
    "sent": 8,
-   "received": 6,
+   "received": 7,
    "rated_sent": 8,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -8831,5 +8931,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 187
+ "lost_before_logging": 188
 }

@@ -8288,6 +8288,60 @@
     "mr charloooooo": 0.563
    },
    "rated_on": "2026-12-16"
+  },
+  "05bde545-79f5-4bb8-9091-557327a26bf8": {
+   "proposed": "2026-12-17T09:18:12.487000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.146,
+    "Viva La Raza!": 0.181
+   },
+   "rated_on": "2026-12-17"
+  },
+  "f32fce54-5fbd-47c4-9ac5-70a49eaf28dc": {
+   "proposed": "2026-12-17T04:45:01.347000+00:00",
+   "proposed_by": "The Real OG",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Brandin Podziemski",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Saddiq Bey",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.124,
+    "The Real OG": 0.129
+   },
+   "rated_on": "2026-12-17"
   }
  },
  "outcomes": {
@@ -9355,6 +9409,11 @@
    "outcome": "declined",
    "by": "mr charloooooo",
    "date": "2026-12-16T07:57:01.618000+00:00"
+  },
+  "caf88c82-54af-4f5c-b386-524a8fa78e48": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-17T09:19:24.361000+00:00"
   }
  },
  "synced_periods": [
@@ -9416,7 +9475,8 @@
   55,
   56,
   57,
-  58
+  58,
+  59
  ],
- "last_sync": "2026-12-17T02:57:48.093844+00:00"
+ "last_sync": "2026-12-17T09:20:56.968905+00:00"
 }

@@ -1,6 +1,56 @@
 {
- "updated_utc": "2026-12-17T02:57:48.473674+00:00",
+ "updated_utc": "2026-12-17T09:20:57.646953+00:00",
  "offers": [
+  {
+   "id": "05bde545-79f5-4bb8-9091-557327a26bf8",
+   "proposed": "2026-12-17T09:18:12.487000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.181,
+   "receiver_gain": -0.146
+  },
+  {
+   "id": "f32fce54-5fbd-47c4-9ac5-70a49eaf28dc",
+   "proposed": "2026-12-17T04:45:01.347000+00:00",
+   "sender": "The Real OG",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Brandin Podziemski",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Saddiq Bey",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.129,
+   "receiver_gain": -0.124
+  },
   {
    "id": "e5d92749-bcf1-4b5e-b2f4-3fabb50f7adc",
    "proposed": "2026-12-16T01:00:35.222000+00:00",
@@ -65,7 +115,7 @@
     "Gets On Base",
     "mr charloooooo"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Anthony Davis",
@@ -8076,7 +8126,7 @@
   {
    "team": "Gets On Base",
    "sent": 57,
-   "received": 85,
+   "received": 87,
    "rated_sent": 41,
    "sent_accepted": 1,
    "sent_declined": 11,
@@ -8463,12 +8513,12 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 73,
+   "sent": 74,
    "received": 19,
-   "rated_sent": 54,
+   "rated_sent": 55,
    "sent_accepted": 2,
    "sent_declined": 0,
-   "generosity": -0.186,
+   "generosity": -0.185,
    "self_gain": 0.19,
    "best_sent": {
     "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
@@ -8584,13 +8634,13 @@
   },
   {
    "team": "The Real OG",
-   "sent": 3,
+   "sent": 4,
    "received": 9,
-   "rated_sent": 3,
+   "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.266,
-   "self_gain": 0.293,
+   "generosity": -0.23,
+   "self_gain": 0.252,
    "best_sent": {
     "id": "859d5b20-b743-471a-bafc-f157cc91ed32",
     "receiver": "Gets On Base",
@@ -8781,5 +8831,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 186
+ "lost_before_logging": 187
 }

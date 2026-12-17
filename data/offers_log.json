@@ -8127,7 +8127,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "a2885ce8-ee83-4ecd-aeb5-c455f5291efe": {
    "proposed": "2026-12-15T05:53:28.283000+00:00",
@@ -8228,7 +8229,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "e5d92749-bcf1-4b5e-b2f4-3fabb50f7adc": {
    "proposed": "2026-12-16T01:00:35.222000+00:00",
@@ -9530,6 +9532,16 @@
    "outcome": "declined",
    "by": "Popoviched",
    "date": "2026-12-17T19:22:52.903000+00:00"
+  },
+  "d4e86192-01c7-49cc-a735-cd36ff5c4e55": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-17T20:44:35.676000+00:00"
+  },
+  "fb2c4fa0-9867-4c02-be36-f887375dc4a4": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-17T22:01:13.442000+00:00"
   }
  },
  "synced_periods": [
@@ -9594,5 +9606,5 @@
   58,
   59
  ],
- "last_sync": "2026-12-17T20:18:13.488815+00:00"
+ "last_sync": "2026-12-17T23:44:56.466017+00:00"
 }

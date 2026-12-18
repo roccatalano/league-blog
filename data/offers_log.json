@@ -8518,6 +8518,122 @@
     "The Serbian Empire": 0.245
    },
    "rated_on": "2026-12-18"
+  },
+  "d12ec072-ddaf-45dd-97a9-de1a121432bc": {
+   "proposed": "2026-12-18T13:08:51.148000+00:00",
+   "proposed_by": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Cam Spencer",
+     "from": "Derrick White Girl Wasted",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaylen Brown",
+     "from": "Derrick White Girl Wasted",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Peyton Watson",
+     "from": "Derrick White Girl Wasted",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Matisse Thybulle",
+     "from": "mr charloooooo",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": 0.036,
+    "mr charloooooo": -0.037
+   },
+   "rated_on": "2026-12-18"
+  },
+  "8be0ac15-9161-4ff6-a743-bb2b79c17d39": {
+   "proposed": "2026-12-18T13:41:50.884000+00:00",
+   "proposed_by": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Peyton Watson",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Kawhi Leonard",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Jaylen Brown",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Ausar Thompson",
+     "from": "Giddey up Horsey",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": -0.121,
+    "Giddey up Horsey": 0.08
+   },
+   "rated_on": "2026-12-18"
+  },
+  "4ee99b4c-8a2b-46b4-a416-3d813bcf9fd7": {
+   "proposed": "2026-12-18T13:41:26.995000+00:00",
+   "proposed_by": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "HE IS HIM ( G.O.A.T)"
+   ],
+   "moves": [
+    {
+     "player": "Kawhi Leonard",
+     "from": "Derrick White Girl Wasted",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Tari Eason",
+     "from": "HE IS HIM ( G.O.A.T)",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": -0.186,
+    "HE IS HIM ( G.O.A.T)": 0.141
+   },
+   "rated_on": "2026-12-18"
   }
  },
  "outcomes": {
@@ -9690,5 +9806,5 @@
   59,
   60
  ],
- "last_sync": "2026-12-18T10:16:07.046255+00:00"
+ "last_sync": "2026-12-18T16:25:36.985816+00:00"
 }

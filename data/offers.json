@@ -1,6 +1,116 @@
 {
- "updated_utc": "2026-12-18T10:16:07.745499+00:00",
+ "updated_utc": "2026-12-18T16:25:37.449715+00:00",
  "offers": [
+  {
+   "id": "8be0ac15-9161-4ff6-a743-bb2b79c17d39",
+   "proposed": "2026-12-18T13:41:50.884000+00:00",
+   "sender": "Derrick White Girl Wasted",
+   "receiver": "Giddey up Horsey",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Giddey up Horsey"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Peyton Watson",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Kawhi Leonard",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Jaylen Brown",
+     "from": "Derrick White Girl Wasted",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Ausar Thompson",
+     "from": "Giddey up Horsey",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Josh Giddey",
+     "from": "Giddey up Horsey",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "sender_gain": -0.121,
+   "receiver_gain": 0.08
+  },
+  {
+   "id": "4ee99b4c-8a2b-46b4-a416-3d813bcf9fd7",
+   "proposed": "2026-12-18T13:41:26.995000+00:00",
+   "sender": "Derrick White Girl Wasted",
+   "receiver": "HE IS HIM ( G.O.A.T)",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "HE IS HIM ( G.O.A.T)"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Kawhi Leonard",
+     "from": "Derrick White Girl Wasted",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Tari Eason",
+     "from": "HE IS HIM ( G.O.A.T)",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "sender_gain": -0.186,
+   "receiver_gain": 0.141
+  },
+  {
+   "id": "d12ec072-ddaf-45dd-97a9-de1a121432bc",
+   "proposed": "2026-12-18T13:08:51.148000+00:00",
+   "sender": "Derrick White Girl Wasted",
+   "receiver": "mr charloooooo",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Cam Spencer",
+     "from": "Derrick White Girl Wasted",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaylen Brown",
+     "from": "Derrick White Girl Wasted",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Peyton Watson",
+     "from": "Derrick White Girl Wasted",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Matisse Thybulle",
+     "from": "mr charloooooo",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "sender_gain": 0.036,
+   "receiver_gain": -0.037
+  },
   {
    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
    "proposed": "2026-12-18T05:26:23.557000+00:00",
@@ -8353,13 +8463,13 @@
   },
   {
    "team": "Derrick White Girl Wasted",
-   "sent": 36,
+   "sent": 39,
    "received": 6,
-   "rated_sent": 30,
+   "rated_sent": 33,
    "sent_accepted": 4,
    "sent_declined": 0,
-   "generosity": -0.032,
-   "self_gain": 0.041,
+   "generosity": -0.024,
+   "self_gain": 0.029,
    "best_sent": {
     "id": "81d2c045-e0d8-46be-90c2-6c945778fedf",
     "receiver": "Giddey up Horsey",
@@ -8591,7 +8701,7 @@
   {
    "team": "mr charloooooo",
    "sent": 24,
-   "received": 11,
+   "received": 12,
    "rated_sent": 22,
    "sent_accepted": 3,
    "sent_declined": 0,
@@ -8848,7 +8958,7 @@
   {
    "team": "Giddey up Horsey",
    "sent": 2,
-   "received": 18,
+   "received": 19,
    "rated_sent": 2,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -8964,7 +9074,7 @@
   {
    "team": "HE IS HIM ( G.O.A.T)",
    "sent": 0,
-   "received": 9,
+   "received": 10,
    "rated_sent": 0,
    "sent_accepted": 0,
    "sent_declined": 0,

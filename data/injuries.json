@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T10:16:18.939330+00:00",
+ "updated_utc": "2026-12-18T16:25:46.506396+00:00",
  "today_et": "2026-12-18",
  "players": [
   {
@@ -115,6 +115,22 @@
    }
   },
   {
+   "name": "Egor Demin",
+   "nba_team": "BKN",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-18",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Isaiah Joe",
    "nba_team": "DET",
    "pos": "G",
@@ -223,49 +239,17 @@
    }
   },
   {
-   "name": "Miles McBride",
-   "nba_team": "NY",
+   "name": "Luke Kennard",
+   "nba_team": "PHX",
    "pos": "G",
    "status": "Out",
-   "injury": "Left Groin",
+   "injury": "Back",
    "return_date": "2026-12-18",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "McBride (groin) won't play Wednesday in New Orleans.",
-   "note_date": "2026-12-15",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Mohamed Diawara",
-   "nba_team": "NY",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Calf",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-   "note_date": "2026-12-17",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Moritz Wagner",
-   "nba_team": "BKN",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Left Knee",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
-   "note_date": "2026-12-17",
+   "note": "Kennard (back) won't play in Friday's game against the Bucks.",
+   "note_date": "2026-12-18",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -823,22 +807,6 @@
    "per_game": null
   },
   {
-   "name": "Luke Kennard",
-   "nba_team": "PHX",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Back",
-   "return_date": "2026-12-20",
-   "days_out": 2,
-   "games_missed": 1,
-   "timeframe": "Days",
-   "note": "Kennard (back) won't play in Friday's game against the Bucks.",
-   "note_date": "2026-12-18",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Scottie Barnes",
    "nba_team": "TOR",
    "pos": "F",
@@ -985,6 +953,38 @@
     "REB": 5.4,
     "AST": 3.5
    }
+  },
+  {
+   "name": "Miles McBride",
+   "nba_team": "NY",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Groin",
+   "return_date": "2026-12-21",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Mohamed Diawara",
+   "nba_team": "NY",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Calf",
+   "return_date": "2026-12-21",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Dereck Lively II",

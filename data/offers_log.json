@@ -7962,7 +7962,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "322b8234-5244-4233-943e-6f87119bc8cb": {
    "proposed": "2026-12-15T01:33:29.451000+00:00",
@@ -7994,7 +7995,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "cd5729fb-7fcb-4ba3-8d91-481f14dbb95c": {
    "proposed": "2026-12-15T01:33:21.630000+00:00",
@@ -8026,7 +8028,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "17fcce5b-bde0-49de-978c-66b68d8609d5": {
    "proposed": "2026-12-14T20:39:02.064000+00:00",
@@ -8095,7 +8098,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "25e269f9-e3ef-4691-96e4-4164318df082": {
    "proposed": "2026-12-14T22:15:27.710000+00:00",
@@ -8252,7 +8256,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.226,
     "Viva La Raza!": 0.233
@@ -8450,6 +8454,33 @@
     "Viva La Raza!": 0.142
    },
    "rated_on": "2026-12-17"
+  },
+  "f35b86ec-4624-473f-9b7f-3277c17cfde7": {
+   "proposed": "2026-12-18T01:00:02.286000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Moussa Diabate",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.217,
+    "Viva La Raza!": 0.216
+   },
+   "rated_on": "2026-12-18"
   }
  },
  "outcomes": {
@@ -9542,6 +9573,16 @@
    "outcome": "declined",
    "by": "Derrick White Girl Wasted",
    "date": "2026-12-17T22:01:13.442000+00:00"
+  },
+  "a5f940ce-2d76-464b-a88a-cf6da4ff0b4e": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-18T00:24:28.637000+00:00"
+  },
+  "9b9b5cec-13ff-4a6c-93ea-fabde54def36": {
+   "outcome": "declined",
+   "by": "Stairway to Devin",
+   "date": "2026-12-18T01:27:56.070000+00:00"
   }
  },
  "synced_periods": [
@@ -9606,5 +9647,5 @@
   58,
   59
  ],
- "last_sync": "2026-12-17T23:44:56.466017+00:00"
+ "last_sync": "2026-12-18T03:40:51.700508+00:00"
 }

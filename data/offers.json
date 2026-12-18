@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-12-17T23:44:56.919670+00:00",
+ "updated_utc": "2026-12-18T03:40:52.537121+00:00",
  "offers": [
+  {
+   "id": "f35b86ec-4624-473f-9b7f-3277c17cfde7",
+   "proposed": "2026-12-18T01:00:02.286000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Moussa Diabate",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.216,
+   "receiver_gain": -0.217
+  },
   {
    "id": "f9f6aa23-b741-4e4e-b39f-772ddff37df3",
    "proposed": "2026-12-17T14:50:33.174000+00:00",
@@ -160,7 +185,7 @@
     "Gets On Base",
     "Viva La Raza!"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Moussa Diabate",
@@ -8226,7 +8251,7 @@
   {
    "team": "Gets On Base",
    "sent": 57,
-   "received": 88,
+   "received": 89,
    "rated_sent": 41,
    "sent_accepted": 1,
    "sent_declined": 11,
@@ -8613,12 +8638,12 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 75,
+   "sent": 76,
    "received": 19,
-   "rated_sent": 56,
+   "rated_sent": 57,
    "sent_accepted": 2,
    "sent_declined": 0,
-   "generosity": -0.183,
+   "generosity": -0.184,
    "self_gain": 0.189,
    "best_sent": {
     "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
@@ -8931,5 +8956,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 191
+ "lost_before_logging": 193
 }

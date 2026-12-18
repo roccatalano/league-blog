@@ -1,6 +1,41 @@
 {
- "updated_utc": "2026-12-18T03:40:52.537121+00:00",
+ "updated_utc": "2026-12-18T10:16:07.745499+00:00",
  "offers": [
+  {
+   "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
+   "proposed": "2026-12-18T05:26:23.557000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "The Serbian Empire",
+   "teams": [
+    "OnlyFranz",
+    "The Serbian Empire"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Dillon Brooks",
+     "from": "The Serbian Empire",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Pascal Siakam",
+     "from": "The Serbian Empire",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": -0.224,
+   "receiver_gain": 0.245
+  },
   {
    "id": "f35b86ec-4624-473f-9b7f-3277c17cfde7",
    "proposed": "2026-12-18T01:00:02.286000+00:00",
@@ -8637,6 +8672,64 @@
    }
   },
   {
+   "team": "OnlyFranz",
+   "sent": 9,
+   "received": 7,
+   "rated_sent": 9,
+   "sent_accepted": 0,
+   "sent_declined": 0,
+   "generosity": -0.145,
+   "self_gain": 0.166,
+   "best_sent": {
+    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
+    "receiver": "The Serbian Empire",
+    "receiver_gain": 0.245,
+    "sender_gain": -0.224,
+    "moves": [
+     {
+      "player": "Zach LaVine",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Dillon Brooks",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     },
+     {
+      "player": "Pascal Siakam",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "13420b1a-1596-472d-9213-6b525bc29998",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.566,
+    "sender_gain": 0.345,
+    "moves": [
+     {
+      "player": "Brayden Burries",
+      "from": "OnlyFranz",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "LaMelo Ball",
+      "from": "Gets On Base",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
    "team": "Viva La Raza!",
    "sent": 76,
    "received": 19,
@@ -8692,69 +8785,6 @@
      }
     ],
     "outcome": "expired"
-   }
-  },
-  {
-   "team": "OnlyFranz",
-   "sent": 8,
-   "received": 7,
-   "rated_sent": 8,
-   "sent_accepted": 0,
-   "sent_declined": 0,
-   "generosity": -0.194,
-   "self_gain": 0.215,
-   "best_sent": {
-    "id": "9a81450f-b3f2-4210-9924-48ca4e8bdf0f",
-    "receiver": "Giddey up Horsey",
-    "receiver_gain": 0.068,
-    "sender_gain": -0.028,
-    "moves": [
-     {
-      "player": "CJ McCollum",
-      "from": "OnlyFranz",
-      "to": "Giddey up Horsey"
-     },
-     {
-      "player": "Nickeil Alexander-Walker",
-      "from": "OnlyFranz",
-      "to": "Giddey up Horsey"
-     },
-     {
-      "player": "Julius Randle",
-      "from": "Giddey up Horsey",
-      "to": "OnlyFranz"
-     },
-     {
-      "player": "Josh Giddey",
-      "from": "Giddey up Horsey",
-      "to": "OnlyFranz"
-     },
-     {
-      "player": "Brayden Burries",
-      "from": "OnlyFranz",
-      "to": null
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "13420b1a-1596-472d-9213-6b525bc29998",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.566,
-    "sender_gain": 0.345,
-    "moves": [
-     {
-      "player": "Brayden Burries",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "LaMelo Ball",
-      "from": "Gets On Base",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
    }
   },
   {
@@ -8876,7 +8906,7 @@
   {
    "team": "The Serbian Empire",
    "sent": 4,
-   "received": 15,
+   "received": 16,
    "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -8956,5 +8986,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 193
+ "lost_before_logging": 194
 }

@@ -8481,6 +8481,43 @@
     "Viva La Raza!": 0.216
    },
    "rated_on": "2026-12-18"
+  },
+  "7f6ea1c7-7672-4b86-9332-66bbaee88cdf": {
+   "proposed": "2026-12-18T05:26:23.557000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "The Serbian Empire"
+   ],
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "The Serbian Empire"
+    },
+    {
+     "player": "Dillon Brooks",
+     "from": "The Serbian Empire",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Pascal Siakam",
+     "from": "The Serbian Empire",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": -0.224,
+    "The Serbian Empire": 0.245
+   },
+   "rated_on": "2026-12-18"
   }
  },
  "outcomes": {
@@ -9583,6 +9620,11 @@
    "outcome": "declined",
    "by": "Stairway to Devin",
    "date": "2026-12-18T01:27:56.070000+00:00"
+  },
+  "ba835b32-cbd0-4019-8798-c71bdaddc626": {
+   "outcome": "declined",
+   "by": "OnlyFranz",
+   "date": "2026-12-18T05:26:04.303000+00:00"
   }
  },
  "synced_periods": [
@@ -9645,7 +9687,8 @@
   56,
   57,
   58,
-  59
+  59,
+  60
  ],
- "last_sync": "2026-12-18T03:40:51.700508+00:00"
+ "last_sync": "2026-12-18T10:16:07.046255+00:00"
 }

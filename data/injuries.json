@@ -1,7 +1,27 @@
 {
- "updated_utc": "2026-12-18T16:25:46.506396+00:00",
+ "updated_utc": "2026-12-18T20:42:09.215097+00:00",
  "today_et": "2026-12-18",
  "players": [
+  {
+   "name": "Alex Sarr",
+   "nba_team": "WSH",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-18",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
+   "note_date": "2026-12-18",
+   "fantasy_team": "Gets On Base",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 12.5,
+    "REB": 6.7,
+    "AST": 2.0
+   }
+  },
   {
    "name": "Baylor Scheierman",
    "nba_team": "BOS",
@@ -19,37 +39,17 @@
    "per_game": null
   },
   {
-   "name": "Bones Hyland",
-   "nba_team": "MIN",
+   "name": "Caris LeVert",
+   "nba_team": "MIL",
    "pos": "G",
    "status": "Day-To-Day",
-   "injury": "Lower Leg",
+   "injury": "Knee",
    "return_date": "2026-12-18",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-   "note_date": "2026-12-17",
-   "fantasy_team": "HE IS HIM ( G.O.A.T)",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 11.3,
-    "REB": 2.1,
-    "AST": 3.1
-   }
-  },
-  {
-   "name": "Bryce McGowens",
-   "nba_team": "NO",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "McGowens (illness) is questionable for Friday's game against the Kings.",
-   "note_date": "2026-12-17",
+   "note": "LeVert (left knee soreness) is questionable for Friday's game against Phoenix.",
+   "note_date": "2026-12-18",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -75,6 +75,26 @@
    }
   },
   {
+   "name": "Davion Mitchell",
+   "nba_team": "MIA",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Hamstring",
+   "return_date": "2026-12-18",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+   "note_date": "2026-12-18",
+   "fantasy_team": "HE IS HIM ( G.O.A.T)",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 13.2,
+    "REB": 2.5,
+    "AST": 7.8
+   }
+  },
+  {
    "name": "De'Anthony Melton",
    "nba_team": "GS",
    "pos": "G",
@@ -92,26 +112,6 @@
     "PTS": 10.8,
     "REB": 3.5,
     "AST": 2.9
-   }
-  },
-  {
-   "name": "Draymond Green",
-   "nba_team": "GS",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Abdomen",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-   "note_date": "2026-12-17",
-   "fantasy_team": "Derrick White Girl Wasted",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 6.0,
-    "REB": 5.2,
-    "AST": 5.8
    }
   },
   {
@@ -167,58 +167,6 @@
    "per_game": null
   },
   {
-   "name": "Javonte Green",
-   "nba_team": "DET",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Groin",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
-   "note_date": "2026-12-17",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Jonathan Kuminga",
-   "nba_team": "MIN",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Right Ankle",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
-   "note_date": "2026-12-17",
-   "fantasy_team": "Giddey up Horsey",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 14.5,
-    "REB": 5.7,
-    "AST": 2.6
-   }
-  },
-  {
-   "name": "Kyle Kuzma",
-   "nba_team": "MIL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Groin",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
-   "note_date": "2026-12-17",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Luka Doncic",
    "nba_team": "LAL",
    "pos": "G",
@@ -255,22 +203,6 @@
    "per_game": null
   },
   {
-   "name": "Nate Ament",
-   "nba_team": "MIL",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
-   "note_date": "2026-12-17",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Noa Essengue",
    "nba_team": "CHI",
    "pos": "F",
@@ -281,22 +213,6 @@
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Essengue (neck) is probable to play Friday against the Spurs.",
-   "note_date": "2026-12-17",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Paul Reed",
-   "nba_team": "DET",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Ankle",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
    "note_date": "2026-12-17",
    "fantasy_team": null,
    "on_ir": false,
@@ -375,22 +291,6 @@
    "per_game": null
   },
   {
-   "name": "Terrence Shannon Jr.",
-   "nba_team": "MIN",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Wrist",
-   "return_date": "2026-12-18",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
-   "note_date": "2026-12-17",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Tyler Herro",
    "nba_team": "MIL",
    "pos": "G",
@@ -408,6 +308,26 @@
     "PTS": 21.5,
     "REB": 4.4,
     "AST": 4.6
+   }
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "nba_team": "ORL",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-18",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+   "note_date": "2026-12-18",
+   "fantasy_team": "The Real OG",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 11.3,
+    "REB": 8.0,
+    "AST": 1.6
    }
   },
   {
@@ -699,6 +619,42 @@
    }
   },
   {
+   "name": "Andrew Wiggins",
+   "nba_team": "MIA",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Personal",
+   "return_date": "2026-12-20",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Wiggins (personal) is out for Friday's game against the Clippers.",
+   "note_date": "2026-12-18",
+   "fantasy_team": "Gets On Base",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 11.1,
+    "REB": 3.5,
+    "AST": 1.9
+   }
+  },
+  {
+   "name": "Bryce McGowens",
+   "nba_team": "NO",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-20",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "McGowens (illness) is out for Friday's game against the Kings.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Collin Gillespie",
    "nba_team": "PHX",
    "pos": "G",
@@ -716,6 +672,26 @@
     "PTS": 11.0,
     "REB": 3.5,
     "AST": 4.1
+   }
+  },
+  {
+   "name": "Draymond Green",
+   "nba_team": "GS",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Abdomen",
+   "return_date": "2026-12-20",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+   "note_date": "2026-12-18",
+   "fantasy_team": "Derrick White Girl Wasted",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 6.0,
+    "REB": 5.2,
+    "AST": 5.8
    }
   },
   {
@@ -737,6 +713,22 @@
     "REB": 5.0,
     "AST": 3.5
    }
+  },
+  {
+   "name": "Javonte Green",
+   "nba_team": "DET",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Groin",
+   "return_date": "2026-12-20",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Johnny Furphy",
@@ -807,6 +799,38 @@
    "per_game": null
   },
   {
+   "name": "Nate Ament",
+   "nba_team": "MIL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-20",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Ament (back) is listed as out for Friday's game against the Suns.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Paul Reed",
+   "nba_team": "DET",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Ankle",
+   "return_date": "2026-12-20",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Reed (ankle) has been ruled out for Friday's game against the Cavaliers.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Scottie Barnes",
    "nba_team": "TOR",
    "pos": "F",
@@ -824,26 +848,6 @@
     "PTS": 24.1,
     "REB": 7.2,
     "AST": 5.7
-   }
-  },
-  {
-   "name": "Tyrese Haliburton",
-   "nba_team": "IND",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Left Leg",
-   "return_date": "2026-12-20",
-   "days_out": 2,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-   "note_date": "2026-12-18",
-   "fantasy_team": "Al-Shaida",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 19.4,
-    "REB": 3.6,
-    "AST": 9.2
    }
   },
   {
@@ -981,6 +985,22 @@
    "games_missed": 1,
    "timeframe": "1 week",
    "note": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+   "note_date": "2026-12-18",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Terrence Shannon Jr.",
+   "nba_team": "MIN",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Wrist",
+   "return_date": "2026-12-21",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
    "note_date": "2026-12-18",
    "fantasy_team": null,
    "on_ir": false,
@@ -1481,6 +1501,26 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "nba_team": "IND",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Leg",
+   "return_date": "2027-01-02",
+   "days_out": 15,
+   "games_missed": 7,
+   "timeframe": "2-4 weeks",
+   "note": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN.",
+   "note_date": "2026-12-18",
+   "fantasy_team": "Al-Shaida",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 19.4,
+    "REB": 3.6,
+    "AST": 9.2
+   }
   },
   {
    "name": "Donte DiVincenzo",

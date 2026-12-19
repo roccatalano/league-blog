@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-12-19T05:33:40.427225+00:00",
+ "updated_utc": "2026-12-19T11:23:34.678886+00:00",
  "offers": [
+  {
+   "id": "344707c4-e602-4b10-b627-6c272e3e9888",
+   "proposed": "2026-12-19T09:17:00.213000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.153,
+   "receiver_gain": -0.154
+  },
   {
    "id": "24500391-f61f-42a3-ba5a-ba0707747934",
    "proposed": "2026-12-19T01:52:34.938000+00:00",
@@ -335,7 +360,7 @@
     "Gets On Base",
     "Viva La Raza!"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Naz Reid",
@@ -8451,7 +8476,7 @@
   {
    "team": "Gets On Base",
    "sent": 58,
-   "received": 90,
+   "received": 91,
    "rated_sent": 42,
    "sent_accepted": 1,
    "sent_declined": 11,
@@ -8896,12 +8921,12 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 76,
+   "sent": 77,
    "received": 19,
-   "rated_sent": 57,
+   "rated_sent": 58,
    "sent_accepted": 2,
    "sent_declined": 0,
-   "generosity": -0.184,
+   "generosity": -0.183,
    "self_gain": 0.189,
    "best_sent": {
     "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19T05:33:50.657166+00:00",
+ "updated_utc": "2026-12-19T11:23:42.790001+00:00",
  "today_et": "2026-12-19",
  "players": [
   {
@@ -843,7 +843,7 @@
    "note": "Barnes (knee) is out for Friday's game against the Warriors.",
    "note_date": "2026-12-19",
    "fantasy_team": "Al-Shaida",
-   "on_ir": true,
+   "on_ir": false,
    "per_game": {
     "PTS": 24.1,
     "REB": 7.2,
@@ -1695,7 +1695,7 @@
    "note": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
    "note_date": "2026-12-19",
    "fantasy_team": "Al-Shaida",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "PTS": 19.4,
     "REB": 3.6,

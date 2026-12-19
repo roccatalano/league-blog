@@ -8315,7 +8315,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.146,
     "Viva La Raza!": 0.181
@@ -8691,6 +8691,33 @@
    "rating": {
     "Gets On Base": -0.391,
     "The Real OG": 0.403
+   },
+   "rated_on": "2026-12-19"
+  },
+  "344707c4-e602-4b10-b627-6c272e3e9888": {
+   "proposed": "2026-12-19T09:17:00.213000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.154,
+    "Viva La Raza!": 0.153
    },
    "rated_on": "2026-12-19"
   }
@@ -9883,7 +9910,8 @@
   57,
   58,
   59,
-  60
+  60,
+  61
  ],
- "last_sync": "2026-12-19T05:33:39.817700+00:00"
+ "last_sync": "2026-12-19T11:23:34.260025+00:00"
 }

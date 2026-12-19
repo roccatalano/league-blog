@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-12-19T00:03:32.911218+00:00",
+ "updated_utc": "2026-12-19T05:33:40.427225+00:00",
  "offers": [
+  {
+   "id": "24500391-f61f-42a3-ba5a-ba0707747934",
+   "proposed": "2026-12-19T01:52:34.938000+00:00",
+   "sender": "Gets On Base",
+   "receiver": "The Real OG",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": -0.391,
+   "receiver_gain": 0.403
+  },
   {
    "id": "4c09c8b4-d68b-4a33-ac6f-bacc0d82f44b",
    "proposed": "2026-12-18T23:31:35.316000+00:00",
@@ -8425,13 +8450,13 @@
   },
   {
    "team": "Gets On Base",
-   "sent": 57,
+   "sent": 58,
    "received": 90,
-   "rated_sent": 41,
+   "rated_sent": 42,
    "sent_accepted": 1,
    "sent_declined": 11,
-   "generosity": 0.001,
-   "self_gain": -0.007,
+   "generosity": 0.011,
+   "self_gain": -0.016,
    "best_sent": {
     "id": "7c46f96c-2717-400f-a743-8cfb3ec01b49",
     "receiver": "HE IS HIM ( G.O.A.T)",
@@ -8930,7 +8955,7 @@
   {
    "team": "The Real OG",
    "sent": 4,
-   "received": 9,
+   "received": 10,
    "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,

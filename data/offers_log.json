@@ -8666,6 +8666,33 @@
     "Giddey up Horsey": 0.353
    },
    "rated_on": "2026-12-19"
+  },
+  "24500391-f61f-42a3-ba5a-ba0707747934": {
+   "proposed": "2026-12-19T01:52:34.938000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.391,
+    "The Real OG": 0.403
+   },
+   "rated_on": "2026-12-19"
   }
  },
  "outcomes": {
@@ -9858,5 +9885,5 @@
   59,
   60
  ],
- "last_sync": "2026-12-19T00:03:32.494831+00:00"
+ "last_sync": "2026-12-19T05:33:39.817700+00:00"
 }

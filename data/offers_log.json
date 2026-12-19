@@ -8747,6 +8747,38 @@
     "mr charloooooo": 0.391
    },
    "rated_on": "2026-12-19"
+  },
+  "49216c5c-bf48-4ff3-aa4b-737f86fc3bdc": {
+   "proposed": "2026-12-19T21:29:46.848000+00:00",
+   "proposed_by": "Stairway to Devin",
+   "teams": [
+    "Gets On Base",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Neemias Queta",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.113,
+    "Stairway to Devin": 0.224
+   },
+   "rated_on": "2026-12-19"
   }
  },
  "outcomes": {
@@ -9879,6 +9911,11 @@
    "outcome": "declined",
    "by": "Popoviched",
    "date": "2026-12-19T15:42:41.625000+00:00"
+  },
+  "1cb66f91-16ea-42ce-a431-973486ffe45a": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-19T20:34:26.089000+00:00"
   }
  },
  "synced_periods": [
@@ -9945,5 +9982,5 @@
   60,
   61
  ],
- "last_sync": "2026-12-19T19:38:51.812740+00:00"
+ "last_sync": "2026-12-19T22:43:27.818132+00:00"
 }

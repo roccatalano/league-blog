@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-12-19T11:23:34.678886+00:00",
+ "updated_utc": "2026-12-19T15:59:25.003539+00:00",
  "offers": [
+  {
+   "id": "59f0685a-0f4c-40c4-95d0-82822e61c40f",
+   "proposed": "2026-12-19T14:50:02.436000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.391,
+   "receiver_gain": -0.444
+  },
   {
    "id": "344707c4-e602-4b10-b627-6c272e3e9888",
    "proposed": "2026-12-19T09:17:00.213000+00:00",
@@ -260,7 +285,7 @@
     "Gets On Base",
     "mr charloooooo"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Jaxson Hayes",
@@ -8476,7 +8501,7 @@
   {
    "team": "Gets On Base",
    "sent": 58,
-   "received": 91,
+   "received": 92,
    "rated_sent": 42,
    "sent_accepted": 1,
    "sent_declined": 11,
@@ -8779,14 +8804,72 @@
    }
   },
   {
+   "team": "OnlyFranz",
+   "sent": 9,
+   "received": 7,
+   "rated_sent": 9,
+   "sent_accepted": 0,
+   "sent_declined": 0,
+   "generosity": -0.145,
+   "self_gain": 0.166,
+   "best_sent": {
+    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
+    "receiver": "The Serbian Empire",
+    "receiver_gain": 0.245,
+    "sender_gain": -0.224,
+    "moves": [
+     {
+      "player": "Zach LaVine",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Dillon Brooks",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     },
+     {
+      "player": "Pascal Siakam",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "13420b1a-1596-472d-9213-6b525bc29998",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.566,
+    "sender_gain": 0.345,
+    "moves": [
+     {
+      "player": "Brayden Burries",
+      "from": "OnlyFranz",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "LaMelo Ball",
+      "from": "Gets On Base",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
    "team": "mr charloooooo",
-   "sent": 24,
+   "sent": 25,
    "received": 12,
-   "rated_sent": 22,
+   "rated_sent": 23,
    "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": -0.134,
-   "self_gain": 0.139,
+   "generosity": -0.147,
+   "self_gain": 0.15,
    "best_sent": {
     "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
     "receiver": "Gets On Base",
@@ -8856,64 +8939,6 @@
       "player": "LaMelo Ball",
       "from": "Gets On Base",
       "to": "mr charloooooo"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
-   "team": "OnlyFranz",
-   "sent": 9,
-   "received": 7,
-   "rated_sent": 9,
-   "sent_accepted": 0,
-   "sent_declined": 0,
-   "generosity": -0.145,
-   "self_gain": 0.166,
-   "best_sent": {
-    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
-    "receiver": "The Serbian Empire",
-    "receiver_gain": 0.245,
-    "sender_gain": -0.224,
-    "moves": [
-     {
-      "player": "Zach LaVine",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Nickeil Alexander-Walker",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Dillon Brooks",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     },
-     {
-      "player": "Pascal Siakam",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "13420b1a-1596-472d-9213-6b525bc29998",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.566,
-    "sender_gain": 0.345,
-    "moves": [
-     {
-      "player": "Brayden Burries",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "LaMelo Ball",
-      "from": "Gets On Base",
-      "to": "OnlyFranz"
      }
     ],
     "outcome": "cancelled/expired"
@@ -9176,5 +9201,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 198
+ "lost_before_logging": 199
 }

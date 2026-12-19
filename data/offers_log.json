@@ -8369,7 +8369,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.408,
     "mr charloooooo": 0.38
@@ -8718,6 +8718,33 @@
    "rating": {
     "Gets On Base": -0.154,
     "Viva La Raza!": 0.153
+   },
+   "rated_on": "2026-12-19"
+  },
+  "59f0685a-0f4c-40c4-95d0-82822e61c40f": {
+   "proposed": "2026-12-19T14:50:02.436000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.444,
+    "mr charloooooo": 0.391
    },
    "rated_on": "2026-12-19"
   }
@@ -9847,6 +9874,11 @@
    "outcome": "declined",
    "by": "Torta Pounders",
    "date": "2026-12-18T21:56:53.368000+00:00"
+  },
+  "0653b9ca-59c7-4fc6-8571-c59cf5f37913": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-19T15:42:41.625000+00:00"
   }
  },
  "synced_periods": [
@@ -9913,5 +9945,5 @@
   60,
   61
  ],
- "last_sync": "2026-12-19T11:23:34.260025+00:00"
+ "last_sync": "2026-12-19T15:59:24.518707+00:00"
 }

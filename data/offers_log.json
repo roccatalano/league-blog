@@ -8634,6 +8634,38 @@
     "HE IS HIM ( G.O.A.T)": 0.141
    },
    "rated_on": "2026-12-18"
+  },
+  "4c09c8b4-d68b-4a33-ac6f-bacc0d82f44b": {
+   "proposed": "2026-12-18T23:31:35.316000+00:00",
+   "proposed_by": "Giddey up Horsey",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Jusuf Nurkic",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jeremiah Fears",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.404,
+    "Giddey up Horsey": 0.353
+   },
+   "rated_on": "2026-12-19"
   }
  },
  "outcomes": {
@@ -9741,6 +9773,26 @@
    "outcome": "declined",
    "by": "OnlyFranz",
    "date": "2026-12-18T05:26:04.303000+00:00"
+  },
+  "4f78f409-000d-4870-8046-b9f5d1f85239": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-12-18T21:56:33.305000+00:00"
+  },
+  "0af74741-9dfb-4816-a617-3e3ca3b12d01": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-12-18T21:56:24.479000+00:00"
+  },
+  "a7d987e0-1464-42a1-a5fc-b864a821592f": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-12-18T21:56:58.663000+00:00"
+  },
+  "8ee9989a-068d-4b26-a2bf-4ef2b05f88c0": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-12-18T21:56:53.368000+00:00"
   }
  },
  "synced_periods": [
@@ -9806,5 +9858,5 @@
   59,
   60
  ],
- "last_sync": "2026-12-18T20:41:59.227532+00:00"
+ "last_sync": "2026-12-19T00:03:32.494831+00:00"
 }

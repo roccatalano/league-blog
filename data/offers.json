@@ -1,6 +1,36 @@
 {
- "updated_utc": "2026-12-18T20:41:59.625536+00:00",
+ "updated_utc": "2026-12-19T00:03:32.911218+00:00",
  "offers": [
+  {
+   "id": "4c09c8b4-d68b-4a33-ac6f-bacc0d82f44b",
+   "proposed": "2026-12-18T23:31:35.316000+00:00",
+   "sender": "Giddey up Horsey",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Jusuf Nurkic",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jeremiah Fears",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    }
+   ],
+   "sender_gain": 0.353,
+   "receiver_gain": -0.404
+  },
   {
    "id": "8be0ac15-9161-4ff6-a743-bb2b79c17d39",
    "proposed": "2026-12-18T13:41:50.884000+00:00",
@@ -8396,7 +8426,7 @@
   {
    "team": "Gets On Base",
    "sent": 57,
-   "received": 89,
+   "received": 90,
    "rated_sent": 41,
    "sent_accepted": 1,
    "sent_declined": 11,
@@ -8957,13 +8987,13 @@
   },
   {
    "team": "Giddey up Horsey",
-   "sent": 2,
+   "sent": 3,
    "received": 19,
-   "rated_sent": 2,
+   "rated_sent": 3,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.312,
-   "self_gain": 0.442,
+   "generosity": -0.343,
+   "self_gain": 0.412,
    "best_sent": {
     "id": "4ab325fc-7ef7-4d93-b763-8696421db773",
     "receiver": "Gets On Base",
@@ -8989,28 +9019,28 @@
     "outcome": "expired"
    },
    "worst_sent": {
-    "id": "cd1f55f1-2fab-4243-af2e-70434096a404",
+    "id": "4c09c8b4-d68b-4a33-ac6f-bacc0d82f44b",
     "receiver": "Gets On Base",
-    "receiver_gain": -0.317,
-    "sender_gain": 0.444,
+    "receiver_gain": -0.404,
+    "sender_gain": 0.353,
     "moves": [
+     {
+      "player": "Jusuf Nurkic",
+      "from": "Giddey up Horsey",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Jeremiah Fears",
+      "from": "Giddey up Horsey",
+      "to": "Gets On Base"
+     },
      {
       "player": "Anthony Davis",
       "from": "Gets On Base",
       "to": "Giddey up Horsey"
-     },
-     {
-      "player": "Josh Giddey",
-      "from": "Giddey up Horsey",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Zach Edey",
-      "from": "Giddey up Horsey",
-      "to": "Gets On Base"
      }
     ],
-    "outcome": "cancelled/expired"
+    "outcome": "pending"
    }
   },
   {
@@ -9096,5 +9126,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 194
+ "lost_before_logging": 198
 }

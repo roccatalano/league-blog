@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20T07:30:43.316123+00:00",
+ "updated_utc": "2026-12-20T14:00:36.428412+00:00",
  "today_et": "2026-12-20",
  "players": [
   {
@@ -330,13 +330,9 @@
    "timeframe": "Days",
    "note": "Shead is questionable to play Saturday against the Rockets due to an illness.",
    "note_date": "2026-12-19",
-   "fantasy_team": "Derrick White Girl Wasted",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 7.5,
-    "REB": 1.8,
-    "AST": 5.8
-   }
+   "per_game": null
   },
   {
    "name": "Jamison Battle",
@@ -639,7 +635,7 @@
    "note": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
    "note_date": "2026-12-19",
    "fantasy_team": "The Serbian Empire",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "PTS": 11.0,
     "REB": 3.5,
@@ -806,13 +802,9 @@
    "timeframe": "Days",
    "note": "Shamet won't play Friday against the Wizards due to a right calf injury.",
    "note_date": "2026-12-19",
-   "fantasy_team": "Viva La Raza!",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 10.4,
-    "REB": 2.1,
-    "AST": 1.6
-   }
+   "per_game": null
   },
   {
    "name": "Luka Doncic",

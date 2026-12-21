@@ -1,6 +1,111 @@
 {
- "updated_utc": "2026-12-21T16:31:50.581621+00:00",
+ "updated_utc": "2026-12-21T23:24:16.190730+00:00",
  "offers": [
+  {
+   "id": "fed6f6fa-950a-4910-9e4d-1800fde6b1b9",
+   "proposed": "2026-12-21T22:25:12.326000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "The Real OG",
+   "teams": [
+    "The Real OG",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Paolo Banchero",
+     "from": "The Real OG",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.008,
+   "receiver_gain": -0.025
+  },
+  {
+   "id": "8c16e14c-c526-4d72-bdfd-92b0be656cbb",
+   "proposed": "2026-12-21T22:01:14.791000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Cameron Johnson",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.006,
+   "receiver_gain": -0.092
+  },
+  {
+   "id": "6f11f944-100b-46e7-88ca-2b24345adf49",
+   "proposed": "2026-12-21T21:29:01.591000+00:00",
+   "sender": "Stairway to Devin",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Stairway to Devin"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Neemias Queta",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "sender_gain": 0.216,
+   "receiver_gain": -0.108
+  },
   {
    "id": "e22f597d-08e2-48b3-807b-e3e226952bcb",
    "proposed": "2026-12-21T11:10:40.361000+00:00",
@@ -461,7 +566,7 @@
     "Gets On Base",
     "Stairway to Devin"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Kyrie Irving",
@@ -8982,7 +9087,7 @@
   {
    "team": "Gets On Base",
    "sent": 61,
-   "received": 96,
+   "received": 97,
    "rated_sent": 45,
    "sent_accepted": 1,
    "sent_declined": 12,
@@ -9175,13 +9280,13 @@
   },
   {
    "team": "Stairway to Devin",
-   "sent": 12,
+   "sent": 13,
    "received": 12,
-   "rated_sent": 12,
+   "rated_sent": 13,
    "sent_accepted": 1,
    "sent_declined": 0,
-   "generosity": -0.096,
-   "self_gain": 0.101,
+   "generosity": -0.097,
+   "self_gain": 0.11,
    "best_sent": {
     "id": "63db7d73-8f14-498c-88af-c3a4b76959d5",
     "receiver": "Giddey up Horsey",
@@ -9286,13 +9391,13 @@
   },
   {
    "team": "mr charloooooo",
-   "sent": 27,
+   "sent": 29,
    "received": 14,
-   "rated_sent": 25,
+   "rated_sent": 27,
    "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": -0.142,
-   "self_gain": 0.145,
+   "generosity": -0.136,
+   "self_gain": 0.135,
    "best_sent": {
     "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
     "receiver": "Gets On Base",
@@ -9370,7 +9475,7 @@
   {
    "team": "OnlyFranz",
    "sent": 9,
-   "received": 7,
+   "received": 8,
    "rated_sent": 9,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -9496,7 +9601,7 @@
   {
    "team": "The Real OG",
    "sent": 4,
-   "received": 12,
+   "received": 13,
    "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -9697,5 +9802,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 213
+ "lost_before_logging": 214
 }

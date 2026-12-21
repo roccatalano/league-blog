@@ -8773,7 +8773,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.113,
     "Stairway to Devin": 0.224
@@ -9255,6 +9255,117 @@
    "rating": {
     "Derrick White Girl Wasted": 0.153,
     "Viva La Raza!": -0.042
+   },
+   "rated_on": "2026-12-21"
+  },
+  "8c16e14c-c526-4d72-bdfd-92b0be656cbb": {
+   "proposed": "2026-12-21T22:01:14.791000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "OnlyFranz",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Cameron Johnson",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": -0.092,
+    "mr charloooooo": 0.006
+   },
+   "rated_on": "2026-12-21"
+  },
+  "fed6f6fa-950a-4910-9e4d-1800fde6b1b9": {
+   "proposed": "2026-12-21T22:25:12.326000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "The Real OG",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Paolo Banchero",
+     "from": "The Real OG",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "The Real OG": -0.025,
+    "mr charloooooo": 0.008
+   },
+   "rated_on": "2026-12-21"
+  },
+  "6f11f944-100b-46e7-88ca-2b24345adf49": {
+   "proposed": "2026-12-21T21:29:01.591000+00:00",
+   "proposed_by": "Stairway to Devin",
+   "teams": [
+    "Gets On Base",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Neemias Queta",
+     "from": "Stairway to Devin",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.108,
+    "Stairway to Devin": 0.216
    },
    "rated_on": "2026-12-21"
   }
@@ -10464,6 +10575,11 @@
    "outcome": "declined",
    "by": "Giddey up Horsey",
    "date": "2026-12-21T12:30:03.909000+00:00"
+  },
+  "32488d93-2775-42fc-a89c-3e054838f2a3": {
+   "outcome": "declined",
+   "by": "The Real OG",
+   "date": "2026-12-21T21:39:49.012000+00:00"
   }
  },
  "synced_periods": [
@@ -10532,5 +10648,5 @@
   62,
   63
  ],
- "last_sync": "2026-12-21T16:31:50.140058+00:00"
+ "last_sync": "2026-12-21T23:24:15.722407+00:00"
 }

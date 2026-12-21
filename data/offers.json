@@ -1,6 +1,201 @@
 {
- "updated_utc": "2026-12-21T06:46:11.781629+00:00",
+ "updated_utc": "2026-12-21T16:31:50.581621+00:00",
  "offers": [
+  {
+   "id": "e22f597d-08e2-48b3-807b-e3e226952bcb",
+   "proposed": "2026-12-21T11:10:40.361000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Matas Buzelis",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Maxime Raynaud",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Domantas Sabonis",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Rudy Gobert",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": -0.042,
+   "receiver_gain": 0.153
+  },
+  {
+   "id": "64f7feb8-0062-4ed6-9e17-c62893f26fca",
+   "proposed": "2026-12-21T10:53:26.852000+00:00",
+   "sender": "Derrick White Girl Wasted",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Gets On Base"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "sender_gain": 0.094,
+   "receiver_gain": -0.068
+  },
+  {
+   "id": "e6bcde68-c333-4280-9324-cfa80d63c858",
+   "proposed": "2026-12-21T10:42:54.450000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Stairway to Devin",
+   "teams": [
+    "Stairway to Devin",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "sender_gain": 0.204,
+   "receiver_gain": -0.165
+  },
+  {
+   "id": "15a7c6f0-91fa-4f0d-ac99-75da31122668",
+   "proposed": "2026-12-21T10:42:50.258000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Giddey up Horsey",
+   "teams": [
+    "Giddey up Horsey",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Deni Avdija",
+     "from": "Giddey up Horsey",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": -0.027,
+   "receiver_gain": -0.003
+  },
+  {
+   "id": "658346b7-9c95-4c64-b5c6-2f7d7aed06b5",
+   "proposed": "2026-12-21T07:12:23.236000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "De'Aaron Fox",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Domantas Sabonis",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.013,
+   "receiver_gain": -0.027
+  },
+  {
+   "id": "821cec0b-3aee-4504-835c-d48f8f684afa",
+   "proposed": "2026-12-21T07:04:58.387000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "De'Aaron Fox",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Domantas Sabonis",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.013,
+   "receiver_gain": -0.027
+  },
   {
    "id": "85167daf-76d0-457b-a574-80eec7766d6f",
    "proposed": "2026-12-21T06:29:53.080000+00:00",
@@ -8787,7 +8982,7 @@
   {
    "team": "Gets On Base",
    "sent": 61,
-   "received": 95,
+   "received": 96,
    "rated_sent": 45,
    "sent_accepted": 1,
    "sent_declined": 12,
@@ -8854,13 +9049,13 @@
   },
   {
    "team": "Derrick White Girl Wasted",
-   "sent": 39,
-   "received": 6,
-   "rated_sent": 33,
+   "sent": 40,
+   "received": 9,
+   "rated_sent": 34,
    "sent_accepted": 4,
    "sent_declined": 0,
-   "generosity": -0.024,
-   "self_gain": 0.029,
+   "generosity": -0.025,
+   "self_gain": 0.031,
    "best_sent": {
     "id": "81d2c045-e0d8-46be-90c2-6c945778fedf",
     "receiver": "Giddey up Horsey",
@@ -8981,7 +9176,7 @@
   {
    "team": "Stairway to Devin",
    "sent": 12,
-   "received": 11,
+   "received": 12,
    "rated_sent": 12,
    "sent_accepted": 1,
    "sent_declined": 0,
@@ -9090,72 +9285,14 @@
    }
   },
   {
-   "team": "OnlyFranz",
-   "sent": 9,
-   "received": 7,
-   "rated_sent": 9,
-   "sent_accepted": 0,
-   "sent_declined": 0,
-   "generosity": -0.145,
-   "self_gain": 0.166,
-   "best_sent": {
-    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
-    "receiver": "The Serbian Empire",
-    "receiver_gain": 0.245,
-    "sender_gain": -0.224,
-    "moves": [
-     {
-      "player": "Zach LaVine",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Nickeil Alexander-Walker",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Dillon Brooks",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     },
-     {
-      "player": "Pascal Siakam",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "13420b1a-1596-472d-9213-6b525bc29998",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.566,
-    "sender_gain": 0.345,
-    "moves": [
-     {
-      "player": "Brayden Burries",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "LaMelo Ball",
-      "from": "Gets On Base",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
    "team": "mr charloooooo",
-   "sent": 25,
+   "sent": 27,
    "received": 14,
-   "rated_sent": 23,
+   "rated_sent": 25,
    "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": -0.147,
-   "self_gain": 0.15,
+   "generosity": -0.142,
+   "self_gain": 0.145,
    "best_sent": {
     "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
     "receiver": "Gets On Base",
@@ -9231,37 +9368,105 @@
    }
   },
   {
-   "team": "Viva La Raza!",
-   "sent": 78,
-   "received": 19,
-   "rated_sent": 59,
-   "sent_accepted": 2,
+   "team": "OnlyFranz",
+   "sent": 9,
+   "received": 7,
+   "rated_sent": 9,
+   "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.181,
-   "self_gain": 0.19,
+   "generosity": -0.145,
+   "self_gain": 0.166,
    "best_sent": {
-    "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
-    "receiver": "Gets On Base",
-    "receiver_gain": 0.1,
-    "sender_gain": -0.637,
+    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
+    "receiver": "The Serbian Empire",
+    "receiver_gain": 0.245,
+    "sender_gain": -0.224,
     "moves": [
      {
-      "player": "Tristan da Silva",
-      "from": "Viva La Raza!",
+      "player": "Zach LaVine",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Dillon Brooks",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     },
+     {
+      "player": "Pascal Siakam",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "13420b1a-1596-472d-9213-6b525bc29998",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.566,
+    "sender_gain": 0.345,
+    "moves": [
+     {
+      "player": "Brayden Burries",
+      "from": "OnlyFranz",
       "to": "Gets On Base"
      },
      {
-      "player": "Jamal Murray",
-      "from": "Viva La Raza!",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Giannis Antetokounmpo",
+      "player": "LaMelo Ball",
       "from": "Gets On Base",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
+   "team": "Viva La Raza!",
+   "sent": 81,
+   "received": 19,
+   "rated_sent": 62,
+   "sent_accepted": 2,
+   "sent_declined": 0,
+   "generosity": -0.171,
+   "self_gain": 0.181,
+   "best_sent": {
+    "id": "e22f597d-08e2-48b3-807b-e3e226952bcb",
+    "receiver": "Derrick White Girl Wasted",
+    "receiver_gain": 0.153,
+    "sender_gain": -0.042,
+    "moves": [
+     {
+      "player": "Naz Reid",
+      "from": "Viva La Raza!",
+      "to": "Derrick White Girl Wasted"
+     },
+     {
+      "player": "Matas Buzelis",
+      "from": "Viva La Raza!",
+      "to": "Derrick White Girl Wasted"
+     },
+     {
+      "player": "Maxime Raynaud",
+      "from": "Viva La Raza!",
+      "to": "Derrick White Girl Wasted"
+     },
+     {
+      "player": "Domantas Sabonis",
+      "from": "Derrick White Girl Wasted",
+      "to": "Viva La Raza!"
+     },
+     {
+      "player": "Rudy Gobert",
+      "from": "Derrick White Girl Wasted",
       "to": "Viva La Raza!"
      }
     ],
-    "outcome": "accepted"
+    "outcome": "cancelled/expired"
    },
    "worst_sent": {
     "id": "eb74ff2c-d2b8-4266-a788-e3b960d9011e",
@@ -9349,7 +9554,7 @@
   {
    "team": "Giddey up Horsey",
    "sent": 5,
-   "received": 19,
+   "received": 20,
    "rated_sent": 5,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -9492,5 +9697,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 208
+ "lost_before_logging": 213
 }

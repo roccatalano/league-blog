@@ -9050,6 +9050,213 @@
     "Viva La Raza!": 0.272
    },
    "rated_on": "2026-12-21"
+  },
+  "64f7feb8-0062-4ed6-9e17-c62893f26fca": {
+   "proposed": "2026-12-21T10:53:26.852000+00:00",
+   "proposed_by": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Gets On Base"
+   ],
+   "moves": [
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Derrick White Girl Wasted": 0.094,
+    "Gets On Base": -0.068
+   },
+   "rated_on": "2026-12-21"
+  },
+  "821cec0b-3aee-4504-835c-d48f8f684afa": {
+   "proposed": "2026-12-21T07:04:58.387000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "De'Aaron Fox",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Domantas Sabonis",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": -0.027,
+    "Viva La Raza!": 0.013
+   },
+   "rated_on": "2026-12-21"
+  },
+  "658346b7-9c95-4c64-b5c6-2f7d7aed06b5": {
+   "proposed": "2026-12-21T07:12:23.236000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "De'Aaron Fox",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Domantas Sabonis",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": -0.027,
+    "Viva La Raza!": 0.013
+   },
+   "rated_on": "2026-12-21"
+  },
+  "e6bcde68-c333-4280-9324-cfa80d63c858": {
+   "proposed": "2026-12-21T10:42:54.450000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Stairway to Devin",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jaden McDaniels",
+     "from": "Stairway to Devin",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Brandon Ingram",
+     "from": "mr charloooooo",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Stairway to Devin": -0.165,
+    "mr charloooooo": 0.204
+   },
+   "rated_on": "2026-12-21"
+  },
+  "15a7c6f0-91fa-4f0d-ac99-75da31122668": {
+   "proposed": "2026-12-21T10:42:50.258000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Giddey up Horsey",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Deni Avdija",
+     "from": "Giddey up Horsey",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Giddey up Horsey": -0.003,
+    "mr charloooooo": -0.027
+   },
+   "rated_on": "2026-12-21"
+  },
+  "e22f597d-08e2-48b3-807b-e3e226952bcb": {
+   "proposed": "2026-12-21T11:10:40.361000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Naz Reid",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Matas Buzelis",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Maxime Raynaud",
+     "from": "Viva La Raza!",
+     "to": "Derrick White Girl Wasted"
+    },
+    {
+     "player": "Domantas Sabonis",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Rudy Gobert",
+     "from": "Derrick White Girl Wasted",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": 0.153,
+    "Viva La Raza!": -0.042
+   },
+   "rated_on": "2026-12-21"
   }
  },
  "outcomes": {
@@ -10232,6 +10439,31 @@
    "outcome": "declined",
    "by": "The haliban",
    "date": "2026-12-21T01:54:21.742000+00:00"
+  },
+  "f03da214-2b0a-4f5d-855b-64467ac5ac8f": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-21T10:47:50.343000+00:00"
+  },
+  "e8af9435-a80a-436f-b19e-7d10a3b11695": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-21T10:41:36.466000+00:00"
+  },
+  "98d7061f-276f-4a37-9fc9-aa9cf88eb7f0": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-21T10:49:43.372000+00:00"
+  },
+  "405a2994-e5f6-47f5-8517-d7a6d76b5326": {
+   "outcome": "declined",
+   "by": "Popoviched",
+   "date": "2026-12-21T13:14:56.091000+00:00"
+  },
+  "9c286b1c-68b6-42df-a7df-559335b4c6e8": {
+   "outcome": "declined",
+   "by": "Giddey up Horsey",
+   "date": "2026-12-21T12:30:03.909000+00:00"
   }
  },
  "synced_periods": [
@@ -10297,7 +10529,8 @@
   59,
   60,
   61,
-  62
+  62,
+  63
  ],
- "last_sync": "2026-12-21T06:46:11.189305+00:00"
+ "last_sync": "2026-12-21T16:31:50.140058+00:00"
 }

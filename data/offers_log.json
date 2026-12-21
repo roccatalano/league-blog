@@ -8687,7 +8687,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.391,
     "The Real OG": 0.403
@@ -8841,6 +8841,213 @@
    "rating": {
     "HE IS HIM ( G.O.A.T)": 0.073,
     "Stairway to Devin": -0.063
+   },
+   "rated_on": "2026-12-21"
+  },
+  "85167daf-76d0-457b-a574-80eec7766d6f": {
+   "proposed": "2026-12-21T06:29:53.080000+00:00",
+   "proposed_by": "Giddey up Horsey",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Grayson Allen",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Khaman Maluach",
+     "from": "Giddey up Horsey",
+     "to": null
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.246,
+    "Giddey up Horsey": 0.194
+   },
+   "rated_on": "2026-12-21"
+  },
+  "33be9d0c-c0cf-48ca-857b-805b71cabcca": {
+   "proposed": "2026-12-21T01:52:00.533000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.404,
+    "The Real OG": 0.412
+   },
+   "rated_on": "2026-12-21"
+  },
+  "955faad7-8590-446a-bb30-2c57c334e80b": {
+   "proposed": "2026-12-21T02:29:40.359000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ace Bailey",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.04,
+    "mr charloooooo": 0.047
+   },
+   "rated_on": "2026-12-21"
+  },
+  "53577cab-f45e-4c63-93cb-8e3e0019c20a": {
+   "proposed": "2026-12-21T02:31:25.462000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Tre Jones",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Paolo Banchero",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": 0.163,
+    "The Real OG": -0.157
+   },
+   "rated_on": "2026-12-21"
+  },
+  "43846d44-d120-4050-8157-16a29b168cef": {
+   "proposed": "2026-12-21T04:39:04.744000+00:00",
+   "proposed_by": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ace Bailey",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.04,
+    "mr charloooooo": 0.047
+   },
+   "rated_on": "2026-12-21"
+  },
+  "22a5823f-ce34-450a-bbc7-f5242c0d802d": {
+   "proposed": "2026-12-21T01:49:41.336000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "The haliban",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Buddy Hield",
+     "from": "Viva La Raza!",
+     "to": "The haliban"
+    },
+    {
+     "player": "Amen Thompson",
+     "from": "Viva La Raza!",
+     "to": "The haliban"
+    },
+    {
+     "player": "Moussa Diabate",
+     "from": "Viva La Raza!",
+     "to": "The haliban"
+    },
+    {
+     "player": "Mikal Bridges",
+     "from": "The haliban",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Aaron Gordon",
+     "from": "The haliban",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "VJ Edgecombe",
+     "from": "The haliban",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "The haliban": -0.062,
+    "Viva La Raza!": 0.272
    },
    "rated_on": "2026-12-21"
   }
@@ -10000,6 +10207,31 @@
    "outcome": "declined",
    "by": "OnlyFranz",
    "date": "2026-12-20T23:40:47.334000+00:00"
+  },
+  "3d5cb506-3461-4938-a297-4a2644d321d8": {
+   "outcome": "declined",
+   "by": "OnlyFranz",
+   "date": "2026-12-21T05:14:12.253000+00:00"
+  },
+  "68400232-aa8c-4f48-9dea-d17fde7aa782": {
+   "outcome": "accepted",
+   "by": "Viva La Raza!",
+   "date": "2026-12-21T03:10:05.241000+00:00"
+  },
+  "955faad7-8590-446a-bb30-2c57c334e80b": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-21T04:39:04.744000+00:00"
+  },
+  "f6a4a07a-791a-4f67-8661-274145684481": {
+   "outcome": "accepted",
+   "by": "Torta Pounders",
+   "date": "2026-12-21T04:20:47.995000+00:00"
+  },
+  "fab9e00d-df2d-437a-889a-d86c22a2d267": {
+   "outcome": "declined",
+   "by": "The haliban",
+   "date": "2026-12-21T01:54:21.742000+00:00"
   }
  },
  "synced_periods": [
@@ -10067,5 +10299,5 @@
   61,
   62
  ],
- "last_sync": "2026-12-21T00:53:07.152762+00:00"
+ "last_sync": "2026-12-21T06:46:11.189305+00:00"
 }

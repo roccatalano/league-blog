@@ -1,6 +1,202 @@
 {
- "updated_utc": "2026-12-21T00:53:07.523886+00:00",
+ "updated_utc": "2026-12-21T06:46:11.781629+00:00",
  "offers": [
+  {
+   "id": "85167daf-76d0-457b-a574-80eec7766d6f",
+   "proposed": "2026-12-21T06:29:53.080000+00:00",
+   "sender": "Giddey up Horsey",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Grayson Allen",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Khaman Maluach",
+     "from": "Giddey up Horsey",
+     "to": null
+    }
+   ],
+   "sender_gain": 0.194,
+   "receiver_gain": -0.246
+  },
+  {
+   "id": "43846d44-d120-4050-8157-16a29b168cef",
+   "proposed": "2026-12-21T04:39:04.744000+00:00",
+   "sender": "Gets On Base",
+   "receiver": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ace Bailey",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": -0.04,
+   "receiver_gain": 0.047
+  },
+  {
+   "id": "53577cab-f45e-4c63-93cb-8e3e0019c20a",
+   "proposed": "2026-12-21T02:31:25.462000+00:00",
+   "sender": "Popoviched",
+   "receiver": "The Real OG",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Tre Jones",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Paolo Banchero",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    }
+   ],
+   "sender_gain": 0.163,
+   "receiver_gain": -0.157
+  },
+  {
+   "id": "955faad7-8590-446a-bb30-2c57c334e80b",
+   "proposed": "2026-12-21T02:29:40.359000+00:00",
+   "sender": "Gets On Base",
+   "receiver": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "declined",
+   "moves": [
+    {
+     "player": "LaMelo Ball",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ace Bailey",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": -0.04,
+   "receiver_gain": 0.047,
+   "decided": "2026-12-21T04:39:04.744000+00:00"
+  },
+  {
+   "id": "33be9d0c-c0cf-48ca-857b-805b71cabcca",
+   "proposed": "2026-12-21T01:52:00.533000+00:00",
+   "sender": "Gets On Base",
+   "receiver": "The Real OG",
+   "teams": [
+    "Gets On Base",
+    "The Real OG"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "The Real OG",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": -0.404,
+   "receiver_gain": 0.412
+  },
+  {
+   "id": "22a5823f-ce34-450a-bbc7-f5242c0d802d",
+   "proposed": "2026-12-21T01:49:41.336000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "The haliban",
+   "teams": [
+    "The haliban",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Buddy Hield",
+     "from": "Viva La Raza!",
+     "to": "The haliban"
+    },
+    {
+     "player": "Amen Thompson",
+     "from": "Viva La Raza!",
+     "to": "The haliban"
+    },
+    {
+     "player": "Moussa Diabate",
+     "from": "Viva La Raza!",
+     "to": "The haliban"
+    },
+    {
+     "player": "Mikal Bridges",
+     "from": "The haliban",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "Aaron Gordon",
+     "from": "The haliban",
+     "to": "Viva La Raza!"
+    },
+    {
+     "player": "VJ Edgecombe",
+     "from": "The haliban",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.272,
+   "receiver_gain": -0.062
+  },
   {
    "id": "d90e2650-95c7-4364-a9d0-0182313187af",
    "proposed": "2026-12-20T23:31:00.896000+00:00",
@@ -150,7 +346,7 @@
     "Gets On Base",
     "The Real OG"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Anthony Davis",
@@ -8590,13 +8786,13 @@
   },
   {
    "team": "Gets On Base",
-   "sent": 58,
-   "received": 94,
-   "rated_sent": 42,
+   "sent": 61,
+   "received": 95,
+   "rated_sent": 45,
    "sent_accepted": 1,
-   "sent_declined": 11,
-   "generosity": 0.011,
-   "self_gain": -0.016,
+   "sent_declined": 12,
+   "generosity": 0.021,
+   "self_gain": -0.026,
    "best_sent": {
     "id": "7c46f96c-2717-400f-a743-8cfb3ec01b49",
     "receiver": "HE IS HIM ( G.O.A.T)",
@@ -8726,13 +8922,13 @@
   },
   {
    "team": "Popoviched",
-   "sent": 25,
+   "sent": 26,
    "received": 11,
-   "rated_sent": 18,
+   "rated_sent": 19,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.035,
-   "self_gain": 0.093,
+   "generosity": -0.042,
+   "self_gain": 0.097,
    "best_sent": {
     "id": "acf5e2d6-17fb-4037-976a-edcb893102a6",
     "receiver": "Derrick White Girl Wasted",
@@ -8954,7 +9150,7 @@
   {
    "team": "mr charloooooo",
    "sent": 25,
-   "received": 12,
+   "received": 14,
    "rated_sent": 23,
    "sent_accepted": 3,
    "sent_declined": 0,
@@ -9036,13 +9232,13 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 77,
+   "sent": 78,
    "received": 19,
-   "rated_sent": 58,
+   "rated_sent": 59,
    "sent_accepted": 2,
    "sent_declined": 0,
-   "generosity": -0.183,
-   "self_gain": 0.189,
+   "generosity": -0.181,
+   "self_gain": 0.19,
    "best_sent": {
     "id": "cd5a3d3a-0375-4ce0-b1d6-d937920606be",
     "receiver": "Gets On Base",
@@ -9095,7 +9291,7 @@
   {
    "team": "The Real OG",
    "sent": 4,
-   "received": 10,
+   "received": 12,
    "rated_sent": 4,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -9152,18 +9348,18 @@
   },
   {
    "team": "Giddey up Horsey",
-   "sent": 4,
+   "sent": 5,
    "received": 19,
-   "rated_sent": 4,
+   "rated_sent": 5,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.364,
-   "self_gain": 0.399,
+   "generosity": -0.341,
+   "self_gain": 0.358,
    "best_sent": {
-    "id": "4ab325fc-7ef7-4d93-b763-8696421db773",
+    "id": "85167daf-76d0-457b-a574-80eec7766d6f",
     "receiver": "Gets On Base",
-    "receiver_gain": -0.307,
-    "sender_gain": 0.44,
+    "receiver_gain": -0.246,
+    "sender_gain": 0.194,
     "moves": [
      {
       "player": "Anthony Davis",
@@ -9171,17 +9367,22 @@
       "to": "Giddey up Horsey"
      },
      {
-      "player": "Josh Giddey",
+      "player": "Julius Randle",
       "from": "Giddey up Horsey",
       "to": "Gets On Base"
      },
      {
-      "player": "Zach Edey",
+      "player": "Grayson Allen",
       "from": "Giddey up Horsey",
       "to": "Gets On Base"
+     },
+     {
+      "player": "Khaman Maluach",
+      "from": "Giddey up Horsey",
+      "to": null
      }
     ],
-    "outcome": "expired"
+    "outcome": "pending"
    },
    "worst_sent": {
     "id": "d90e2650-95c7-4364-a9d0-0182313187af",
@@ -9281,7 +9482,7 @@
   {
    "team": "The haliban",
    "sent": 0,
-   "received": 14,
+   "received": 15,
    "rated_sent": 0,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -9291,5 +9492,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 204
+ "lost_before_logging": 208
 }

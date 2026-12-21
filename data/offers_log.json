@@ -8660,7 +8660,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.404,
     "Giddey up Horsey": 0.353
@@ -8779,6 +8779,70 @@
     "Stairway to Devin": 0.224
    },
    "rated_on": "2026-12-19"
+  },
+  "d90e2650-95c7-4364-a9d0-0182313187af": {
+   "proposed": "2026-12-20T23:31:00.896000+00:00",
+   "proposed_by": "Giddey up Horsey",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Jusuf Nurkic",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jeremiah Fears",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.43,
+    "Giddey up Horsey": 0.361
+   },
+   "rated_on": "2026-12-21"
+  },
+  "a75e11e6-6e92-4cb7-8d44-4a4b5af49fb0": {
+   "proposed": "2026-12-20T23:02:05.654000+00:00",
+   "proposed_by": "Stairway to Devin",
+   "teams": [
+    "HE IS HIM ( G.O.A.T)",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Neemias Queta",
+     "from": "Stairway to Devin",
+     "to": "HE IS HIM ( G.O.A.T)"
+    },
+    {
+     "player": "Devin Booker",
+     "from": "HE IS HIM ( G.O.A.T)",
+     "to": "Stairway to Devin"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "HE IS HIM ( G.O.A.T)": 0.073,
+    "Stairway to Devin": -0.063
+   },
+   "rated_on": "2026-12-21"
   }
  },
  "outcomes": {
@@ -9921,6 +9985,21 @@
    "outcome": "declined",
    "by": "Stairway to Devin",
    "date": "2026-12-20T04:19:15.797000+00:00"
+  },
+  "570409ba-7076-4bf0-9a70-1d530182d305": {
+   "outcome": "accepted",
+   "by": "Torta Pounders",
+   "date": "2026-12-20T22:49:19.970000+00:00"
+  },
+  "e04bce4e-b803-40bb-9f6c-111073bcd371": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-20T23:42:08.747000+00:00"
+  },
+  "14ff8484-5a93-43f4-93e6-f7cd1dc4a527": {
+   "outcome": "declined",
+   "by": "OnlyFranz",
+   "date": "2026-12-20T23:40:47.334000+00:00"
   }
  },
  "synced_periods": [
@@ -9988,5 +10067,5 @@
   61,
   62
  ],
- "last_sync": "2026-12-20T21:50:35.933359+00:00"
+ "last_sync": "2026-12-21T00:53:07.152762+00:00"
 }

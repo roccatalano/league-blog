@@ -8874,7 +8874,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.246,
     "Giddey up Horsey": 0.194
@@ -9523,6 +9523,38 @@
     "Stairway to Devin": 0.057
    },
    "rated_on": "2026-12-22"
+  },
+  "af1c6b48-7540-417f-9a1a-57dc9fdc73d7": {
+   "proposed": "2026-12-22T17:00:03.313000+00:00",
+   "proposed_by": "Giddey up Horsey",
+   "teams": [
+    "Gets On Base",
+    "Giddey up Horsey"
+   ],
+   "moves": [
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Grayson Allen",
+     "from": "Giddey up Horsey",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Khaman Maluach",
+     "from": "Giddey up Horsey",
+     "to": null
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false
   }
  },
  "outcomes": {
@@ -10809,5 +10841,5 @@
   63,
   64
  ],
- "last_sync": "2026-12-22T11:55:30.942042+00:00"
+ "last_sync": "2026-12-22T18:39:36.436316+00:00"
 }

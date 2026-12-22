@@ -9368,6 +9368,161 @@
     "Stairway to Devin": 0.216
    },
    "rated_on": "2026-12-21"
+  },
+  "fc43594c-2c88-403f-b268-02d95c972854": {
+   "proposed": "2026-12-22T01:10:07.624000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": 0.18,
+    "Stairway to Devin": -0.146
+   },
+   "rated_on": "2026-12-22"
+  },
+  "00a5342a-d19f-432c-91fb-501611361754": {
+   "proposed": "2026-12-22T01:10:19.342000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "Al-Shaida",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Luka Doncic",
+     "from": "Al-Shaida",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Al-Shaida": -0.219,
+    "OnlyFranz": 0.135
+   },
+   "rated_on": "2026-12-22"
+  },
+  "96b7df45-4b12-4d89-b694-cf0bb45b2f04": {
+   "proposed": "2026-12-22T01:10:11.706000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "Giddey up Horsey",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "Tyrese Maxey",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Deni Avdija",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Giddey up Horsey": 0.204,
+    "OnlyFranz": -0.192
+   },
+   "rated_on": "2026-12-22"
+  },
+  "ec6b99cf-c810-4df2-b70c-6839d920dd91": {
+   "proposed": "2026-12-22T01:10:14.944000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "Al-Shaida",
+    "OnlyFranz"
+   ],
+   "moves": [
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Scottie Barnes",
+     "from": "Al-Shaida",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Al-Shaida": -0.159,
+    "OnlyFranz": 0.087
+   },
+   "rated_on": "2026-12-22"
+  },
+  "a2445146-e29d-46ce-af9b-4ec65e7e1d81": {
+   "proposed": "2026-12-22T01:10:24.272000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "Stairway to Devin"
+   ],
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Coby White",
+     "from": "Stairway to Devin",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": -0.056,
+    "Stairway to Devin": 0.057
+   },
+   "rated_on": "2026-12-22"
   }
  },
  "outcomes": {
@@ -10580,6 +10735,11 @@
    "outcome": "declined",
    "by": "The Real OG",
    "date": "2026-12-21T21:39:49.012000+00:00"
+  },
+  "5a5c5e41-1946-4b3d-8250-a6220d62e34d": {
+   "outcome": "declined",
+   "by": "OnlyFranz",
+   "date": "2026-12-22T01:10:29.902000+00:00"
   }
  },
  "synced_periods": [
@@ -10648,5 +10808,5 @@
   62,
   63
  ],
- "last_sync": "2026-12-21T23:24:15.722407+00:00"
+ "last_sync": "2026-12-22T04:02:14.205822+00:00"
 }

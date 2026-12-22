@@ -1,6 +1,151 @@
 {
- "updated_utc": "2026-12-21T23:24:16.190730+00:00",
+ "updated_utc": "2026-12-22T04:02:14.902808+00:00",
  "offers": [
+  {
+   "id": "a2445146-e29d-46ce-af9b-4ec65e7e1d81",
+   "proposed": "2026-12-22T01:10:24.272000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Stairway to Devin",
+   "teams": [
+    "OnlyFranz",
+    "Stairway to Devin"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Coby White",
+     "from": "Stairway to Devin",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": -0.056,
+   "receiver_gain": 0.057
+  },
+  {
+   "id": "00a5342a-d19f-432c-91fb-501611361754",
+   "proposed": "2026-12-22T01:10:19.342000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Al-Shaida",
+   "teams": [
+    "Al-Shaida",
+    "OnlyFranz"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Luka Doncic",
+     "from": "Al-Shaida",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.135,
+   "receiver_gain": -0.219
+  },
+  {
+   "id": "ec6b99cf-c810-4df2-b70c-6839d920dd91",
+   "proposed": "2026-12-22T01:10:14.944000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Al-Shaida",
+   "teams": [
+    "Al-Shaida",
+    "OnlyFranz"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Brayden Burries",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "OnlyFranz",
+     "to": "Al-Shaida"
+    },
+    {
+     "player": "Scottie Barnes",
+     "from": "Al-Shaida",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.087,
+   "receiver_gain": -0.159
+  },
+  {
+   "id": "96b7df45-4b12-4d89-b694-cf0bb45b2f04",
+   "proposed": "2026-12-22T01:10:11.706000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Giddey up Horsey",
+   "teams": [
+    "Giddey up Horsey",
+    "OnlyFranz"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Tyrese Maxey",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "Giddey up Horsey"
+    },
+    {
+     "player": "Julius Randle",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    },
+    {
+     "player": "Deni Avdija",
+     "from": "Giddey up Horsey",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": -0.192,
+   "receiver_gain": 0.204
+  },
+  {
+   "id": "fc43594c-2c88-403f-b268-02d95c972854",
+   "proposed": "2026-12-22T01:10:07.624000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "Stairway to Devin",
+   "teams": [
+    "OnlyFranz",
+    "Stairway to Devin"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Zach LaVine",
+     "from": "OnlyFranz",
+     "to": "Stairway to Devin"
+    },
+    {
+     "player": "Kyrie Irving",
+     "from": "Stairway to Devin",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.18,
+   "receiver_gain": -0.146
+  },
   {
    "id": "fed6f6fa-950a-4910-9e4d-1800fde6b1b9",
    "proposed": "2026-12-21T22:25:12.326000+00:00",
@@ -9281,7 +9426,7 @@
   {
    "team": "Stairway to Devin",
    "sent": 13,
-   "received": 12,
+   "received": 14,
    "rated_sent": 13,
    "sent_accepted": 1,
    "sent_declined": 0,
@@ -9337,9 +9482,67 @@
    }
   },
   {
+   "team": "OnlyFranz",
+   "sent": 14,
+   "received": 8,
+   "rated_sent": 14,
+   "sent_accepted": 0,
+   "sent_declined": 0,
+   "generosity": -0.112,
+   "self_gain": 0.118,
+   "best_sent": {
+    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
+    "receiver": "The Serbian Empire",
+    "receiver_gain": 0.245,
+    "sender_gain": -0.224,
+    "moves": [
+     {
+      "player": "Zach LaVine",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Dillon Brooks",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     },
+     {
+      "player": "Pascal Siakam",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "13420b1a-1596-472d-9213-6b525bc29998",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.566,
+    "sender_gain": 0.345,
+    "moves": [
+     {
+      "player": "Brayden Burries",
+      "from": "OnlyFranz",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "LaMelo Ball",
+      "from": "Gets On Base",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
    "team": "Al-Shaida",
    "sent": 7,
-   "received": 16,
+   "received": 18,
    "rated_sent": 5,
    "sent_accepted": 1,
    "sent_declined": 1,
@@ -9467,64 +9670,6 @@
       "player": "LaMelo Ball",
       "from": "Gets On Base",
       "to": "mr charloooooo"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
-   "team": "OnlyFranz",
-   "sent": 9,
-   "received": 8,
-   "rated_sent": 9,
-   "sent_accepted": 0,
-   "sent_declined": 0,
-   "generosity": -0.145,
-   "self_gain": 0.166,
-   "best_sent": {
-    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
-    "receiver": "The Serbian Empire",
-    "receiver_gain": 0.245,
-    "sender_gain": -0.224,
-    "moves": [
-     {
-      "player": "Zach LaVine",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Nickeil Alexander-Walker",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Dillon Brooks",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     },
-     {
-      "player": "Pascal Siakam",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "13420b1a-1596-472d-9213-6b525bc29998",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.566,
-    "sender_gain": 0.345,
-    "moves": [
-     {
-      "player": "Brayden Burries",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "LaMelo Ball",
-      "from": "Gets On Base",
-      "to": "OnlyFranz"
      }
     ],
     "outcome": "cancelled/expired"
@@ -9659,7 +9804,7 @@
   {
    "team": "Giddey up Horsey",
    "sent": 5,
-   "received": 20,
+   "received": 21,
    "rated_sent": 5,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -9802,5 +9947,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 214
+ "lost_before_logging": 215
 }

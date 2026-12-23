@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T04:31:05.268947+00:00",
+ "updated_utc": "2026-12-23T11:58:09.047160+00:00",
  "overall": {
   "matchups": 59,
   "called": 39,
@@ -196,7 +196,7 @@
        "proj_home": 25.5,
        "proj_away": 30.7,
        "act_home": 23.0,
-       "act_away": 21.0,
+       "act_away": 20.0,
        "brier": 0.6561
       },
       {
@@ -225,7 +225,7 @@
        "won": 1.0,
        "proj_home": 0.475,
        "proj_away": 0.489,
-       "act_home": 0.47469459,
+       "act_home": 0.4738676,
        "act_away": 0.44081633,
        "brier": 0.3481
       },
@@ -282,7 +282,7 @@
        "won": 0.0,
        "proj_home": 105.9,
        "proj_away": 162.7,
-       "act_home": 123.0,
+       "act_home": 122.0,
        "act_away": 195.0,
        "brier": 0.0
       },
@@ -487,7 +487,7 @@
        "proj_home": 232.9,
        "proj_away": 294.0,
        "act_home": 234.0,
-       "act_away": 307.0,
+       "act_away": 308.0,
        "brier": 0.0004
       },
       {
@@ -710,7 +710,7 @@
        "won": 1.0,
        "proj_home": 140.2,
        "proj_away": 103.7,
-       "act_home": 141.0,
+       "act_home": 142.0,
        "act_away": 112.0,
        "brier": 0.0009
       },
@@ -750,7 +750,7 @@
        "won": 0.0,
        "proj_home": 58.8,
        "proj_away": 51.0,
-       "act_home": 64.0,
+       "act_home": 65.0,
        "act_away": 56.0,
        "brier": 0.0484
       },
@@ -808,7 +808,7 @@
        "proj_home": 200.5,
        "proj_away": 153.6,
        "act_home": 189.0,
-       "act_away": 212.0,
+       "act_away": 211.0,
        "brier": 0.9409
       },
       {

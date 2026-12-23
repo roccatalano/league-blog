@@ -9071,7 +9071,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Derrick White Girl Wasted": 0.094,
     "Gets On Base": -0.068
@@ -9555,6 +9555,60 @@
    ],
    "espn_status": "CANCELED",
    "live_now": false
+  },
+  "f35c484b-34c2-422b-b038-857681464af7": {
+   "proposed": "2026-12-23T11:51:47.488000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "moves": [
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Darius Garland",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": -0.125,
+    "Popoviched": 0.106
+   },
+   "rated_on": "2026-12-23"
+  },
+  "d4999d76-a087-4cb1-9940-52450ed407a2": {
+   "proposed": "2026-12-23T10:53:00.410000+00:00",
+   "proposed_by": "Derrick White Girl Wasted",
+   "teams": [
+    "Derrick White Girl Wasted",
+    "Gets On Base"
+   ],
+   "moves": [
+    {
+     "player": "Josh Hart",
+     "from": "Derrick White Girl Wasted",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "Derrick White Girl Wasted"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Derrick White Girl Wasted": 0.058,
+    "Gets On Base": -0.049
+   },
+   "rated_on": "2026-12-23"
   }
  },
  "outcomes": {
@@ -10849,7 +10903,8 @@
   61,
   62,
   63,
-  64
+  64,
+  65
  ],
- "last_sync": "2026-12-23T04:30:58.357971+00:00"
+ "last_sync": "2026-12-23T11:57:58.410527+00:00"
 }

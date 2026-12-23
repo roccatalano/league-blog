@@ -9609,6 +9609,102 @@
     "Gets On Base": -0.049
    },
    "rated_on": "2026-12-23"
+  },
+  "4b9e8ead-71bb-4ff2-923d-cf613518ff9a": {
+   "proposed": "2026-12-23T22:21:33.940000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Ace Bailey",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Cameron Johnson",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": true,
+   "rating": {
+    "Gets On Base": 0.072,
+    "mr charloooooo": 0.068
+   },
+   "rated_on": "2026-12-23"
+  },
+  "bc5ddb92-6131-46cc-800e-75ace61acbac": {
+   "proposed": "2026-12-23T21:31:16.627000+00:00",
+   "proposed_by": "The Real OG",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Evan Mobley",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Paolo Banchero",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Yves Missi",
+     "from": "The Real OG",
+     "to": null
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": -0.129,
+    "The Real OG": 0.064
+   },
+   "rated_on": "2026-12-23"
+  },
+  "3fc386b7-fca6-4581-b5c3-b6adb8a57a49": {
+   "proposed": "2026-12-23T22:38:27.928000+00:00",
+   "proposed_by": "mr charloooooo",
+   "teams": [
+    "The haliban",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "The haliban"
+    },
+    {
+     "player": "Rui Hachimura",
+     "from": "The haliban",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "The haliban": 0.012,
+    "mr charloooooo": 0.067
+   },
+   "rated_on": "2026-12-23"
   }
  },
  "outcomes": {
@@ -10841,6 +10937,46 @@
    "outcome": "declined",
    "by": "Viva La Raza!",
    "date": "2026-12-23T14:46:52.244000+00:00"
+  },
+  "ac42e62a-1024-4d61-9724-165e0483a0d9": {
+   "outcome": "declined",
+   "by": "The Real OG",
+   "date": "2026-12-23T21:24:00.259000+00:00"
+  },
+  "e93bebc2-0218-426f-9af2-1f59c70eafb0": {
+   "outcome": "accepted",
+   "by": "Stairway to Devin",
+   "date": "2026-12-23T22:12:22.187000+00:00"
+  },
+  "c07d52d6-109b-4bef-8125-3d1b2474ccd9": {
+   "outcome": "accepted",
+   "by": "The Real OG",
+   "date": "2026-12-23T21:30:26.467000+00:00"
+  },
+  "92e3d584-6ba9-4177-b782-eb79247951be": {
+   "outcome": "declined",
+   "by": "The Real OG",
+   "date": "2026-12-23T21:32:55.805000+00:00"
+  },
+  "5b10942d-9d50-48a1-9fcb-ce73971fc2a3": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-23T21:37:46.593000+00:00"
+  },
+  "855c5fff-6f6b-4337-b4b4-d724bcb59392": {
+   "outcome": "declined",
+   "by": "Torta Pounders",
+   "date": "2026-12-23T19:21:22.930000+00:00"
+  },
+  "c5618321-14b5-4520-9523-19ceeeef4aa8": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-23T21:37:04.326000+00:00"
+  },
+  "8d171c84-9a50-4f21-980d-cf3d049c1827": {
+   "outcome": "declined",
+   "by": "mr charloooooo",
+   "date": "2026-12-23T21:36:52.514000+00:00"
   }
  },
  "synced_periods": [
@@ -10911,5 +11047,5 @@
   64,
   65
  ],
- "last_sync": "2026-12-23T18:46:08.181664+00:00"
+ "last_sync": "2026-12-23T23:38:09.608449+00:00"
 }

@@ -1,6 +1,96 @@
 {
- "updated_utc": "2026-12-23T18:46:08.761662+00:00",
+ "updated_utc": "2026-12-23T23:38:10.004065+00:00",
  "offers": [
+  {
+   "id": "3fc386b7-fca6-4581-b5c3-b6adb8a57a49",
+   "proposed": "2026-12-23T22:38:27.928000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "The haliban",
+   "teams": [
+    "The haliban",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Jaxson Hayes",
+     "from": "mr charloooooo",
+     "to": "The haliban"
+    },
+    {
+     "player": "Rui Hachimura",
+     "from": "The haliban",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.067,
+   "receiver_gain": 0.012
+  },
+  {
+   "id": "4b9e8ead-71bb-4ff2-923d-cf613518ff9a",
+   "proposed": "2026-12-23T22:21:33.940000+00:00",
+   "sender": "mr charloooooo",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "mr charloooooo"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Ayo Dosunmu",
+     "from": "Gets On Base",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Ace Bailey",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Cameron Johnson",
+     "from": "mr charloooooo",
+     "to": "Gets On Base"
+    }
+   ],
+   "sender_gain": 0.068,
+   "receiver_gain": 0.072
+  },
+  {
+   "id": "bc5ddb92-6131-46cc-800e-75ace61acbac",
+   "proposed": "2026-12-23T21:31:16.627000+00:00",
+   "sender": "The Real OG",
+   "receiver": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Evan Mobley",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Paolo Banchero",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Yves Missi",
+     "from": "The Real OG",
+     "to": null
+    }
+   ],
+   "sender_gain": 0.064,
+   "receiver_gain": -0.129
+  },
   {
    "id": "f35c484b-34c2-422b-b038-857681464af7",
    "proposed": "2026-12-23T11:51:47.488000+00:00",
@@ -9317,7 +9407,7 @@
   {
    "team": "Gets On Base",
    "sent": 61,
-   "received": 100,
+   "received": 101,
    "rated_sent": 45,
    "sent_accepted": 1,
    "sent_declined": 12,
@@ -9453,7 +9543,7 @@
   {
    "team": "Popoviched",
    "sent": 27,
-   "received": 11,
+   "received": 12,
    "rated_sent": 20,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -9625,67 +9715,14 @@
    }
   },
   {
-   "team": "Al-Shaida",
-   "sent": 7,
-   "received": 18,
-   "rated_sent": 5,
-   "sent_accepted": 1,
-   "sent_declined": 1,
-   "generosity": -0.127,
-   "self_gain": 0.098,
-   "best_sent": {
-    "id": "b94360c0-7cb4-4e24-87ca-17d0101d2f0f",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.019,
-    "sender_gain": 0.03,
-    "moves": [
-     {
-      "player": "Anthony Black",
-      "from": "Al-Shaida",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Darius Garland",
-      "from": "Gets On Base",
-      "to": "Al-Shaida"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "3a948544-ae37-4997-8509-cb93f25aa127",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.251,
-    "sender_gain": 0.161,
-    "moves": [
-     {
-      "player": "Anthony Black",
-      "from": "Al-Shaida",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "Donovan Clingan",
-      "from": "Gets On Base",
-      "to": "Al-Shaida"
-     },
-     {
-      "player": "Joan Beringer",
-      "from": "Al-Shaida",
-      "to": null
-     }
-    ],
-    "outcome": "expired"
-   }
-  },
-  {
    "team": "mr charloooooo",
-   "sent": 29,
+   "sent": 31,
    "received": 14,
-   "rated_sent": 27,
+   "rated_sent": 29,
    "sent_accepted": 3,
    "sent_declined": 0,
-   "generosity": -0.136,
-   "self_gain": 0.135,
+   "generosity": -0.124,
+   "self_gain": 0.131,
    "best_sent": {
     "id": "ee1bf726-b6e6-414f-ad17-76a5151dbe30",
     "receiver": "Gets On Base",
@@ -9761,6 +9798,59 @@
    }
   },
   {
+   "team": "Al-Shaida",
+   "sent": 7,
+   "received": 18,
+   "rated_sent": 5,
+   "sent_accepted": 1,
+   "sent_declined": 1,
+   "generosity": -0.127,
+   "self_gain": 0.098,
+   "best_sent": {
+    "id": "b94360c0-7cb4-4e24-87ca-17d0101d2f0f",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.019,
+    "sender_gain": 0.03,
+    "moves": [
+     {
+      "player": "Anthony Black",
+      "from": "Al-Shaida",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Darius Garland",
+      "from": "Gets On Base",
+      "to": "Al-Shaida"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "3a948544-ae37-4997-8509-cb93f25aa127",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.251,
+    "sender_gain": 0.161,
+    "moves": [
+     {
+      "player": "Anthony Black",
+      "from": "Al-Shaida",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "Donovan Clingan",
+      "from": "Gets On Base",
+      "to": "Al-Shaida"
+     },
+     {
+      "player": "Joan Beringer",
+      "from": "Al-Shaida",
+      "to": null
+     }
+    ],
+    "outcome": "expired"
+   }
+  },
+  {
    "team": "Viva La Raza!",
    "sent": 81,
    "received": 19,
@@ -9830,13 +9920,13 @@
   },
   {
    "team": "The Real OG",
-   "sent": 4,
+   "sent": 5,
    "received": 13,
-   "rated_sent": 4,
+   "rated_sent": 5,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.23,
-   "self_gain": 0.252,
+   "generosity": -0.21,
+   "self_gain": 0.215,
    "best_sent": {
     "id": "859d5b20-b743-471a-bafc-f157cc91ed32",
     "receiver": "Gets On Base",
@@ -10022,7 +10112,7 @@
   {
    "team": "The haliban",
    "sent": 0,
-   "received": 15,
+   "received": 16,
    "rated_sent": 0,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -10032,5 +10122,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 218
+ "lost_before_logging": 226
 }

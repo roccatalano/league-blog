@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T18:46:19.268830+00:00",
+ "updated_utc": "2026-12-23T23:38:28.642171+00:00",
  "today_et": "2026-12-23",
  "players": [
   {
@@ -17,58 +17,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Al Horford",
-   "nba_team": "GS",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Horford (back) is out for Tuesday's game against the Mavericks.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Alex Caruso",
-   "nba_team": "OKC",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
-   "note_date": "2026-12-21",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Anthony Davis",
-   "nba_team": "WSH",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
-   "note_date": "2026-12-23",
-   "fantasy_team": "Gets On Base",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 23.7,
-    "REB": 11.3,
-    "AST": 2.8
-   }
   },
   {
    "name": "Bones Hyland",
@@ -127,6 +75,26 @@
    }
   },
   {
+   "name": "Charles Bassey",
+   "nba_team": "GS",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-23",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
+   "note_date": "2026-12-23",
+   "fantasy_team": "Torta Pounders",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 8.0,
+    "REB": 6.0,
+    "AST": 1.0
+   }
+  },
+  {
    "name": "Collin Gillespie",
    "nba_team": "PHX",
    "pos": "G",
@@ -147,58 +115,6 @@
    }
   },
   {
-   "name": "Daeqwon Plowden",
-   "nba_team": "SAC",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Left Shoulder",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "De'Anthony Melton",
-   "nba_team": "GS",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Knee",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Domantas Sabonis",
-   "nba_team": "SAC",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Thigh",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
-   "note_date": "2026-12-23",
-   "fantasy_team": "Derrick White Girl Wasted",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 15.9,
-    "REB": 13.2,
-    "AST": 5.3
-   }
-  },
-  {
    "name": "Draymond Green",
    "nba_team": "GS",
    "pos": "F",
@@ -208,8 +124,8 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
-   "note_date": "2026-12-22",
+   "note": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
+   "note_date": "2026-12-23",
    "fantasy_team": "Derrick White Girl Wasted",
    "on_ir": false,
    "per_game": {
@@ -248,7 +164,7 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+   "note": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
    "note_date": "2026-12-23",
    "fantasy_team": "The Serbian Empire",
    "on_ir": false,
@@ -259,24 +175,20 @@
    }
   },
   {
-   "name": "Jalen Brunson",
-   "nba_team": "NY",
-   "pos": "G",
+   "name": "Jamison Battle",
+   "nba_team": "TOR",
+   "pos": "F",
    "status": "Day-To-Day",
-   "injury": "Left Wrist",
+   "injury": "Ankle",
    "return_date": "2026-12-23",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-   "note_date": "2026-12-22",
-   "fantasy_team": "The Real OG",
+   "note": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 25.9,
-    "REB": 3.0,
-    "AST": 6.3
-   }
+   "per_game": null
   },
   {
    "name": "Jaylen Wells",
@@ -288,8 +200,8 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
-   "note_date": "2026-12-22",
+   "note": "Wells (neck) is now questionable for Wednesday's game against Toronto.",
+   "note_date": "2026-12-23",
    "fantasy_team": "Gets On Base",
    "on_ir": false,
    "per_game": {
@@ -297,38 +209,6 @@
     "REB": 3.3,
     "AST": 1.3
    }
-  },
-  {
-   "name": "Jaylin Williams",
-   "nba_team": "OKC",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Williams (back) is out for Tuesday's game against the Pistons.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Jett Howard",
-   "nba_team": "DAL",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Knee",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
-   "note_date": "2026-12-22",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Johnny Furphy",
@@ -347,36 +227,24 @@
    "per_game": null
   },
   {
-   "name": "Leaky Black",
-   "nba_team": "SAC",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Marcus Smart",
-   "nba_team": "HOU",
+   "name": "Kelly Oubre Jr.",
+   "nba_team": "IND",
    "pos": "G",
    "status": "Day-To-Day",
-   "injury": "Back",
+   "injury": "Illness",
    "return_date": "2026-12-23",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Smart (back) is questionable for Wednesday's game against the 76ers.",
-   "note_date": "2026-12-22",
-   "fantasy_team": null,
+   "note": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
+   "note_date": "2026-12-23",
+   "fantasy_team": "Torta Pounders",
    "on_ir": false,
-   "per_game": null
+   "per_game": {
+    "PTS": 12.9,
+    "REB": 3.8,
+    "AST": 1.1
+   }
   },
   {
    "name": "Miles Bridges",
@@ -399,6 +267,26 @@
    }
   },
   {
+   "name": "Naji Marshall",
+   "nba_team": "DAL",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Shoulder",
+   "return_date": "2026-12-23",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+   "note_date": "2026-12-23",
+   "fantasy_team": "HE IS HIM ( G.O.A.T)",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 10.6,
+    "REB": 3.1,
+    "AST": 2.8
+   }
+  },
+  {
    "name": "Nate Ament",
    "nba_team": "MIL",
    "pos": "F",
@@ -415,114 +303,6 @@
    "per_game": null
   },
   {
-   "name": "Neemias Queta",
-   "nba_team": "BOS",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "injury": "Right Knee",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",
-   "note_date": "2026-12-22",
-   "fantasy_team": "Stairway to Devin",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 10.3,
-    "REB": 7.5,
-    "AST": 1.9
-   }
-  },
-  {
-   "name": "Noa Essengue",
-   "nba_team": "CHI",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Hip",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Patrick Williams",
-   "nba_team": "CHI",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Right Hamstring",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Peyton Watson",
-   "nba_team": "CLE",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
-   "note_date": "2026-12-22",
-   "fantasy_team": "Derrick White Girl Wasted",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 12.4,
-    "REB": 4.5,
-    "AST": 2.1
-   }
-  },
-  {
-   "name": "Rayan Rupert",
-   "nba_team": "PHI",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Personal",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Robert Williams III",
-   "nba_team": "POR",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "injury": "Left Knee",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Williams (knee) is questionable for Wednesday's game in Boston.",
-   "note_date": "2026-12-22",
-   "fantasy_team": "OnlyFranz",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 6.4,
-    "REB": 7.0,
-    "AST": 1.0
-   }
-  },
-  {
    "name": "Stephen Curry",
    "nba_team": "GS",
    "pos": "G",
@@ -532,7 +312,7 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+   "note": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
    "note_date": "2026-12-23",
    "fantasy_team": "mr charloooooo",
    "on_ir": false,
@@ -559,26 +339,6 @@
    "per_game": null
   },
   {
-   "name": "Tari Eason",
-   "nba_team": "HOU",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Toe",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
-   "note_date": "2026-12-22",
-   "fantasy_team": "HE IS HIM ( G.O.A.T)",
-   "on_ir": false,
-   "per_game": {
-    "PTS": 10.6,
-    "REB": 5.9,
-    "AST": 1.6
-   }
-  },
-  {
    "name": "Tarik Biberovic",
    "nba_team": "DAL",
    "pos": "F",
@@ -588,31 +348,27 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
-   "note_date": "2026-12-22",
+   "note": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
+   "note_date": "2026-12-23",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
   },
   {
-   "name": "Tyler Herro",
-   "nba_team": "MIL",
+   "name": "Alex Caruso",
+   "nba_team": "OKC",
    "pos": "G",
    "status": "Out",
-   "injury": "Back",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
+   "injury": "Left Ankle",
+   "return_date": "2026-12-25",
+   "days_out": 2,
+   "games_missed": 1,
    "timeframe": "Days",
-   "note": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
-   "note_date": "2026-12-22",
-   "fantasy_team": "The Real OG",
+   "note": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 21.5,
-    "REB": 4.4,
-    "AST": 4.6
-   }
+   "per_game": null
   },
   {
    "name": "Amari Williams",
@@ -631,24 +387,36 @@
    "per_game": null
   },
   {
-   "name": "Joan Beringer",
-   "nba_team": "MIN",
-   "pos": "F",
+   "name": "De'Anthony Melton",
+   "nba_team": "GS",
+   "pos": "G",
    "status": "Out",
    "injury": "Left Knee",
    "return_date": "2026-12-25",
    "days_out": 2,
    "games_missed": 1,
    "timeframe": "Days",
-   "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-   "note_date": "2026-12-16",
-   "fantasy_team": "Stairway to Devin",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 4.8,
-    "REB": 4.8,
-    "AST": 0.5
-   }
+   "note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Jaylin Williams",
+   "nba_team": "OKC",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-25",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Jordan Clarkson",
@@ -719,22 +487,6 @@
    "per_game": null
   },
   {
-   "name": "Mohamed Diawara",
-   "nba_team": "NY",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Calf",
-   "return_date": "2026-12-25",
-   "days_out": 2,
-   "games_missed": 1,
-   "timeframe": "Days",
-   "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-   "note_date": "2026-12-18",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Terrence Shannon Jr.",
    "nba_team": "MIN",
    "pos": "G",
@@ -767,39 +519,23 @@
    "per_game": null
   },
   {
-   "name": "Bennedict Mathurin",
-   "nba_team": "NO",
-   "pos": "G",
+   "name": "Anthony Davis",
+   "nba_team": "WSH",
+   "pos": "F",
    "status": "Out",
-   "injury": "Left Foot",
+   "injury": "Back",
    "return_date": "2026-12-26",
    "days_out": 3,
    "games_missed": 1,
    "timeframe": "1 week",
-   "note": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
-   "note_date": "2026-12-19",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "CJ McCollum",
-   "nba_team": "ATL",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Calf",
-   "return_date": "2026-12-26",
-   "days_out": 3,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
-   "note_date": "2026-12-15",
-   "fantasy_team": "OnlyFranz",
+   "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+   "note_date": "2026-12-23",
+   "fantasy_team": "Gets On Base",
    "on_ir": false,
    "per_game": {
-    "PTS": 16.9,
-    "REB": 3.2,
-    "AST": 3.9
+    "PTS": 23.7,
+    "REB": 11.3,
+    "AST": 2.8
    }
   },
   {
@@ -820,46 +556,6 @@
     "PTS": 19.2,
     "REB": 7.3,
     "AST": 1.9
-   }
-  },
-  {
-   "name": "Darryn Peterson",
-   "nba_team": "UTAH",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Groin",
-   "return_date": "2026-12-26",
-   "days_out": 3,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "note_date": "2026-12-15",
-   "fantasy_team": "The Real OG",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 17.6,
-    "REB": 3.9,
-    "AST": 3.5
-   }
-  },
-  {
-   "name": "Dereck Lively II",
-   "nba_team": "DAL",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Right Foot",
-   "return_date": "2026-12-26",
-   "days_out": 3,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
-   "note_date": "2026-12-21",
-   "fantasy_team": "The haliban",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 8.8,
-    "REB": 7.2,
-    "AST": 1.6
    }
   },
   {
@@ -895,7 +591,7 @@
    "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
    "note_date": "2026-12-23",
    "fantasy_team": "Derrick White Girl Wasted",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "PTS": 7.3,
     "REB": 5.0,
@@ -943,26 +639,6 @@
    }
   },
   {
-   "name": "Jalen Johnson",
-   "nba_team": "ATL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-26",
-   "days_out": 3,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
-   "note_date": "2026-12-14",
-   "fantasy_team": "Derrick White Girl Wasted",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 21.1,
-    "REB": 9.6,
-    "AST": 6.9
-   }
-  },
-  {
    "name": "Jalen Smith",
    "nba_team": "CHI",
    "pos": "F",
@@ -994,22 +670,6 @@
    "timeframe": "1 week",
    "note": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
    "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Josh Green",
-   "nba_team": "UTAH",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Ankle",
-   "return_date": "2026-12-26",
-   "days_out": 3,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
-   "note_date": "2026-12-22",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -1103,24 +763,36 @@
    }
   },
   {
-   "name": "P.J. Washington",
-   "nba_team": "DAL",
+   "name": "Noa Essengue",
+   "nba_team": "CHI",
    "pos": "F",
    "status": "Out",
-   "injury": "Left Finger",
+   "injury": "Left Hip",
    "return_date": "2026-12-26",
    "days_out": 3,
    "games_missed": 1,
    "timeframe": "1 week",
-   "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
-   "note_date": "2026-12-16",
-   "fantasy_team": "HE IS HIM ( G.O.A.T)",
-   "on_ir": true,
-   "per_game": {
-    "PTS": 13.7,
-    "REB": 6.6,
-    "AST": 1.4
-   }
+   "note": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Patrick Williams",
+   "nba_team": "CHI",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Hamstring",
+   "return_date": "2026-12-26",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Quinten Post",
@@ -1134,6 +806,22 @@
    "timeframe": "1 week",
    "note": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
    "note_date": "2026-12-22",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Tobi Lawal",
+   "nba_team": "DAL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Ankle",
+   "return_date": "2026-12-26",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Lawal (ankle) is off the injury report for Saturday's game against the Bulls.",
+   "note_date": "2026-12-23",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -1243,11 +931,31 @@
    "note": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
    "note_date": "2026-12-22",
    "fantasy_team": "The Real OG",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "PTS": 14.6,
     "REB": 5.0,
     "AST": 3.5
+   }
+  },
+  {
+   "name": "Joan Beringer",
+   "nba_team": "MIN",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2026-12-27",
+   "days_out": 4,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+   "note_date": "2026-12-16",
+   "fantasy_team": "Stairway to Devin",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 4.8,
+    "REB": 4.8,
+    "AST": 0.5
    }
   },
   {
@@ -1287,6 +995,22 @@
    "per_game": null
   },
   {
+   "name": "Leaky Black",
+   "nba_team": "SAC",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-27",
+   "days_out": 4,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Maliq Brown",
    "nba_team": "SA",
    "pos": "F",
@@ -1298,6 +1022,22 @@
    "timeframe": "1 week",
    "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
    "note_date": "2026-12-22",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Mohamed Diawara",
+   "nba_team": "NY",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Calf",
+   "return_date": "2026-12-27",
+   "days_out": 4,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
+   "note_date": "2026-12-18",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -1319,6 +1059,26 @@
    "per_game": null
   },
   {
+   "name": "Tyler Herro",
+   "nba_team": "MIL",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-27",
+   "days_out": 4,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
+   "note_date": "2026-12-23",
+   "fantasy_team": "The Real OG",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 21.5,
+    "REB": 4.4,
+    "AST": 4.6
+   }
+  },
+  {
    "name": "Anthony Edwards",
    "nba_team": "MIN",
    "pos": "G",
@@ -1337,6 +1097,22 @@
     "REB": 5.1,
     "AST": 3.9
    }
+  },
+  {
+   "name": "Bennedict Mathurin",
+   "nba_team": "NO",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Foot",
+   "return_date": "2026-12-28",
+   "days_out": 5,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
+   "note_date": "2026-12-19",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Scottie Barnes",
@@ -1375,6 +1151,46 @@
    "per_game": null
   },
   {
+   "name": "CJ McCollum",
+   "nba_team": "ATL",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Calf",
+   "return_date": "2026-12-29",
+   "days_out": 6,
+   "games_missed": 3,
+   "timeframe": "1 week",
+   "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
+   "note_date": "2026-12-15",
+   "fantasy_team": "OnlyFranz",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 16.9,
+    "REB": 3.2,
+    "AST": 3.9
+   }
+  },
+  {
+   "name": "Dereck Lively II",
+   "nba_team": "DAL",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Right Foot",
+   "return_date": "2026-12-29",
+   "days_out": 6,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
+   "note_date": "2026-12-21",
+   "fantasy_team": "The haliban",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 8.8,
+    "REB": 7.2,
+    "AST": 1.6
+   }
+  },
+  {
    "name": "Franz Wagner",
    "nba_team": "ORL",
    "pos": "F",
@@ -1393,6 +1209,42 @@
     "REB": 6.4,
     "AST": 6.3
    }
+  },
+  {
+   "name": "Jalen Johnson",
+   "nba_team": "ATL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-29",
+   "days_out": 6,
+   "games_missed": 3,
+   "timeframe": "1 week",
+   "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+   "note_date": "2026-12-14",
+   "fantasy_team": "Derrick White Girl Wasted",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 21.1,
+    "REB": 9.6,
+    "AST": 6.9
+   }
+  },
+  {
+   "name": "Jett Howard",
+   "nba_team": "DAL",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Knee",
+   "return_date": "2026-12-29",
+   "days_out": 6,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
+   "note_date": "2026-12-23",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Joel Embiid",
@@ -1459,11 +1311,31 @@
    "note": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
    "note_date": "2026-12-20",
    "fantasy_team": "The Real OG",
-   "on_ir": true,
+   "on_ir": false,
    "per_game": {
     "PTS": 18.7,
     "REB": 5.4,
     "AST": 3.5
+   }
+  },
+  {
+   "name": "P.J. Washington",
+   "nba_team": "DAL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Finger",
+   "return_date": "2026-12-29",
+   "days_out": 6,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+   "note_date": "2026-12-16",
+   "fantasy_team": "HE IS HIM ( G.O.A.T)",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 13.7,
+    "REB": 6.6,
+    "AST": 1.4
    }
   },
   {
@@ -1485,6 +1357,42 @@
     "REB": 7.7,
     "AST": 5.5
    }
+  },
+  {
+   "name": "Darryn Peterson",
+   "nba_team": "UTAH",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Groin",
+   "return_date": "2026-12-30",
+   "days_out": 7,
+   "games_missed": 3,
+   "timeframe": "1 week",
+   "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+   "note_date": "2026-12-15",
+   "fantasy_team": "The Real OG",
+   "on_ir": true,
+   "per_game": {
+    "PTS": 17.6,
+    "REB": 3.9,
+    "AST": 3.5
+   }
+  },
+  {
+   "name": "Josh Green",
+   "nba_team": "UTAH",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Ankle",
+   "return_date": "2026-12-30",
+   "days_out": 7,
+   "games_missed": 3,
+   "timeframe": "1 week",
+   "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+   "note_date": "2026-12-22",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Bradley Beal",

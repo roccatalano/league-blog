@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-24T04:38:15.332969+00:00",
+ "updated_utc": "2026-12-24T12:04:05.870354+00:00",
  "offers": [
   {
    "id": "3fc386b7-fca6-4581-b5c3-b6adb8a57a49",
@@ -35,7 +35,7 @@
     "Gets On Base",
     "mr charloooooo"
    ],
-   "outcome": "pending",
+   "outcome": "accepted",
    "moves": [
     {
      "player": "Ayo Dosunmu",
@@ -54,7 +54,8 @@
     }
    ],
    "sender_gain": 0.068,
-   "receiver_gain": 0.072
+   "receiver_gain": 0.072,
+   "decided": "2026-12-24T07:13:42.161000+00:00"
   },
   {
    "id": "bc5ddb92-6131-46cc-800e-75ace61acbac",
@@ -9719,7 +9720,7 @@
    "sent": 31,
    "received": 14,
    "rated_sent": 29,
-   "sent_accepted": 3,
+   "sent_accepted": 4,
    "sent_declined": 0,
    "generosity": -0.124,
    "self_gain": 0.131,

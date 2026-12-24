@@ -1,23 +1,7 @@
 {
- "updated_utc": "2026-12-24T19:04:16.315181+00:00",
+ "updated_utc": "2026-12-24T23:40:20.359421+00:00",
  "today_et": "2026-12-24",
  "players": [
-  {
-   "name": "Amari Williams",
-   "nba_team": "BOS",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Teeth",
-   "return_date": "2026-12-25",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
   {
    "name": "De'Anthony Melton",
    "nba_team": "GS",
@@ -35,33 +19,57 @@
    "per_game": null
   },
   {
-   "name": "Jaylin Williams",
-   "nba_team": "OKC",
-   "pos": "F",
+   "name": "Donte DiVincenzo",
+   "nba_team": "MIN",
+   "pos": "G",
    "status": "Out",
-   "injury": "Illness",
+   "injury": "Right Achilles",
    "return_date": "2026-12-25",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
+   "note": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
+   "note_date": "2026-12-24",
+   "fantasy_team": "Giddey up Horsey",
    "on_ir": false,
-   "per_game": null
+   "per_game": {
+    "PTS": 10.2,
+    "REB": 3.2,
+    "AST": 3.0
+   }
   },
   {
-   "name": "Landry Shamet",
+   "name": "Jonathan Kuminga",
+   "nba_team": "MIN",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Foot",
+   "return_date": "2026-12-25",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
+   "note_date": "2026-12-24",
+   "fantasy_team": "Giddey up Horsey",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 14.7,
+    "REB": 5.8,
+    "AST": 2.6
+   }
+  },
+  {
+   "name": "Jordan Clarkson",
    "nba_team": "NY",
    "pos": "G",
    "status": "Out",
-   "injury": "Right Calf",
+   "injury": "Right Foot",
    "return_date": "2026-12-25",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
-   "note_date": "2026-12-22",
+   "note": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
+   "note_date": "2026-12-24",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -105,38 +113,6 @@
     "REB": 7.2,
     "AST": 8.2
    }
-  },
-  {
-   "name": "Miles McBride",
-   "nba_team": "NY",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Groin",
-   "return_date": "2026-12-25",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "McBride (groin) won't play in Wednesday's game against the Jazz.",
-   "note_date": "2026-12-22",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Terrence Shannon Jr.",
-   "nba_team": "MIN",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Left Wrist",
-   "return_date": "2026-12-25",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-   "note_date": "2026-12-24",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Trevon Brazile",
@@ -622,7 +598,7 @@
    "timeframe": "Days",
    "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
    "note_date": "2026-12-23",
-   "fantasy_team": "The Real OG",
+   "fantasy_team": "mr charloooooo",
    "on_ir": false,
    "per_game": {
     "PTS": 22.6,
@@ -631,20 +607,24 @@
    }
   },
   {
-   "name": "Alex Caruso",
-   "nba_team": "OKC",
+   "name": "Bones Hyland",
+   "nba_team": "MIN",
    "pos": "G",
    "status": "Out",
-   "injury": "Left Ankle",
+   "injury": "Right Ankle",
    "return_date": "2026-12-27",
    "days_out": 3,
    "games_missed": 1,
    "timeframe": "1 week",
-   "note": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
+   "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+   "note_date": "2026-12-24",
+   "fantasy_team": "HE IS HIM ( G.O.A.T)",
    "on_ir": false,
-   "per_game": null
+   "per_game": {
+    "PTS": 11.3,
+    "REB": 2.0,
+    "AST": 3.1
+   }
   },
   {
    "name": "Cade Cunningham",
@@ -723,6 +703,22 @@
    }
   },
   {
+   "name": "Jaylin Williams",
+   "nba_team": "OKC",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+   "note_date": "2026-12-24",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Joan Beringer",
    "nba_team": "MIN",
    "pos": "F",
@@ -732,8 +728,8 @@
    "days_out": 3,
    "games_missed": 1,
    "timeframe": "1 week",
-   "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-   "note_date": "2026-12-16",
+   "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
+   "note_date": "2026-12-24",
    "fantasy_team": "Stairway to Devin",
    "on_ir": true,
    "per_game": {
@@ -743,17 +739,17 @@
    }
   },
   {
-   "name": "Jordan Clarkson",
+   "name": "Landry Shamet",
    "nba_team": "NY",
    "pos": "G",
    "status": "Out",
-   "injury": "Right Foot",
+   "injury": "Right Calf",
    "return_date": "2026-12-27",
    "days_out": 3,
    "games_missed": 1,
    "timeframe": "1 week",
-   "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-   "note_date": "2026-12-16",
+   "note": "Shamet (calf) won't play Friday against the Spurs.",
+   "note_date": "2026-12-24",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -807,6 +803,22 @@
    "per_game": null
   },
   {
+   "name": "Miles McBride",
+   "nba_team": "NY",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Groin",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "McBride (groin) won't play in Friday's game against the Spurs.",
+   "note_date": "2026-12-24",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Mohamed Diawara",
    "nba_team": "NY",
    "pos": "F",
@@ -855,6 +867,22 @@
    "per_game": null
   },
   {
+   "name": "Terrence Shannon Jr.",
+   "nba_team": "MIN",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Wrist",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
+   "note_date": "2026-12-24",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Tyler Herro",
    "nba_team": "MIL",
    "pos": "G",
@@ -873,6 +901,22 @@
     "REB": 4.4,
     "AST": 4.6
    }
+  },
+  {
+   "name": "Amari Williams",
+   "nba_team": "BOS",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Teeth",
+   "return_date": "2026-12-28",
+   "days_out": 4,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+   "note_date": "2026-12-24",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Bennedict Mathurin",
@@ -1086,8 +1130,8 @@
    "timeframe": "1 week",
    "note": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
    "note_date": "2026-12-20",
-   "fantasy_team": "The Real OG",
-   "on_ir": false,
+   "fantasy_team": "mr charloooooo",
+   "on_ir": true,
    "per_game": {
     "PTS": 18.7,
     "REB": 5.4,
@@ -1126,7 +1170,7 @@
    "timeframe": "1 week",
    "note": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
    "note_date": "2026-12-21",
-   "fantasy_team": "The Real OG",
+   "fantasy_team": "Stairway to Devin",
    "on_ir": false,
    "per_game": {
     "PTS": 23.5,
@@ -1588,8 +1632,8 @@
    "days_out": 25,
    "games_missed": 12,
    "timeframe": "2-4 weeks",
-   "note": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-   "note_date": "2026-12-20",
+   "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+   "note_date": "2026-12-24",
    "fantasy_team": "OnlyFranz",
    "on_ir": true,
    "per_game": {

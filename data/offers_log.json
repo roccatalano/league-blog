@@ -9635,7 +9635,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": 0.072,
     "mr charloooooo": 0.068
@@ -10980,8 +10980,8 @@
   },
   "4b9e8ead-71bb-4ff2-923d-cf613518ff9a": {
    "outcome": "accepted",
-   "by": "Gets On Base",
-   "date": "2026-12-24T07:13:42.161000+00:00"
+   "by": "mr charloooooo",
+   "date": "2026-12-25T07:13:00.479000+00:00"
   }
  },
  "synced_periods": [
@@ -11051,7 +11051,8 @@
   63,
   64,
   65,
-  66
+  66,
+  67
  ],
- "last_sync": "2026-12-25T04:18:01.829064+00:00"
+ "last_sync": "2026-12-25T11:42:54.277356+00:00"
 }

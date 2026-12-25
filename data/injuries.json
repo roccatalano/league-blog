@@ -1,19 +1,19 @@
 {
- "updated_utc": "2026-12-24T23:40:20.359421+00:00",
+ "updated_utc": "2026-12-25T04:18:19.069276+00:00",
  "today_et": "2026-12-24",
  "players": [
   {
-   "name": "De'Anthony Melton",
-   "nba_team": "GS",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Knee",
+   "name": "Adem Bona",
+   "nba_team": "PHI",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Right Hamstring",
    "return_date": "2026-12-25",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
-   "note_date": "2026-12-23",
+   "note": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+   "note_date": "2026-12-25",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -36,6 +36,26 @@
     "PTS": 10.2,
     "REB": 3.2,
     "AST": 3.0
+   }
+  },
+  {
+   "name": "Draymond Green",
+   "nba_team": "GS",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Abdomen",
+   "return_date": "2026-12-25",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Green (abdomen) is probable for Friday's game against the Nuggets.",
+   "note_date": "2026-12-25",
+   "fantasy_team": "Derrick White Girl Wasted",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 6.0,
+    "REB": 5.2,
+    "AST": 5.9
    }
   },
   {
@@ -84,8 +104,8 @@
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "James (back) won't play in Wednesday's game against the Rockets.",
-   "note_date": "2026-12-24",
+   "note": "James (back) is probable for Friday's game against the Lakers.",
+   "note_date": "2026-12-25",
    "fantasy_team": "Stairway to Devin",
    "on_ir": false,
    "per_game": {
@@ -95,40 +115,24 @@
    }
   },
   {
-   "name": "Luka Doncic",
-   "nba_team": "LAL",
+   "name": "Stephen Curry",
+   "nba_team": "GS",
    "pos": "G",
    "status": "Day-To-Day",
-   "injury": "Right Quadriceps",
+   "injury": "Right Elbow",
    "return_date": "2026-12-25",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-   "note_date": "2026-12-24",
-   "fantasy_team": "Al-Shaida",
+   "note": "Curry (elbow) is questionable for Friday's game against Denver.",
+   "note_date": "2026-12-25",
+   "fantasy_team": "mr charloooooo",
    "on_ir": false,
    "per_game": {
-    "PTS": 34.9,
-    "REB": 7.2,
-    "AST": 8.2
+    "PTS": 27.5,
+    "REB": 4.1,
+    "AST": 4.6
    }
-  },
-  {
-   "name": "Trevon Brazile",
-   "nba_team": "DEN",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Thumb",
-   "return_date": "2026-12-25",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Anthony Davis",
@@ -663,6 +667,22 @@
    "per_game": null
   },
   {
+   "name": "De'Anthony Melton",
+   "nba_team": "GS",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Melton (knee) has been ruled out for Friday's game against Denver.",
+   "note_date": "2026-12-25",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Jabari Smith Jr.",
    "nba_team": "HOU",
    "pos": "F",
@@ -787,6 +807,26 @@
    "per_game": null
   },
   {
+   "name": "Luka Doncic",
+   "nba_team": "LAL",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Quadriceps",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+   "note_date": "2026-12-25",
+   "fantasy_team": "Al-Shaida",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 34.9,
+    "REB": 7.2,
+    "AST": 8.2
+   }
+  },
+  {
    "name": "Maliq Brown",
    "nba_team": "SA",
    "pos": "F",
@@ -851,6 +891,22 @@
    "per_game": null
   },
   {
+   "name": "Spencer Jones",
+   "nba_team": "DEN",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Thumb",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+   "note_date": "2026-12-25",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Taurean Prince",
    "nba_team": "DET",
    "pos": "F",
@@ -878,6 +934,22 @@
    "timeframe": "1 week",
    "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
    "note_date": "2026-12-24",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Trevon Brazile",
+   "nba_team": "DEN",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Thumb",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
+   "note_date": "2026-12-25",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -1404,6 +1476,26 @@
     "PTS": 21.2,
     "REB": 3.5,
     "AST": 5.1
+   }
+  },
+  {
+   "name": "DeMar DeRozan",
+   "nba_team": "DEN",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Personal",
+   "return_date": "2027-01-02",
+   "days_out": 9,
+   "games_missed": 4,
+   "timeframe": "1-2 weeks",
+   "note": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+   "note_date": "2026-12-24",
+   "fantasy_team": "Viva La Raza!",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 12.6,
+    "REB": 2.6,
+    "AST": 2.8
    }
   },
   {

@@ -1,6 +1,31 @@
 {
- "updated_utc": "2026-12-25T11:42:54.743200+00:00",
+ "updated_utc": "2026-12-25T18:14:10.272071+00:00",
  "offers": [
+  {
+   "id": "ed67df26-eab5-4950-aec1-78055bc210e3",
+   "proposed": "2026-12-25T11:49:00.351000+00:00",
+   "sender": "Popoviched",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Darius Garland",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": 0.111,
+   "receiver_gain": -0.131
+  },
   {
    "id": "3fc386b7-fca6-4581-b5c3-b6adb8a57a49",
    "proposed": "2026-12-23T22:38:27.928000+00:00",
@@ -101,7 +126,7 @@
     "Gets On Base",
     "Popoviched"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "RJ Barrett",
@@ -9408,7 +9433,7 @@
   {
    "team": "Gets On Base",
    "sent": 61,
-   "received": 101,
+   "received": 102,
    "rated_sent": 45,
    "sent_accepted": 1,
    "sent_declined": 12,
@@ -9543,13 +9568,13 @@
   },
   {
    "team": "Popoviched",
-   "sent": 27,
+   "sent": 28,
    "received": 12,
-   "rated_sent": 20,
+   "rated_sent": 21,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.046,
-   "self_gain": 0.097,
+   "generosity": -0.05,
+   "self_gain": 0.098,
    "best_sent": {
     "id": "acf5e2d6-17fb-4037-976a-edcb893102a6",
     "receiver": "Derrick White Girl Wasted",
@@ -10123,5 +10148,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 226
+ "lost_before_logging": 227
 }

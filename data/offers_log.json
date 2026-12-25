@@ -9554,7 +9554,8 @@
     }
    ],
    "espn_status": "CANCELED",
-   "live_now": false
+   "live_now": false,
+   "rating": null
   },
   "f35c484b-34c2-422b-b038-857681464af7": {
    "proposed": "2026-12-23T11:51:47.488000+00:00",
@@ -9576,7 +9577,7 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.125,
     "Popoviched": 0.106
@@ -9705,6 +9706,33 @@
     "mr charloooooo": 0.067
    },
    "rated_on": "2026-12-23"
+  },
+  "ed67df26-eab5-4950-aec1-78055bc210e3": {
+   "proposed": "2026-12-25T11:49:00.351000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "moves": [
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Darius Garland",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.131,
+    "Popoviched": 0.111
+   },
+   "rated_on": "2026-12-25"
   }
  },
  "outcomes": {
@@ -10982,6 +11010,11 @@
    "outcome": "accepted",
    "by": "mr charloooooo",
    "date": "2026-12-25T07:13:00.479000+00:00"
+  },
+  "a9bb98ed-bbb4-4480-8b95-7b8d9def0cee": {
+   "outcome": "declined",
+   "by": "The haliban",
+   "date": "2026-12-25T12:16:04.474000+00:00"
   }
  },
  "synced_periods": [
@@ -11054,5 +11087,5 @@
   66,
   67
  ],
- "last_sync": "2026-12-25T11:42:54.277356+00:00"
+ "last_sync": "2026-12-25T18:14:09.819568+00:00"
 }

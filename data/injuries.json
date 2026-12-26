@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26T10:28:07.506748+00:00",
+ "updated_utc": "2026-12-26T16:35:42.630785+00:00",
  "today_et": "2026-12-26",
  "players": [
   {
@@ -547,7 +547,7 @@
    "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
    "note_date": "2026-12-24",
    "fantasy_team": "Stairway to Devin",
-   "on_ir": true,
+   "on_ir": false,
    "per_game": {
     "PTS": 4.8,
     "REB": 4.8,
@@ -714,14 +714,14 @@
    "name": "Nate Ament",
    "nba_team": "MIL",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-27",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-   "note_date": "2026-12-24",
+   "note_date": "2026-12-26",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -866,14 +866,14 @@
    "name": "Amari Williams",
    "nba_team": "BOS",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Teeth",
    "return_date": "2026-12-28",
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
-   "note_date": "2026-12-24",
+   "note_date": "2026-12-26",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -1155,7 +1155,7 @@
    "note": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
    "note_date": "2026-12-21",
    "fantasy_team": "Stairway to Devin",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "PTS": 23.5,
     "REB": 7.7,

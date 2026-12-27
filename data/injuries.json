@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T06:15:53.041410+00:00",
+ "updated_utc": "2026-12-27T13:47:58.684672+00:00",
  "today_et": "2026-12-27",
  "players": [
   {
@@ -183,7 +183,7 @@
    "note": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
    "note_date": "2026-12-27",
    "fantasy_team": "The haliban",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "PTS": 13.6,
     "REB": 6.1,
@@ -614,13 +614,9 @@
    "timeframe": "Days",
    "note": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
    "note_date": "2026-12-27",
-   "fantasy_team": "Stairway to Devin",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 4.8,
-    "REB": 4.8,
-    "AST": 0.5
-   }
+   "per_game": null
   },
   {
    "name": "Scottie Barnes",
@@ -702,13 +698,9 @@
    "timeframe": "Days",
    "note": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
    "note_date": "2026-12-26",
-   "fantasy_team": "mr charloooooo",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "PTS": 8.6,
-    "REB": 3.6,
-    "AST": 2.8
-   }
+   "per_game": null
   },
   {
    "name": "CJ McCollum",

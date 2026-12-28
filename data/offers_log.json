@@ -9733,6 +9733,178 @@
     "Popoviched": 0.111
    },
    "rated_on": "2026-12-25"
+  },
+  "374f6479-2191-4723-91ec-b8519146dc0b": {
+   "proposed": "2026-12-28T03:35:19.260000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Aaron Gordon",
+     "from": "OnlyFranz",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Cooper Flagg",
+     "from": "The Real OG",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": 0.341,
+    "The Real OG": -0.343
+   },
+   "rated_on": "2026-12-28"
+  },
+  "8585d6e1-4ea0-442b-8de0-09292c261fbf": {
+   "proposed": "2026-12-28T03:35:22.299000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Aaron Gordon",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": 0.005,
+    "mr charloooooo": 0.029
+   },
+   "rated_on": "2026-12-28"
+  },
+  "eaaee5c2-eb9c-4005-91c4-0a412e8c8c1a": {
+   "proposed": "2026-12-28T03:35:12.537000+00:00",
+   "proposed_by": "OnlyFranz",
+   "teams": [
+    "OnlyFranz",
+    "The haliban"
+   ],
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "The haliban",
+     "to": "OnlyFranz"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "OnlyFranz": 0.157,
+    "The haliban": -0.329
+   },
+   "rated_on": "2026-12-28"
+  },
+  "e881eef0-021d-4f7d-b39d-c06e7dd0a300": {
+   "proposed": "2026-12-28T06:01:32.553000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Donovan Clingan",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.245,
+    "Viva La Raza!": 0.253
+   },
+   "rated_on": "2026-12-28"
+  },
+  "fceae947-9973-4eae-873a-f30a40f3f66a": {
+   "proposed": "2026-12-28T04:55:58.145000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Donovan Clingan",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.245,
+    "Viva La Raza!": 0.253
+   },
+   "rated_on": "2026-12-28"
+  },
+  "87e28c12-516a-421f-acce-4b469b4df90e": {
+   "proposed": "2026-12-28T04:58:58.198000+00:00",
+   "proposed_by": "The haliban",
+   "teams": [
+    "The haliban",
+    "mr charloooooo"
+   ],
+   "moves": [
+    {
+     "player": "Christian Braun",
+     "from": "mr charloooooo",
+     "to": "The haliban"
+    },
+    {
+     "player": "Rui Hachimura",
+     "from": "The haliban",
+     "to": "mr charloooooo"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "The haliban": 0.134,
+    "mr charloooooo": -0.031
+   },
+   "rated_on": "2026-12-28"
   }
  },
  "outcomes": {
@@ -11020,6 +11192,31 @@
    "outcome": "declined",
    "by": "HE IS HIM ( G.O.A.T)",
    "date": "2026-12-27T07:58:15.057000+00:00"
+  },
+  "fceae947-9973-4eae-873a-f30a40f3f66a": {
+   "outcome": "declined",
+   "by": "Gets On Base",
+   "date": "2026-12-28T06:01:32.553000+00:00"
+  },
+  "81f212b6-deac-4fab-86d9-39815d6ebf3b": {
+   "outcome": "declined",
+   "by": "HE IS HIM ( G.O.A.T)",
+   "date": "2026-12-28T07:08:23.556000+00:00"
+  },
+  "57c95391-d168-4157-9bde-07f7ba844fb2": {
+   "outcome": "declined",
+   "by": "Al-Shaida",
+   "date": "2026-12-28T03:26:02.288000+00:00"
+  },
+  "e4378b61-b956-4287-8890-93bd0c3ff269": {
+   "outcome": "declined",
+   "by": "Derrick White Girl Wasted",
+   "date": "2026-12-28T04:55:49.877000+00:00"
+  },
+  "bb68a55a-3640-4fa9-ac21-b3bcea437e53": {
+   "outcome": "declined",
+   "by": "HE IS HIM ( G.O.A.T)",
+   "date": "2026-12-28T07:08:43.078000+00:00"
   }
  },
  "synced_periods": [
@@ -11092,7 +11289,8 @@
   66,
   67,
   68,
-  69
+  69,
+  70
  ],
- "last_sync": "2026-12-28T02:37:30.384401+00:00"
+ "last_sync": "2026-12-28T10:45:40.832789+00:00"
 }

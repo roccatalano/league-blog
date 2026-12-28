@@ -1,6 +1,167 @@
 {
- "updated_utc": "2026-12-28T02:37:30.845880+00:00",
+ "updated_utc": "2026-12-28T10:45:41.138073+00:00",
  "offers": [
+  {
+   "id": "e881eef0-021d-4f7d-b39d-c06e7dd0a300",
+   "proposed": "2026-12-28T06:01:32.553000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Donovan Clingan",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.253,
+   "receiver_gain": -0.245
+  },
+  {
+   "id": "87e28c12-516a-421f-acce-4b469b4df90e",
+   "proposed": "2026-12-28T04:58:58.198000+00:00",
+   "sender": "The haliban",
+   "receiver": "mr charloooooo",
+   "teams": [
+    "The haliban",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Christian Braun",
+     "from": "mr charloooooo",
+     "to": "The haliban"
+    },
+    {
+     "player": "Rui Hachimura",
+     "from": "The haliban",
+     "to": "mr charloooooo"
+    }
+   ],
+   "sender_gain": 0.134,
+   "receiver_gain": -0.031
+  },
+  {
+   "id": "fceae947-9973-4eae-873a-f30a40f3f66a",
+   "proposed": "2026-12-28T04:55:58.145000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "declined",
+   "moves": [
+    {
+     "player": "Donovan Clingan",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.253,
+   "receiver_gain": -0.245,
+   "decided": "2026-12-28T06:01:32.553000+00:00"
+  },
+  {
+   "id": "8585d6e1-4ea0-442b-8de0-09292c261fbf",
+   "proposed": "2026-12-28T03:35:22.299000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "mr charloooooo",
+   "teams": [
+    "OnlyFranz",
+    "mr charloooooo"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Aaron Gordon",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "mr charloooooo"
+    },
+    {
+     "player": "Zion Williamson",
+     "from": "mr charloooooo",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.005,
+   "receiver_gain": 0.029
+  },
+  {
+   "id": "374f6479-2191-4723-91ec-b8519146dc0b",
+   "proposed": "2026-12-28T03:35:19.260000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "The Real OG",
+   "teams": [
+    "OnlyFranz",
+    "The Real OG"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Aaron Gordon",
+     "from": "OnlyFranz",
+     "to": "The Real OG"
+    },
+    {
+     "player": "Cooper Flagg",
+     "from": "The Real OG",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.341,
+   "receiver_gain": -0.343
+  },
+  {
+   "id": "eaaee5c2-eb9c-4005-91c4-0a412e8c8c1a",
+   "proposed": "2026-12-28T03:35:12.537000+00:00",
+   "sender": "OnlyFranz",
+   "receiver": "The haliban",
+   "teams": [
+    "OnlyFranz",
+    "The haliban"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "from": "OnlyFranz",
+     "to": "The haliban"
+    },
+    {
+     "player": "Dyson Daniels",
+     "from": "The haliban",
+     "to": "OnlyFranz"
+    }
+   ],
+   "sender_gain": 0.157,
+   "receiver_gain": -0.329
+  },
   {
    "id": "ed67df26-eab5-4950-aec1-78055bc210e3",
    "proposed": "2026-12-25T11:49:00.351000+00:00",
@@ -9433,7 +9594,7 @@
   {
    "team": "Gets On Base",
    "sent": 61,
-   "received": 102,
+   "received": 104,
    "rated_sent": 45,
    "sent_accepted": 1,
    "sent_declined": 12,
@@ -9567,6 +9728,54 @@
    }
   },
   {
+   "team": "The haliban",
+   "sent": 1,
+   "received": 17,
+   "rated_sent": 1,
+   "sent_accepted": 0,
+   "sent_declined": 0,
+   "generosity": -0.031,
+   "self_gain": 0.134,
+   "best_sent": {
+    "id": "87e28c12-516a-421f-acce-4b469b4df90e",
+    "receiver": "mr charloooooo",
+    "receiver_gain": -0.031,
+    "sender_gain": 0.134,
+    "moves": [
+     {
+      "player": "Christian Braun",
+      "from": "mr charloooooo",
+      "to": "The haliban"
+     },
+     {
+      "player": "Rui Hachimura",
+      "from": "The haliban",
+      "to": "mr charloooooo"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "87e28c12-516a-421f-acce-4b469b4df90e",
+    "receiver": "mr charloooooo",
+    "receiver_gain": -0.031,
+    "sender_gain": 0.134,
+    "moves": [
+     {
+      "player": "Christian Braun",
+      "from": "mr charloooooo",
+      "to": "The haliban"
+     },
+     {
+      "player": "Rui Hachimura",
+      "from": "The haliban",
+      "to": "mr charloooooo"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
    "team": "Popoviched",
    "sent": 28,
    "received": 12,
@@ -9683,67 +9892,9 @@
    }
   },
   {
-   "team": "OnlyFranz",
-   "sent": 14,
-   "received": 8,
-   "rated_sent": 14,
-   "sent_accepted": 0,
-   "sent_declined": 0,
-   "generosity": -0.112,
-   "self_gain": 0.118,
-   "best_sent": {
-    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
-    "receiver": "The Serbian Empire",
-    "receiver_gain": 0.245,
-    "sender_gain": -0.224,
-    "moves": [
-     {
-      "player": "Zach LaVine",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Nickeil Alexander-Walker",
-      "from": "OnlyFranz",
-      "to": "The Serbian Empire"
-     },
-     {
-      "player": "Dillon Brooks",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     },
-     {
-      "player": "Pascal Siakam",
-      "from": "The Serbian Empire",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   },
-   "worst_sent": {
-    "id": "13420b1a-1596-472d-9213-6b525bc29998",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.566,
-    "sender_gain": 0.345,
-    "moves": [
-     {
-      "player": "Brayden Burries",
-      "from": "OnlyFranz",
-      "to": "Gets On Base"
-     },
-     {
-      "player": "LaMelo Ball",
-      "from": "Gets On Base",
-      "to": "OnlyFranz"
-     }
-    ],
-    "outcome": "cancelled/expired"
-   }
-  },
-  {
    "team": "mr charloooooo",
    "sent": 31,
-   "received": 14,
+   "received": 16,
    "rated_sent": 29,
    "sent_accepted": 4,
    "sent_declined": 0,
@@ -9877,14 +10028,72 @@
    }
   },
   {
-   "team": "Viva La Raza!",
-   "sent": 81,
-   "received": 19,
-   "rated_sent": 62,
-   "sent_accepted": 2,
+   "team": "OnlyFranz",
+   "sent": 17,
+   "received": 8,
+   "rated_sent": 17,
+   "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.171,
-   "self_gain": 0.181,
+   "generosity": -0.13,
+   "self_gain": 0.127,
+   "best_sent": {
+    "id": "7f6ea1c7-7672-4b86-9332-66bbaee88cdf",
+    "receiver": "The Serbian Empire",
+    "receiver_gain": 0.245,
+    "sender_gain": -0.224,
+    "moves": [
+     {
+      "player": "Zach LaVine",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "from": "OnlyFranz",
+      "to": "The Serbian Empire"
+     },
+     {
+      "player": "Dillon Brooks",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     },
+     {
+      "player": "Pascal Siakam",
+      "from": "The Serbian Empire",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   },
+   "worst_sent": {
+    "id": "13420b1a-1596-472d-9213-6b525bc29998",
+    "receiver": "Gets On Base",
+    "receiver_gain": -0.566,
+    "sender_gain": 0.345,
+    "moves": [
+     {
+      "player": "Brayden Burries",
+      "from": "OnlyFranz",
+      "to": "Gets On Base"
+     },
+     {
+      "player": "LaMelo Ball",
+      "from": "Gets On Base",
+      "to": "OnlyFranz"
+     }
+    ],
+    "outcome": "cancelled/expired"
+   }
+  },
+  {
+   "team": "Viva La Raza!",
+   "sent": 83,
+   "received": 19,
+   "rated_sent": 64,
+   "sent_accepted": 2,
+   "sent_declined": 1,
+   "generosity": -0.173,
+   "self_gain": 0.183,
    "best_sent": {
     "id": "e22f597d-08e2-48b3-807b-e3e226952bcb",
     "receiver": "Derrick White Girl Wasted",
@@ -9947,7 +10156,7 @@
   {
    "team": "The Real OG",
    "sent": 5,
-   "received": 13,
+   "received": 14,
    "rated_sent": 5,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -10134,19 +10343,7 @@
    "self_gain": null,
    "best_sent": null,
    "worst_sent": null
-  },
-  {
-   "team": "The haliban",
-   "sent": 0,
-   "received": 16,
-   "rated_sent": 0,
-   "sent_accepted": 0,
-   "sent_declined": 0,
-   "generosity": null,
-   "self_gain": null,
-   "best_sent": null,
-   "worst_sent": null
   }
  ],
- "lost_before_logging": 228
+ "lost_before_logging": 232
 }

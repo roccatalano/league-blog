@@ -9905,6 +9905,80 @@
     "mr charloooooo": -0.031
    },
    "rated_on": "2026-12-28"
+  },
+  "1622035b-bf8b-42c7-bc27-acdbf5bb3880": {
+   "proposed": "2026-12-29T06:15:32.667000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Aday Mara",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.204,
+    "Popoviched": 0.166
+   },
+   "rated_on": "2026-12-29"
+  },
+  "a2dcc3bf-d244-4ae9-952e-9e637d0a2fc6": {
+   "proposed": "2026-12-29T06:13:17.490000+00:00",
+   "proposed_by": "Popoviched",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Aday Mara",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    }
+   ],
+   "espn_status": "PENDING",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.204,
+    "Popoviched": 0.166
+   },
+   "rated_on": "2026-12-29"
   }
  },
  "outcomes": {
@@ -11330,7 +11404,8 @@
   67,
   68,
   69,
-  70
+  70,
+  71
  ],
- "last_sync": "2026-12-29T03:52:47.676757+00:00"
+ "last_sync": "2026-12-29T11:57:08.978468+00:00"
 }

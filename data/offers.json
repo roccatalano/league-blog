@@ -1,6 +1,76 @@
 {
- "updated_utc": "2026-12-29T03:52:48.244710+00:00",
+ "updated_utc": "2026-12-29T11:57:09.376231+00:00",
  "offers": [
+  {
+   "id": "1622035b-bf8b-42c7-bc27-acdbf5bb3880",
+   "proposed": "2026-12-29T06:15:32.667000+00:00",
+   "sender": "Popoviched",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Aday Mara",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": 0.166,
+   "receiver_gain": -0.204
+  },
+  {
+   "id": "a2dcc3bf-d244-4ae9-952e-9e637d0a2fc6",
+   "proposed": "2026-12-29T06:13:17.490000+00:00",
+   "sender": "Popoviched",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Popoviched"
+   ],
+   "outcome": "pending",
+   "moves": [
+    {
+     "player": "Keegan Murray",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Aday Mara",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "from": "Popoviched",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Anthony Davis",
+     "from": "Gets On Base",
+     "to": "Popoviched"
+    }
+   ],
+   "sender_gain": 0.166,
+   "receiver_gain": -0.204
+  },
   {
    "id": "e881eef0-021d-4f7d-b39d-c06e7dd0a300",
    "proposed": "2026-12-28T06:01:32.553000+00:00",
@@ -9594,7 +9664,7 @@
   {
    "team": "Gets On Base",
    "sent": 61,
-   "received": 104,
+   "received": 106,
    "rated_sent": 45,
    "sent_accepted": 1,
    "sent_declined": 12,
@@ -9777,13 +9847,13 @@
   },
   {
    "team": "Popoviched",
-   "sent": 28,
+   "sent": 30,
    "received": 12,
-   "rated_sent": 21,
+   "rated_sent": 23,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.05,
-   "self_gain": 0.098,
+   "generosity": -0.063,
+   "self_gain": 0.104,
    "best_sent": {
     "id": "acf5e2d6-17fb-4037-976a-edcb893102a6",
     "receiver": "Derrick White Girl Wasted",

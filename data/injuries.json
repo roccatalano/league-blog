@@ -1,39 +1,7 @@
 {
- "updated_utc": "2026-12-30T08:13:32.151382+00:00",
+ "updated_utc": "2026-12-30T16:22:26.803233+00:00",
  "today_et": "2026-12-30",
  "players": [
-  {
-   "name": "Maliq Brown",
-   "nba_team": "SA",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Lower Leg",
-   "return_date": "2026-12-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-   "note_date": "2026-12-22",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Tyler Nickel",
-   "nba_team": "NY",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Hamstring",
-   "return_date": "2026-12-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
-   "note_date": "2026-12-28",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
   {
    "name": "Devin Carter",
    "nba_team": "BOS",
@@ -62,6 +30,22 @@
    "timeframe": "Days",
    "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
    "note_date": "2026-12-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Felix Okpara",
+   "nba_team": "WSH",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Right Foot",
+   "return_date": "2026-12-30",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Okpara (illness) is available for Friday's game against Toronto.",
+   "note_date": "2026-12-30",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -479,6 +463,22 @@
    "per_game": null
   },
   {
+   "name": "Maliq Brown",
+   "nba_team": "SA",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Left Lower Leg",
+   "return_date": "2026-12-31",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+   "note_date": "2026-12-22",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Rui Hachimura",
    "nba_team": "DEN",
    "pos": "F",
@@ -516,6 +516,42 @@
     "PTS": 13.4,
     "REB": 4.2,
     "AST": 4.5
+   }
+  },
+  {
+   "name": "Ugonna Onyenso",
+   "nba_team": "DET",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2026-12-31",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "note_date": "2026-12-30",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Cooper Flagg",
+   "nba_team": "DAL",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Right Arm",
+   "return_date": "2027-01-01",
+   "days_out": 2,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "note_date": "2026-12-30",
+   "fantasy_team": "The Real OG",
+   "on_ir": false,
+   "per_game": {
+    "PTS": 27.1,
+    "REB": 7.0,
+    "AST": 7.1
    }
   },
   {
@@ -675,6 +711,22 @@
    "per_game": null
   },
   {
+   "name": "Tyler Nickel",
+   "nba_team": "NY",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Left Hamstring",
+   "return_date": "2027-01-01",
+   "days_out": 2,
+   "games_missed": 2,
+   "timeframe": "Days",
+   "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
+   "note_date": "2026-12-28",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Anthony Davis",
    "nba_team": "GS",
    "pos": "F",
@@ -822,7 +874,7 @@
    "name": "Kris Murray",
    "nba_team": "MEM",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Back",
    "return_date": "2027-01-03",
    "days_out": 4,
@@ -1404,8 +1456,8 @@
    "days_out": 13,
    "games_missed": 7,
    "timeframe": "1-2 weeks",
-   "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-   "note_date": "2026-12-15",
+   "note": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
+   "note_date": "2026-12-30",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T02:53:13.439516+00:00",
+ "updated_utc": "2026-12-31T10:05:06.029745+00:00",
  "offers": [
   {
    "id": "4fab5171-ee21-4a64-92ec-00e387a8db67",
@@ -75,7 +75,7 @@
     "Gets On Base",
     "Popoviched"
    ],
-   "outcome": "pending",
+   "outcome": "expired",
    "moves": [
     {
      "player": "Keegan Murray",

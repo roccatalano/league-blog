@@ -1,6 +1,36 @@
 {
- "updated_utc": "2026-12-31T17:59:55.452122+00:00",
+ "updated_utc": "2026-12-31T23:22:13.007015+00:00",
  "offers": [
+  {
+   "id": "13617b0c-4d6d-43ec-815f-efdd47032ad8",
+   "proposed": "2026-12-31T21:28:28.275000+00:00",
+   "sender": "Viva La Raza!",
+   "receiver": "Gets On Base",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Andrew Nembhard",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Nikola Vucevic",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "sender_gain": 0.177,
+   "receiver_gain": -0.208
+  },
   {
    "id": "4fab5171-ee21-4a64-92ec-00e387a8db67",
    "proposed": "2026-12-31T01:05:24.794000+00:00",
@@ -9694,7 +9724,7 @@
   {
    "team": "Gets On Base",
    "sent": 61,
-   "received": 107,
+   "received": 108,
    "rated_sent": 45,
    "sent_accepted": 1,
    "sent_declined": 12,
@@ -10187,9 +10217,9 @@
   },
   {
    "team": "Viva La Raza!",
-   "sent": 84,
+   "sent": 85,
    "received": 19,
-   "rated_sent": 65,
+   "rated_sent": 66,
    "sent_accepted": 2,
    "sent_declined": 1,
    "generosity": -0.174,
@@ -10445,5 +10475,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 241
+ "lost_before_logging": 243
 }

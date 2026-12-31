@@ -10005,10 +10005,42 @@
     }
    ],
    "espn_status": "PENDING",
-   "live_now": true,
+   "live_now": false,
    "rating": {
     "Gets On Base": -0.211,
     "Viva La Raza!": 0.176
+   },
+   "rated_on": "2026-12-31"
+  },
+  "13617b0c-4d6d-43ec-815f-efdd47032ad8": {
+   "proposed": "2026-12-31T21:28:28.275000+00:00",
+   "proposed_by": "Viva La Raza!",
+   "teams": [
+    "Gets On Base",
+    "Viva La Raza!"
+   ],
+   "moves": [
+    {
+     "player": "Andrew Nembhard",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Nikola Vucevic",
+     "from": "Viva La Raza!",
+     "to": "Gets On Base"
+    },
+    {
+     "player": "Jalen Duren",
+     "from": "Gets On Base",
+     "to": "Viva La Raza!"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Gets On Base": -0.208,
+    "Viva La Raza!": 0.177
    },
    "rated_on": "2026-12-31"
   }
@@ -11368,6 +11400,16 @@
    "outcome": "declined",
    "by": "Torta Pounders",
    "date": "2026-12-31T16:57:45.093000+00:00"
+  },
+  "9ae5cb93-92c9-40ac-8a54-4016138dc5bf": {
+   "outcome": "accepted",
+   "by": "Torta Pounders",
+   "date": "2026-12-31T22:46:34.803000+00:00"
+  },
+  "bf7dc514-f5a9-451f-93f1-91a226e42d04": {
+   "outcome": "declined",
+   "by": "Stairway to Devin",
+   "date": "2026-12-31T22:52:41.649000+00:00"
   }
  },
  "synced_periods": [
@@ -11446,5 +11488,5 @@
   72,
   73
  ],
- "last_sync": "2026-12-31T17:59:55.058726+00:00"
+ "last_sync": "2026-12-31T23:22:12.607549+00:00"
 }

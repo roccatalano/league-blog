@@ -1,6 +1,36 @@
 {
- "updated_utc": "2026-12-31T23:22:13.007015+00:00",
+ "updated_utc": "2027-01-01T03:54:08.343083+00:00",
  "offers": [
+  {
+   "id": "664116b9-6b17-4b31-b46b-d7753fb51dad",
+   "proposed": "2027-01-01T03:30:44.049000+00:00",
+   "sender": "The Real OG",
+   "receiver": "Popoviched",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "outcome": "cancelled/expired",
+   "moves": [
+    {
+     "player": "Aaron Nesmith",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Jaime Jaquez Jr.",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    }
+   ],
+   "sender_gain": 0.025,
+   "receiver_gain": -0.016
+  },
   {
    "id": "13617b0c-4d6d-43ec-815f-efdd47032ad8",
    "proposed": "2026-12-31T21:28:28.275000+00:00",
@@ -9908,7 +9938,7 @@
   {
    "team": "Popoviched",
    "sent": 30,
-   "received": 12,
+   "received": 13,
    "rated_sent": 23,
    "sent_accepted": 0,
    "sent_declined": 0,
@@ -10285,31 +10315,36 @@
   },
   {
    "team": "The Real OG",
-   "sent": 5,
+   "sent": 6,
    "received": 14,
-   "rated_sent": 5,
+   "rated_sent": 6,
    "sent_accepted": 0,
    "sent_declined": 0,
-   "generosity": -0.21,
-   "self_gain": 0.215,
+   "generosity": -0.178,
+   "self_gain": 0.183,
    "best_sent": {
-    "id": "859d5b20-b743-471a-bafc-f157cc91ed32",
-    "receiver": "Gets On Base",
-    "receiver_gain": -0.109,
-    "sender_gain": 0.12,
+    "id": "664116b9-6b17-4b31-b46b-d7753fb51dad",
+    "receiver": "Popoviched",
+    "receiver_gain": -0.016,
+    "sender_gain": 0.025,
     "moves": [
      {
-      "player": "Brandin Podziemski",
-      "from": "Gets On Base",
-      "to": "The Real OG"
+      "player": "Aaron Nesmith",
+      "from": "The Real OG",
+      "to": "Popoviched"
      },
      {
-      "player": "Saddiq Bey",
+      "player": "Jaime Jaquez Jr.",
       "from": "The Real OG",
-      "to": "Gets On Base"
+      "to": "Popoviched"
+     },
+     {
+      "player": "RJ Barrett",
+      "from": "Popoviched",
+      "to": "The Real OG"
      }
     ],
-    "outcome": "pending"
+    "outcome": "cancelled/expired"
    },
    "worst_sent": {
     "id": "d2bb6466-f745-4f72-aba7-4765f65a1bc5",
@@ -10475,5 +10510,5 @@
    "worst_sent": null
   }
  ],
- "lost_before_logging": 243
+ "lost_before_logging": 244
 }

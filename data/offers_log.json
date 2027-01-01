@@ -10043,6 +10043,38 @@
     "Viva La Raza!": 0.177
    },
    "rated_on": "2026-12-31"
+  },
+  "664116b9-6b17-4b31-b46b-d7753fb51dad": {
+   "proposed": "2027-01-01T03:30:44.049000+00:00",
+   "proposed_by": "The Real OG",
+   "teams": [
+    "Popoviched",
+    "The Real OG"
+   ],
+   "moves": [
+    {
+     "player": "Aaron Nesmith",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "Jaime Jaquez Jr.",
+     "from": "The Real OG",
+     "to": "Popoviched"
+    },
+    {
+     "player": "RJ Barrett",
+     "from": "Popoviched",
+     "to": "The Real OG"
+    }
+   ],
+   "espn_status": "CANCELED",
+   "live_now": false,
+   "rating": {
+    "Popoviched": -0.016,
+    "The Real OG": 0.025
+   },
+   "rated_on": "2027-01-01"
   }
  },
  "outcomes": {
@@ -11410,6 +11442,11 @@
    "outcome": "declined",
    "by": "Stairway to Devin",
    "date": "2026-12-31T22:52:41.649000+00:00"
+  },
+  "1ba1e222-54e7-49a5-a89a-d2324df2bb0f": {
+   "outcome": "declined",
+   "by": "OnlyFranz",
+   "date": "2027-01-01T01:39:10.842000+00:00"
   }
  },
  "synced_periods": [
@@ -11488,5 +11525,5 @@
   72,
   73
  ],
- "last_sync": "2026-12-31T23:22:12.607549+00:00"
+ "last_sync": "2027-01-01T03:54:07.812276+00:00"
 }
